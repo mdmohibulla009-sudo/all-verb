@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master of Tense | 27 Easy Chapters</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="tense.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-area">
+        <button id="backBtn" class="icon-btn" aria-label="Go back" title="Back">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        </button>
+        <div>
+          <h1 id="headerTitle">Master of Tense</h1>
+          <p id="headerSub" class="subtitle">27 Easy Lessons in Bengali</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- View 1: 27 Chapters Index List -->
+  <main id="indexView" class="container">
+    <div class="progress-banner">
+      <span id="readProgressText">Completed: 0 / 27 Chapters</span>
+      <span class="badge-pill">Step-by-Step Guide</span>
+    </div>
+    
+    <!-- Intro Note Before Chapter 1 -->
+    <div class="tense-intro-card">
+      <span class="intro-badge">📌 শুরুর আগে জেনে নিন</span>
+      <p>সহজে ও নির্ভুলভাবে <strong>Tense</strong> বুঝতে হলে তার আগে <strong>Person</strong>, <strong>Number</strong> এবং <strong>Verb</strong> সম্পর্কে পরিষ্কার ধারণা থাকা প্রয়োজন। তাই মূল Tense শুরুর আগে প্রথমে এই তিনটি বিষয়ের সংক্ষিপ্ত ও সহজ পরিচয় দেওয়া হলো।</p>
+    </div>
+
+    <div id="chapterList" class="chapter-list"></div>
+  </main>
+
+  <!-- View 2: Chapter Lesson Reader -->
+  <main id="lessonView" class="container" style="display: none;">
+    <article id="lessonContent" class="lesson-box"></article>
+
+    <!-- Bottom Chapter Navigation -->
+    <div class="lesson-nav-bar">
+      <button id="prevChapterBtn" class="nav-pill-btn">← Previous</button>
+      <button id="markReadBtn" class="mark-read-btn">✓ Mark as Read</button>
+      <button id="nextChapterBtn" class="nav-pill-btn">Next →</button>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="tense-data.js"></script>
+  <script src="tense.js"></script>
+</body>
+</html>

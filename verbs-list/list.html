@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verb List | Master English Verb Forms</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="list.css">
+</head>
+<body>
+
+  <!-- Sticky Top Header with Back Button & Search -->
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand-area">
+        <a href="../index.html" class="icon-btn back-link" aria-label="Back to Home" title="Back">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        </a>
+        <div class="brand-text">
+          <h1 id="pageTitle">All Verbs</h1>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle Dark/Light Mode">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Search Bar -->
+    <div class="search-bar-wrapper">
+      <div class="search-box">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="searchInput" placeholder="Search English verb..." autocomplete="off">
+        <button id="clearSearchBtn" class="clear-search-btn" style="display: none;" aria-label="Clear search">✕</button>
+      </div>
+      <div class="stats-bar">
+        <span id="resultCount">Showing 0 verbs</span>
+        <span class="audio-hint">Tap any word to listen 🔊</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Verb Cards Container -->
+  <main class="main-container">
+    <div id="verbList" class="verb-list"></div>
+  </main>
+
+  <!-- Right-Side A-Z Sidebar with Verb Counts -->
+  <nav id="alphabetNav" class="alphabet-nav" aria-label="Jump to letter"></nav>
+
+  <!-- Scripts -->
+  <script src="verbs.js"></script>
+  <script src="list.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verbs & Grammar | Master English</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Side Menu Drawer -->
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+  <aside id="appDrawer" class="app-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Menu</h2>
+      <button id="closeDrawerBtn" class="icon-btn" aria-label="Close menu">✕</button>
+    </div>
+
+    <div class="drawer-content">
+      <div class="drawer-group">
+        <p class="group-title">App & Support</p>
+        <button class="drawer-item" id="shareAppBtn">📤 Share App</button>
+        <button class="drawer-item" id="aboutAppBtn">ℹ️ About App</button>
+        <a href="mailto:your-email@://gmail.com" class="drawer-item" style="display: block; text-decoration: none;">📩 Contact Us</a>
+        <button class="drawer-item" id="rateAppBtn">⭐ Rate Us</button>
+      </div>
+
+      <div class="drawer-group">
+        <p class="group-title">Data</p>
+        <button class="drawer-item danger-item" id="resetProgressBtn">🗑️ Reset Progress</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Top Header -->
+  <header class="home-header">
+    <div class="home-header-inner">
+      <div class="home-brand">
+        <button id="menuBtn" class="icon-btn" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <div>
+          <h1>English Master</h1>
+          <p class="subtitle">Verbs, Tense & Basic Grammar</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button id="installBtn" class="install-btn" style="display: none;">📲 Install</button>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dashboard -->
+  <main class="home-container">
+    <!-- Verb of the Day -->
+    <section id="votdCard" class="votd-card"></section>
+    
+    <!-- Learning Guide Note -->
+    <div class="guide-note-box">
+      <p>💡 সহজে ও নির্ভুলভাবে ইংরেজি পড়তে এবং বলতে চাইলে নিচের <strong>Basics Grammar</strong> এবং <strong>Master of Tense</strong> অধ্যায় দুটি নিয়মিত অনুশীলন করুন।</p>
+    </div>
+
+    <!-- Grammar & Tense Learning Modules -->
+    <section class="grammar-hub-grid">
+      <a href="./basics-grammar/grammar.html" class="hub-box hub-grammar">
+        <span class="hub-icon">🧩</span>
+        <span class="hub-title">Basics Grammar</span>
+        <span class="hub-sub">Noun & Parts of Speech</span>
+      </a>
+
+      <a href="./master-tense/tense.html" class="hub-box hub-tense">
+        <span class="hub-icon">⏳</span>
+        <span class="hub-title">Master of Tense</span>
+        <span class="hub-sub">(All tenses) - 27 Easy Chapters</span>
+      </a>
+    </section>
+
+    <!-- Primary Verb Categories -->
+    <section class="menu-stack">
+      <a href="./verbs-list/list.html?filter=all" class="dash-card">
+        <div class="dash-left">
+          <span class="dash-bar bar-primary"></span>
+          <div class="dash-icon icon-primary">📘</div>
+          <div class="dash-info">
+            <h3>All Verbs <span class="inline-count" id="count-all">(0)</span></h3>
+            <p>Browse all verbs A–Z</p>
+          </div>
+        </div>
+        <span class="chevron">›</span>
+      </a>
+
+      <a href="./verbs-list/list.html?filter=regular-ed" class="dash-card">
+        <div class="dash-left">
+          <span class="dash-bar bar-green"></span>
+          <div class="dash-icon icon-green">✅</div>
+          <div class="dash-info">
+            <h3>Regular Verbs <span class="inline-count" id="count-regular">(0)</span></h3>
+            <p>Verbs ending with -ed / -d</p>
+          </div>
+        </div>
+        <span class="chevron">›</span>
+      </a>
+
+      <a href="./verbs-list/list.html?filter=irregular-all" class="dash-card">
+        <div class="dash-left">
+          <span class="dash-bar bar-amber"></span>
+          <div class="dash-icon icon-amber">⚡</div>
+          <div class="dash-info">
+            <h3>Irregular Verbs <span class="inline-count" id="count-irregular">(0)</span></h3>
+            <p>Irregular conjugation forms</p>
+          </div>
+        </div>
+        <span class="chevron">›</span>
+      </a>
+    </section>
+
+    <!-- Irregular Patterns -->
+    <section class="dash-section">
+      <h2 class="section-heading"><span class="heading-bar"></span>Irregular Patterns</h2>
+      <div class="pattern-grid">
+        <a href="./verbs-list/list.html?filter=all-same" class="pattern-card">
+          <span class="pattern-title">All 3 Forms Same</span>
+          <span class="pattern-sub">Put - Put - Put</span>
+          <span class="pattern-count" id="count-all-same">0 verbs</span>
+        </a>
+
+        <a href="./verbs-list/list.html?filter=v2-v3-same" class="pattern-card">
+          <span class="pattern-title">Past = Past Participle</span>
+          <span class="pattern-sub">Buy - Bought - Bought</span>
+          <span class="pattern-count" id="count-v2-v3-same">0 verbs</span>
+        </a>
+
+        <a href="./verbs-list/list.html?filter=all-different" class="pattern-card">
+          <span class="pattern-title">All 3 Forms Different</span>
+          <span class="pattern-sub">Go - Went - Gone</span>
+          <span class="pattern-count" id="count-all-different">0 verbs</span>
+        </a>
+
+        <a href="./verbs-list/list.html?filter=v1-v3-same" class="pattern-card">
+          <span class="pattern-title">Base = Past Participle</span>
+          <span class="pattern-sub">Come - Came - Come</span>
+          <span class="pattern-count" id="count-v1-v3-same">0 verbs</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Quick Access: Bookmarked & Learned -->
+    <section class="dash-section">
+      <h2 class="section-heading"><span class="heading-bar"></span>Quick Access</h2>
+      <div class="quick-grid">
+        <a href="./verbs-list/list.html?filter=bookmarked" class="quick-box quick-bookmark">
+          <span class="quick-icon">🔖</span>
+          <span class="quick-num" id="count-bookmarked">0</span>
+          <span class="quick-label">Bookmarked</span>
+        </a>
+
+        <a href="./verbs-list/list.html?filter=learned" class="quick-box quick-learned">
+          <span class="quick-icon">🎓</span>
+          <span class="quick-num" id="count-learned">0</span>
+          <span class="quick-label">Learned</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="./verbs-list/verbs.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
