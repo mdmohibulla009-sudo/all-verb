@@ -7538,6 +7538,156 @@ const VERBS_DATA = [
     }
   },
   // === J ===
+    {
+    word: "jam",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to squeeze or pack tightly into a specified space",
+    meaningBn: "আটকে যাওয়া বা গাদাগাদি করে ভরা",
+    forms: {
+      base: { en: "jam", bn: "জ্যাম" },
+      past: { en: "jammed", bn: "জ্যামড" },
+      participle: { en: "jammed", bn: "জ্যামড" },
+      third: { en: "jams", bn: "জ্যামস" },
+      ing: { en: "jamming", bn: "জ্যামিং" }
+    }
+  },
+  {
+    word: "jeer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make rude and mocking remarks, typically in a loud voice",
+    meaningBn: "বিদ্রূপ বা উপহাস করা",
+    forms: {
+      base: { en: "jeer", bn: "জিয়ার" },
+      past: { en: "jeered", bn: "জিয়ার্ড" },
+      participle: { en: "jeered", bn: "জিয়ার্ড" },
+      third: { en: "jeers", bn: "জিয়ার্স" },
+      ing: { en: "jeering", bn: "জিয়ারিং" }
+    }
+  },
+  {
+    word: "jerk",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move or cause to move with a quick, sudden, sharp movement",
+    meaningBn: "ঝাঁকুনি দেওয়া বা হেঁচকা টান দেওয়া",
+    forms: {
+      base: { en: "jerk", bn: "জার্ক" },
+      past: { en: "jerked", bn: "জার্কড" },
+      participle: { en: "jerked", bn: "জার্কড" },
+      third: { en: "jerks", bn: "জার্কস" },
+      ing: { en: "jerking", bn: "জার্কিং" }
+    }
+  },
+  {
+    word: "jingle",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a light ringing sound such as that of metal objects",
+    meaningBn: "ঝনঝন বা রিনিঝিনি শব্দ করা",
+    forms: {
+      base: { en: "jingle", bn: "জিং-গল" },
+      past: { en: "jingled", bn: "জিং-গলড" },
+      participle: { en: "jingled", bn: "জিং-গলড" },
+      third: { en: "jingles", bn: "জিং-গলস" },
+      ing: { en: "jingling", bn: "জিং-গলিং" }
+    }
+  },
+  {
+    word: "jog",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to run at a steady gentle pace, especially as a form of exercise",
+    meaningBn: "ধীরে ধীরে দৌড়ানো বা ব্যায়াম করা",
+    forms: {
+      base: { en: "jog", bn: "জগ" },
+      past: { en: "jogged", bn: "জগড" },
+      participle: { en: "jogged", bn: "জগড" },
+      third: { en: "jogs", bn: "জগস" },
+      ing: { en: "jogging", bn: "জগিং" }
+    }
+  },
+  {
+    word: "join",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to link, connect, or become a member of",
+    meaningBn: "যোগদান করা বা যুক্ত হওয়া",
+    forms: {
+      base: { en: "join", bn: "জয়েন" },
+      past: { en: "joined", bn: "জয়েনড" },
+      participle: { en: "joined", bn: "জয়েনড" },
+      third: { en: "joins", bn: "জয়েনস" },
+      ing: { en: "joining", bn: "জয়েনিং" }
+    }
+  },
+  {
+    word: "joke",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make jokes; talk humorously or flippantly",
+    meaningBn: "রসিকতা বা ঠাট্টা করা",
+    forms: {
+      base: { en: "joke", bn: "জোক" },
+      past: { en: "joked", bn: "জোকড" },
+      participle: { en: "joked", bn: "জোকড" },
+      third: { en: "jokes", bn: "জোকস" },
+      ing: { en: "joking", bn: "জোকিং" }
+    }
+  },
+  {
+    word: "judge",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to form an opinion or conclusion about",
+    meaningBn: "বিচার করা বা মূল্যায়ন করা",
+    forms: {
+      base: { en: "judge", bn: "জাজ" },
+      past: { en: "judged", bn: "জাজড" },
+      participle: { en: "judged", bn: "জাজড" },
+      third: { en: "judges", bn: "জাজেস" },
+      ing: { en: "judging", bn: "জাজিং" }
+    }
+  },
+  {
+    word: "juggle",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to continuously toss into the air and catch a number of objects",
+    meaningBn: "ভেলকি দেখানো বা একসাথে অনেক কাজ সামলানো",
+    forms: {
+      base: { en: "juggle", bn: "জা-গল" },
+      past: { en: "juggled", bn: "জা-গলড" },
+      participle: { en: "juggled", bn: "জা-গলড" },
+      third: { en: "juggles", bn: "জা-গলস" },
+      ing: { en: "juggling", bn: "জা-গলিং" }
+    }
+  },
+  {
+    word: "justify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to show or prove to be right or reasonable",
+    meaningBn: "ন্যায্যতা প্রমাণ করা বা সমর্থন করা",
+    forms: {
+      base: { en: "justify", bn: "জাস-টি-ফাই" },
+      past: { en: "justified", bn: "জাস-টি-ফাইড" },
+      participle: { en: "justified", bn: "জাস-টি-ফাইড" },
+      third: { en: "justifies", bn: "জাস-টি-ফাইজ" },
+      ing: { en: "justifying", bn: "জাস-টি-ফাইং" }
+    }
+  },
   {
     word: "jump",
     type: "regular",
@@ -7569,12 +7719,102 @@ const VERBS_DATA = [
       ing: { en: "keeping", bn: "কিপিং" }
     }
   },
+    {
+    word: "kick",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to strike or propel forcibly with the foot",
+    meaningBn: "লাথি মারা",
+    forms: {
+      base: { en: "kick", bn: "কিক" },
+      past: { en: "kicked", bn: "কিকড" },
+      participle: { en: "kicked", bn: "কিকড" },
+      third: { en: "kicks", bn: "কিকস" },
+      ing: { en: "kicking", bn: "কিকিং" }
+    }
+  },
+  {
+    word: "kill",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause the death of a living thing",
+    meaningBn: "হত্যা করা বা মেরে ফেলা",
+    forms: {
+      base: { en: "kill", bn: "কিল" },
+      past: { en: "killed", bn: "কিলড" },
+      participle: { en: "killed", bn: "কিলড" },
+      third: { en: "kills", bn: "কিলস" },
+      ing: { en: "killing", bn: "কিলিং" }
+    }
+  },
+  {
+    word: "kiss",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to touch with the lips as a sign of love or greeting",
+    meaningBn: "চুম্বন করা",
+    forms: {
+      base: { en: "kiss", bn: "কিস" },
+      past: { en: "kissed", bn: "কিসড" },
+      participle: { en: "kissed", bn: "কিসড" },
+      third: { en: "kisses", bn: "কিসেস" },
+      ing: { en: "kissing", bn: "কিসিং" }
+    }
+  },
+  {
+    word: "kneel",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to fall or rest on the knees",
+    meaningBn: "হাঁটু গেড়ে বসা",
+    forms: {
+      base: { en: "kneel", bn: "নিল" },
+      past: { en: "knelt", bn: "নেল্ট" },
+      participle: { en: "knelt", bn: "নেল্ট" },
+      third: { en: "kneels", bn: "নিলস" },
+      ing: { en: "kneeling", bn: "নিলিং" }
+    }
+  },
+  {
+    word: "knit",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to make a garment by interlocking loops of yarn",
+    meaningBn: "বোনা বা সেলাই করা",
+    forms: {
+      base: { en: "knit", bn: "নিট" },
+      past: { en: "knit", bn: "নিট" },
+      participle: { en: "knit", bn: "নিট" },
+      third: { en: "knits", bn: "নিটস" },
+      ing: { en: "knitting", bn: "নিটিং" }
+    }
+  },
+  {
+    word: "knock",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to strike a surface noisily to attract attention",
+    meaningBn: "কড়া নাড়া বা আঘাত করা",
+    forms: {
+      base: { en: "knock", bn: "নক" },
+      past: { en: "knocked", bn: "নকড" },
+      participle: { en: "knocked", bn: "নকড" },
+      third: { en: "knocks", bn: "নকস" },
+      ing: { en: "knocking", bn: "নকিং" }
+    }
+  },
   {
     word: "know",
     type: "irregular",
     pattern: "all-different",
-    patternLabel: "All 3 forms different",
-    meaningEn: "to be aware of through observation or information",
+    patternLabel: "All forms different",
+    meaningEn: "to be aware of through observation, inquiry, or information",
     meaningBn: "জানা বা চেনা",
     forms: {
       base: { en: "know", bn: "নো" },
@@ -7585,6 +7825,96 @@ const VERBS_DATA = [
     }
   },
   // === L ===
+  {
+    word: "lade",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to load cargo onto a ship or vehicle",
+    meaningBn: "বোঝাই করা বা মাল তোলা",
+    forms: {
+      base: { en: "lade", bn: "লেইড" },
+      past: { en: "laded", bn: "লেইডেড" },
+      participle: { en: "laden", bn: "লেইডেন" },
+      third: { en: "lades", bn: "লেইডস" },
+      ing: { en: "lading", bn: "লেইডিং" }
+    }
+  },
+  {
+    word: "land",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to come down through the air and rest on the ground",
+    meaningBn: "অবতরণ করা বা মাটিতে নামা",
+    forms: {
+      base: { en: "land", bn: "ল্যান্ড" },
+      past: { en: "landed", bn: "ল্যান্ডেড" },
+      participle: { en: "landed", bn: "ল্যান্ডেড" },
+      third: { en: "lands", bn: "ল্যান্ডস" },
+      ing: { en: "landing", bn: "ল্যান্ডিং" }
+    }
+  },
+  {
+    word: "last",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to continue for a specified period of time",
+    meaningBn: "স্থায়ী হওয়া বা টেকা",
+    forms: {
+      base: { en: "last", bn: "লাস্ট" },
+      past: { en: "lasted", bn: "লাস্টেড" },
+      participle: { en: "lasted", bn: "লাস্টেড" },
+      third: { en: "lasts", bn: "লাস্টস" },
+      ing: { en: "lasting", bn: "লাস্টিং" }
+    }
+  },
+  {
+    word: "latch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fasten a door or gate with a latch",
+    meaningBn: "খিল লাগানো বা আটকে দেওয়া",
+    forms: {
+      base: { en: "latch", bn: "ল্যাচ" },
+      past: { en: "latched", bn: "ল্যাচড" },
+      participle: { en: "latched", bn: "ল্যাচড" },
+      third: { en: "latches", bn: "ল্যাচেস" },
+      ing: { en: "latching", bn: "ল্যাচিং" }
+    }
+  },
+  {
+    word: "laugh",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make sounds of amusement or joy",
+    meaningBn: "হাসা",
+    forms: {
+      base: { en: "laugh", bn: "লাফ" },
+      past: { en: "laughed", bn: "লাফড" },
+      participle: { en: "laughed", bn: "লাফড" },
+      third: { en: "laughs", bn: "লাফস" },
+      ing: { en: "laughing", bn: "লাফিং" }
+    }
+  },
+  {
+    word: "lay",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to put something down gently or carefully",
+    meaningBn: "রাখা বা ডিম পাড়া",
+    forms: {
+      base: { en: "lay", bn: "লে" },
+      past: { en: "laid", bn: "লেইড" },
+      participle: { en: "laid", bn: "লেইড" },
+      third: { en: "lays", bn: "লেজ" },
+      ing: { en: "laying", bn: "লেয়িং" }
+    }
+  },
   {
     word: "leave",
     type: "irregular",
@@ -7598,6 +7928,306 @@ const VERBS_DATA = [
       participle: { en: "left", bn: "লেফট" },
       third: { en: "leaves", bn: "লিভস" },
       ing: { en: "leaving", bn: "লিভিং" }
+    }
+  },
+  {
+    word: "lead",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to guide or show the way to others",
+    meaningBn: "নেতৃত্ব দেওয়া বা পথ দেখানো",
+    forms: {
+      base: { en: "lead", bn: "লিড" },
+      past: { en: "led", bn: "লেড" },
+      participle: { en: "led", bn: "লেড" },
+      third: { en: "leads", bn: "লিডস" },
+      ing: { en: "leading", bn: "লিডিং" }
+    }
+  },
+  {
+    word: "leak",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to accidentally allow liquid or gas to escape",
+    meaningBn: "ফাঁস হওয়া বা চুঁইয়ে পড়া",
+    forms: {
+      base: { en: "leak", bn: "লিক" },
+      past: { en: "leaked", bn: "লিকড" },
+      participle: { en: "leaked", bn: "লিকড" },
+      third: { en: "leaks", bn: "লিকস" },
+      ing: { en: "leaking", bn: "লিকিং" }
+    }
+  },
+  {
+    word: "lean",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to incline or bend from a vertical position",
+    meaningBn: "হেলান দেওয়া বা ঝুঁকে পড়া",
+    forms: {
+      base: { en: "lean", bn: "লিন" },
+      past: { en: "leant", bn: "লেনট" },
+      participle: { en: "leant", bn: "লেনট" },
+      third: { en: "leans", bn: "লিনস" },
+      ing: { en: "leaning", bn: "লিনিং" }
+    }
+  },
+  {
+    word: "leap",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to jump or spring a long way",
+    meaningBn: "লাফ দেওয়া বা লম্ফ দেওয়া",
+    forms: {
+      base: { en: "leap", bn: "লিপ" },
+      past: { en: "leapt", bn: "লেপ্ট" },
+      participle: { en: "leapt", bn: "লেপ্ট" },
+      third: { en: "leaps", bn: "লিপস" },
+      ing: { en: "leaping", bn: "লিপিং" }
+    }
+  },
+  {
+    word: "learn",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to gain knowledge or skill through study or experience",
+    meaningBn: "শেখা বা জ্ঞান অর্জন করা",
+    forms: {
+      base: { en: "learn", bn: "লার্ন" },
+      past: { en: "learnt", bn: "লার্নট" },
+      participle: { en: "learnt", bn: "লার্নট" },
+      third: { en: "learns", bn: "লার্নস" },
+      ing: { en: "learning", bn: "লার্নিং" }
+    }
+  },
+  {
+    word: "leave",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to go away from a place or person",
+    meaningBn: "ত্যাগ করা বা চলে যাওয়া",
+    forms: {
+      base: { en: "leave", bn: "লিভ" },
+      past: { en: "left", bn: "লেফট" },
+      participle: { en: "left", bn: "লেফট" },
+      third: { en: "leaves", bn: "লিভস" },
+      ing: { en: "leaving", bn: "লিভিং" }
+    }
+  },
+  {
+    word: "leer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look or gaze in an unpleasant or malicious way",
+    meaningBn: "আড়চোখে বা কুনজরে তাকানো",
+    forms: {
+      base: { en: "leer", bn: "লিয়ার" },
+      past: { en: "leered", bn: "লিয়ার্ড" },
+      participle: { en: "leered", bn: "লিয়ার্ড" },
+      third: { en: "leers", bn: "লিয়ার্স" },
+      ing: { en: "leering", bn: "লিয়ারিং" }
+    }
+  },
+  {
+    word: "lend",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to grant the temporary use of something",
+    meaningBn: "ধার দেওয়া",
+    forms: {
+      base: { en: "lend", bn: "লেন্ড" },
+      past: { en: "lent", bn: "লেন্ট" },
+      participle: { en: "lent", bn: "লেন্ট" },
+      third: { en: "lends", bn: "লেন্ডস" },
+      ing: { en: "lending", bn: "লেন্ডিং" }
+    }
+  },
+  {
+    word: "let",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to allow or permit someone to do something",
+    meaningBn: "অনুমতি দেওয়া বা করতে দেওয়া",
+    forms: {
+      base: { en: "let", bn: "লেট" },
+      past: { en: "let", bn: "লেট" },
+      participle: { en: "let", bn: "লেট" },
+      third: { en: "lets", bn: "লেটস" },
+      ing: { en: "letting", bn: "লেটিং" }
+    }
+  },
+  {
+    word: "lick",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to pass the tongue over something",
+    meaningBn: "চাটা বা জিভ দিয়ে চাটা",
+    forms: {
+      base: { en: "lick", bn: "লিক" },
+      past: { en: "licked", bn: "লিকড" },
+      participle: { en: "licked", bn: "লিকড" },
+      third: { en: "licks", bn: "লিকস" },
+      ing: { en: "licking", bn: "লিকিং" }
+    }
+  },
+  {
+    word: "lie",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to be in a horizontal or resting position",
+    meaningBn: "শুয়ে থাকা বা শায়িত হওয়া",
+    forms: {
+      base: { en: "lie", bn: "লাই" },
+      past: { en: "lay", bn: "লে" },
+      participle: { en: "lain", bn: "লেইন" },
+      third: { en: "lies", bn: "লাইজ" },
+      ing: { en: "lying", bn: "লাইং" }
+    }
+  },
+  {
+    word: "lift",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to raise to a higher position or level",
+    meaningBn: "তোলা বা ওপরে ওঠানো",
+    forms: {
+      base: { en: "lift", bn: "লিফট" },
+      past: { en: "lifted", bn: "লিফটেড" },
+      participle: { en: "lifted", bn: "লিফটেড" },
+      third: { en: "lifts", bn: "লিফটস" },
+      ing: { en: "lifting", bn: "লিফটিং" }
+    }
+  },
+  {
+    word: "light",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to ignite or provide illumination",
+    meaningBn: "আলো জ্বালানো বা প্রজ্বলিত করা",
+    forms: {
+      base: { en: "light", bn: "লাইট" },
+      past: { en: "lit", bn: "লিট" },
+      participle: { en: "lit", bn: "লিট" },
+      third: { en: "lights", bn: "লাইটস" },
+      ing: { en: "lighting", bn: "লাইটিং" }
+    }
+  },
+  {
+    word: "like",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to find agreeable, enjoyable, or satisfactory",
+    meaningBn: "পছন্দ করা",
+    forms: {
+      base: { en: "like", bn: "লাইক" },
+      past: { en: "liked", bn: "লাইকড" },
+      participle: { en: "liked", bn: "লাইকড" },
+      third: { en: "likes", bn: "লাইকস" },
+      ing: { en: "liking", bn: "লাইকিং" }
+    }
+  },
+    {
+    word: "limp",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to walk with difficulty because of an injured leg or foot",
+    meaningBn: "খোঁড়ানো বা খুঁড়িয়ে হাঁটা",
+    forms: {
+      base: { en: "limp", bn: "লিম্প" },
+      past: { en: "limped", bn: "লিম্পড" },
+      participle: { en: "limped", bn: "লিম্পড" },
+      third: { en: "limps", bn: "লিম্পস" },
+      ing: { en: "limping", bn: "লিম্পিং" }
+    }
+  },
+  {
+    word: "listen",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give one's attention to a sound",
+    meaningBn: "মনোযোগ দিয়ে শোনা",
+    forms: {
+      base: { en: "listen", bn: "লিসেন" },
+      past: { en: "listened", bn: "লিসেনড" },
+      participle: { en: "listened", bn: "লিসেনড" },
+      third: { en: "listens", bn: "লিসেনস" },
+      ing: { en: "listening", bn: "লিসেনিং" }
+    }
+  },
+  {
+    word: "live",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to remain alive or make one's home in a place",
+    meaningBn: "বাস করা বা বেঁচে থাকা",
+    forms: {
+      base: { en: "live", bn: "লিভ" },
+      past: { en: "lived", bn: "লিভড" },
+      participle: { en: "lived", bn: "লিভড" },
+      third: { en: "lives", bn: "লিভস" },
+      ing: { en: "living", bn: "লিভিং" }
+    }
+  },
+  {
+    word: "look",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to direct one's gaze toward someone or something",
+    meaningBn: "তাকানো বা দেখা",
+    forms: {
+      base: { en: "look", bn: "লুক" },
+      past: { en: "looked", bn: "লুকড" },
+      participle: { en: "looked", bn: "লুকড" },
+      third: { en: "looks", bn: "লুকস" },
+      ing: { en: "looking", bn: "লুকিং" }
+    }
+  },
+  {
+    word: "lose",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to be deprived of or cease to have something",
+    meaningBn: "হারানো বা হেরে যাওয়া",
+    forms: {
+      base: { en: "lose", bn: "লুজ" },
+      past: { en: "lost", bn: "লস্ট" },
+      participle: { en: "lost", bn: "লস্ট" },
+      third: { en: "loses", bn: "লুজেস" },
+      ing: { en: "losing", bn: "লুজিং" }
+    }
+  },
+  {
+    word: "love",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to feel deep affection for someone or something",
+    meaningBn: "ভালোবাসা",
+    forms: {
+      base: { en: "love", bn: "লাভ" },
+      past: { en: "loved", bn: "লাভড" },
+      participle: { en: "loved", bn: "লাভড" },
+      third: { en: "loves", bn: "লাভস" },
+      ing: { en: "loving", bn: "লাভিং" }
     }
   },
   // === M ===
@@ -7616,7 +8246,562 @@ const VERBS_DATA = [
       ing: { en: "making", bn: "মেকিং" }
     }
   },
+  {
+    word: "magnify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make something appear larger than it is",
+    meaningBn: "বড় করে দেখানো বা বিবর্ধিত করা",
+    forms: {
+      base: { en: "magnify", bn: "ম্যাগনিফাই" },
+      past: { en: "magnified", bn: "ম্যাগনিফাইড" },
+      participle: { en: "magnified", bn: "ম্যাগনিফাইড" },
+      third: { en: "magnifies", bn: "ম্যাগনিফাইজ" },
+      ing: { en: "magnifying", bn: "ম্যাগনিফাইং" }
+    }
+  },
+  {
+    word: "maintain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep something in good condition or at the same level",
+    meaningBn: "বজায় রাখা বা রক্ষণাবেক্ষণ করা",
+    forms: {
+      base: { en: "maintain", bn: "মেইনটেইন" },
+      past: { en: "maintained", bn: "মেইনটেইন্ড" },
+      participle: { en: "maintained", bn: "মেইনটেইন্ড" },
+      third: { en: "maintains", bn: "মেইনটেইনস" },
+      ing: { en: "maintaining", bn: "মেইনটেইনিং" }
+    }
+  },
+  {
+    word: "manage",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be in charge of or succeed in doing something",
+    meaningBn: "পরিচালনা করা বা সামলানো",
+    forms: {
+      base: { en: "manage", bn: "ম্যানেজ" },
+      past: { en: "managed", bn: "ম্যানেজড" },
+      participle: { en: "managed", bn: "ম্যানেজড" },
+      third: { en: "manages", bn: "ম্যানেজেস" },
+      ing: { en: "managing", bn: "ম্যানেজিং" }
+    }
+  },
+  {
+    word: "march",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to walk in a military manner with a regular measured tread",
+    meaningBn: "কুচকাওয়াজ করা বা সারিবদ্ধভাবে হাঁটা",
+    forms: {
+      base: { en: "march", bn: "মার্চ" },
+      past: { en: "marched", bn: "মার্চড" },
+      participle: { en: "marched", bn: "মার্চড" },
+      third: { en: "marches", bn: "মার্চেস" },
+      ing: { en: "marching", bn: "মার্চিং" }
+    }
+  },
+  {
+    word: "mark",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a visible impression or stain on something",
+    meaningBn: "দাগ দেওয়া বা চিহ্নিত করা",
+    forms: {
+      base: { en: "mark", bn: "মার্ক" },
+      past: { en: "marked", bn: "মার্কড" },
+      participle: { en: "marked", bn: "মার্কড" },
+      third: { en: "marks", bn: "মার্কস" },
+      ing: { en: "marking", bn: "মার্কিং" }
+    }
+  },
+  {
+    word: "marry",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to join in marriage",
+    meaningBn: "বিয়ে করা",
+    forms: {
+      base: { en: "marry", bn: "ম্যারি" },
+      past: { en: "married", bn: "ম্যারিড" },
+      participle: { en: "married", bn: "ম্যারিড" },
+      third: { en: "marries", bn: "ম্যারিজ" },
+      ing: { en: "marrying", bn: "ম্যারিইং" }
+    }
+  },
+  {
+    word: "mash",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to reduce food to a soft mass by crushing it",
+    meaningBn: "ভর্তা করা বা পিষে নরম করা",
+    forms: {
+      base: { en: "mash", bn: "ম্যাশ" },
+      past: { en: "mashed", bn: "ম্যাশড" },
+      participle: { en: "mashed", bn: "ম্যাশড" },
+      third: { en: "mashes", bn: "ম্যাশেস" },
+      ing: { en: "mashing", bn: "ম্যাশিং" }
+    }
+  },
+  {
+    word: "match",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to correspond or cause to correspond in essential respects",
+    meaningBn: "মিলানো বা মানানসই হওয়া",
+    forms: {
+      base: { en: "match", bn: "ম্যাচ" },
+      past: { en: "matched", bn: "ম্যাচড" },
+      participle: { en: "matched", bn: "ম্যাচড" },
+      third: { en: "matches", bn: "ম্যাচেস" },
+      ing: { en: "matching", bn: "ম্যাচিং" }
+    }
+  },
+  {
+    word: "matter",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be of importance or have significance",
+    meaningBn: "গুরুত্বপূর্ণ হওয়া বা কিছু এসে যাওয়া",
+    forms: {
+      base: { en: "matter", bn: "ম্যাটার" },
+      past: { en: "mattered", bn: "ম্যাটার্ড" },
+      participle: { en: "mattered", bn: "ম্যাটার্ড" },
+      third: { en: "matters", bn: "ম্যাটার্স" },
+      ing: { en: "mattering", bn: "ম্যাটারিং" }
+    }
+  },
+  {
+    word: "mean",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to intend to convey or refer to a particular thing",
+    meaningBn: "বোঝানো বা অর্থ প্রকাশ করা",
+    forms: {
+      base: { en: "mean", bn: "মিন" },
+      past: { en: "meant", bn: "মেন্ট" },
+      participle: { en: "meant", bn: "মেন্ট" },
+      third: { en: "means", bn: "মিনস" },
+      ing: { en: "meaning", bn: "মিনিং" }
+    }
+  },
+  {
+    word: "measure",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to ascertain the size, amount, or degree of something",
+    meaningBn: "মাপা বা পরিমাপ করা",
+    forms: {
+      base: { en: "measure", bn: "মেজার" },
+      past: { en: "measured", bn: "মেজার্ড" },
+      participle: { en: "measured", bn: "মেজার্ড" },
+      third: { en: "measures", bn: "মেজার্স" },
+      ing: { en: "measuring", bn: "মেজারিং" }
+    }
+  },
+  {
+    word: "meet",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to come into the presence or company of someone",
+    meaningBn: "দেখা করা বা সাক্ষাৎ করা",
+    forms: {
+      base: { en: "meet", bn: "মিট" },
+      past: { en: "met", bn: "মেট" },
+      participle: { en: "met", bn: "মেট" },
+      third: { en: "meets", bn: "মিটস" },
+      ing: { en: "meeting", bn: "মিটিং" }
+    }
+  },
+  {
+    word: "melt",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to become liquefied by heat",
+    meaningBn: "গলে যাওয়া বা গলানো",
+    forms: {
+      base: { en: "melt", bn: "মেল্ট" },
+      past: { en: "melted", bn: "মেল্টেড" },
+      participle: { en: "melted", bn: "মেল্টেড" },
+      third: { en: "melts", bn: "মেল্টস" },
+      ing: { en: "melting", bn: "মেল্টিং" }
+    }
+  },
+  {
+    word: "mention",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to refer to something briefly and without going into detail",
+    meaningBn: "উল্লেখ করা",
+    forms: {
+      base: { en: "mention", bn: "মেনশন" },
+      past: { en: "mentioned", bn: "মেনশনড" },
+      participle: { en: "mentioned", bn: "মেনশনড" },
+      third: { en: "mentions", bn: "মেনশনস" },
+      ing: { en: "mentioning", bn: "মেনশনিং" }
+    }
+  },
+  {
+    word: "merge",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to combine or cause to combine to form a single entity",
+    meaningBn: "একত্রিত করা বা মিশে যাওয়া",
+    forms: {
+      base: { en: "merge", bn: "মার্জ" },
+      past: { en: "merged", bn: "মার্জড" },
+      participle: { en: "merged", bn: "মার্জড" },
+      third: { en: "merges", bn: "মার্জেস" },
+      ing: { en: "merging", bn: "মার্জিং" }
+    }
+  },
+  {
+    word: "mew",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a characteristic high-pitched crying noise like a cat",
+    meaningBn: "মিউ মিউ করে ডাকা",
+    forms: {
+      base: { en: "mew", bn: "মিউ" },
+      past: { en: "mewed", bn: "মিউড" },
+      participle: { en: "mewed", bn: "মিউড" },
+      third: { en: "mews", bn: "মিউজ" },
+      ing: { en: "mewing", bn: "মিউইং" }
+    }
+  },
+  {
+    word: "migrate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move from one region or habitat to another",
+    meaningBn: "পরিযান করা বা দেশান্তরিত হওয়া",
+    forms: {
+      base: { en: "migrate", bn: "মাইগ্রেট" },
+      past: { en: "migrated", bn: "মাইগ্রেটেড" },
+      participle: { en: "migrated", bn: "মাইগ্রেটেড" },
+      third: { en: "migrates", bn: "মাইগ্রেটস" },
+      ing: { en: "migrating", bn: "মাইগ্রেটিং" }
+    }
+  },
+  {
+    word: "milk",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to draw milk from a cow or other animal",
+    meaningBn: "দুধ দোয়ানো",
+    forms: {
+      base: { en: "milk", bn: "মিল্ক" },
+      past: { en: "milked", bn: "মিল্কড" },
+      participle: { en: "milked", bn: "মিল্কড" },
+      third: { en: "milks", bn: "মিল্কস" },
+      ing: { en: "milking", bn: "মিল্কিং" }
+    }
+  },
+  {
+    word: "mind",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be distressed, annoyed, or worried by something",
+    meaningBn: "কিছু মনে করা বা আপত্তি করা",
+    forms: {
+      base: { en: "mind", bn: "মাইন্ড" },
+      past: { en: "minded", bn: "মাইন্ডেড" },
+      participle: { en: "minded", bn: "মাইন্ডেড" },
+      third: { en: "minds", bn: "মাইন্ডস" },
+      ing: { en: "minding", bn: "মাইন্ডিং" }
+    }
+  },
+  {
+    word: "mislead",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to cause someone to have a wrong idea or impression",
+    meaningBn: "বিভ্রান্ত করা বা ভুল পথে চালিত করা",
+    forms: {
+      base: { en: "mislead", bn: "মিসলিড" },
+      past: { en: "misled", bn: "মিসলেড" },
+      participle: { en: "misled", bn: "মিসলেড" },
+      third: { en: "misleads", bn: "মিসলিডস" },
+      ing: { en: "misleading", bn: "মিসলিডিং" }
+    }
+  },
+    {
+    word: "miss",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fail to hit, reach, or come into contact with something",
+    meaningBn: "মিস করা বা লক্ষ্যভ্রষ্ট হওয়া",
+    forms: {
+      base: { en: "miss", bn: "মিস" },
+      past: { en: "missed", bn: "মিসড" },
+      participle: { en: "missed", bn: "মিসড" },
+      third: { en: "misses", bn: "মিসেস" },
+      ing: { en: "missing", bn: "মিসিং" }
+    }
+  },
+  {
+    word: "mistake",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to be wrong about or misinterpret something",
+    meaningBn: "ভুল করা বা ভুল বোঝা",
+    forms: {
+      base: { en: "mistake", bn: "মিসটেক" },
+      past: { en: "mistook", bn: "মিসটুক" },
+      participle: { en: "mistaken", bn: "মিসটেকেন" },
+      third: { en: "mistakes", bn: "মিসটেকস" },
+      ing: { en: "mistaking", bn: "মিসটেকিং" }
+    }
+  },
+  {
+    word: "misuse",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to use something in the wrong way or for the wrong purpose",
+    meaningBn: "অপব্যবহার করা",
+    forms: {
+      base: { en: "misuse", bn: "মিসইউজ" },
+      past: { en: "misused", bn: "মিসইউজড" },
+      participle: { en: "misused", bn: "মিসইউজড" },
+      third: { en: "misuses", bn: "মিসইউজেস" },
+      ing: { en: "misusing", bn: "মিসইউজিং" }
+    }
+  },
+  {
+    word: "mix",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to combine or put together to form one substance or mass",
+    meaningBn: "মেশানো বা মিশ্রিত করা",
+    forms: {
+      base: { en: "mix", bn: "মিক্স" },
+      past: { en: "mixed", bn: "মিক্সড" },
+      participle: { en: "mixed", bn: "মিক্সড" },
+      third: { en: "mixes", bn: "মিক্সেস" },
+      ing: { en: "mixing", bn: "মিক্সিং" }
+    }
+  },
+  {
+    word: "moan",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a long, low sound expressing physical or mental suffering",
+    meaningBn: "আর্তনাদ করা বা গোঙানো",
+    forms: {
+      base: { en: "moan", bn: "মোন" },
+      past: { en: "moaned", bn: "মোনড" },
+      participle: { en: "moaned", bn: "মোনড" },
+      third: { en: "moans", bn: "মোনস" },
+      ing: { en: "moaning", bn: "মোনিং" }
+    }
+  },
+  {
+    word: "modify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make partial or minor changes to something",
+    meaningBn: "পরিবর্তন বা পরিমার্জন করা",
+    forms: {
+      base: { en: "modify", bn: "মডিফাই" },
+      past: { en: "modified", bn: "মডিফাইড" },
+      participle: { en: "modified", bn: "মডিফাইড" },
+      third: { en: "modifies", bn: "মডিফাইজ" },
+      ing: { en: "modifying", bn: "মডিফাইং" }
+    }
+  },
+  {
+    word: "moo",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make the characteristic deep vocal sound of a cow",
+    meaningBn: "হাম্বা রব করা",
+    forms: {
+      base: { en: "moo", bn: "মু" },
+      past: { en: "mooed", bn: "মুড" },
+      participle: { en: "mooed", bn: "মুড" },
+      third: { en: "moos", bn: "মুজ" },
+      ing: { en: "mooing", bn: "মুইং" }
+    }
+  },
+  {
+    word: "motivate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to provide someone with a reason for doing something",
+    meaningBn: "অনুপ্রাণিত করা বা উৎসাহ দেওয়া",
+    forms: {
+      base: { en: "motivate", bn: "মোটিভেট" },
+      past: { en: "motivated", bn: "মোটিভেটেড" },
+      participle: { en: "motivated", bn: "মোটিভেটেড" },
+      third: { en: "motivates", bn: "মোটিভেটস" },
+      ing: { en: "motivating", bn: "মোটিভেটিং" }
+    }
+  },
+  {
+    word: "mould",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to form an object out of malleable material",
+    meaningBn: "ছাঁচে ঢালা বা গড়ে তোলা",
+    forms: {
+      base: { en: "mould", bn: "মোল্ড" },
+      past: { en: "moulded", bn: "মোল্ডেড" },
+      participle: { en: "moulded", bn: "মোল্ডেড" },
+      third: { en: "moulds", bn: "মোল্ডস" },
+      ing: { en: "moulding", bn: "মোল্ডিং" }
+    }
+  },
+  {
+    word: "moult",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to shed old feathers, hair, or skin to make way for a new growth",
+    meaningBn: "পালক বা খোলস বদলানো",
+    forms: {
+      base: { en: "moult", bn: "মোল্ট" },
+      past: { en: "moulted", bn: "মোল্টেড" },
+      participle: { en: "moulted", bn: "মোল্টেড" },
+      third: { en: "moults", bn: "মোল্টস" },
+      ing: { en: "moulting", bn: "মোল্টিং" }
+    }
+  },
+  {
+    word: "move",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to go in a specified direction or manner; change position",
+    meaningBn: "নড়াচড়া করা বা স্থান পরিবর্তন করা",
+    forms: {
+      base: { en: "move", bn: "মুভ" },
+      past: { en: "moved", bn: "মুভড" },
+      participle: { en: "moved", bn: "মুভড" },
+      third: { en: "moves", bn: "মুভস" },
+      ing: { en: "moving", bn: "মুভিং" }
+    }
+  },
+  {
+    word: "mow",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to cut down grass or crops with a machine or scythe",
+    meaningBn: "ঘাস বা ফসল কাটা",
+    forms: {
+      base: { en: "mow", bn: "মো" },
+      past: { en: "mowed", bn: "মোড" },
+      participle: { en: "mown", bn: "মোন" },
+      third: { en: "mows", bn: "মোজ" },
+      ing: { en: "mowing", bn: "মোয়িং" }
+    }
+  },
+  {
+    word: "multiply",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to obtain from a number another that contains the first a specified number of times",
+    meaningBn: "গুণ করা বা সংখ্যায় বৃদ্ধি পাওয়া",
+    forms: {
+      base: { en: "multiply", bn: "মাল্টিপ্লাই" },
+      past: { en: "multiplied", bn: "মাল্টিপ্লাইড" },
+      participle: { en: "multiplied", bn: "মাল্টিপ্লাইড" },
+      third: { en: "multiplies", bn: "মাল্টিপ্লাইজ" },
+      ing: { en: "multiplying", bn: "মাল্টিপ্লাইং" }
+    }
+  },
+  {
+    word: "murmur",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to say something in a low, soft, or indistinct voice",
+    meaningBn: "বিড়বিড় করা বা ফিসফিস করে বলা",
+    forms: {
+      base: { en: "murmur", bn: "মারমার" },
+      past: { en: "murmured", bn: "মারমার্ড" },
+      participle: { en: "murmured", bn: "মারমার্ড" },
+      third: { en: "murmurs", bn: "মারমার্স" },
+      ing: { en: "murmuring", bn: "মারমারিং" }
+    }
+  },
    // === N ===
+  {
+    word: "nail",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fasten something with a nail or nails",
+    meaningBn: "পেরেক মারা বা আটকে দেওয়া",
+    forms: {
+      base: { en: "nail", bn: "নেইল" },
+      past: { en: "nailed", bn: "নেইলড" },
+      participle: { en: "nailed", bn: "নেইলড" },
+      third: { en: "nails", bn: "নেইলস" },
+      ing: { en: "nailing", bn: "নেইলিং" }
+    }
+  },
+  {
+    word: "nap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to sleep lightly or briefly, especially during the day",
+    meaningBn: "হালকা ঘুম দেওয়া বা ঝিমানো",
+    forms: {
+      base: { en: "nap", bn: "ন্যাপ" },
+      past: { en: "napped", bn: "ন্যাপড" },
+      participle: { en: "napped", bn: "ন্যাপড" },
+      third: { en: "naps", bn: "ন্যাপস" },
+      ing: { en: "napping", bn: "ন্যাপিং" }
+    }
+  },
+  {
+    word: "neglect",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fail to care for properly or pay attention to",
+    meaningBn: "অবহেলা করা বা উপেক্ষা করা",
+    forms: {
+      base: { en: "neglect", bn: "নেগলেক্ট" },
+      past: { en: "neglected", bn: "নেগলেক্টেড" },
+      participle: { en: "neglected", bn: "নেগলেক্টেড" },
+      third: { en: "neglects", bn: "নেগলেক্টস" },
+      ing: { en: "neglecting", bn: "নেগলেক্টিং" }
+    }
+  },
   {
     word: "need",
     type: "regular",
@@ -7632,7 +8817,292 @@ const VERBS_DATA = [
       ing: { en: "needing", bn: "নিডিং" }
     }
   },
+  {
+    word: "nip",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to pinch, squeeze, or bite sharply",
+    meaningBn: "চিমটি কাটা বা হালকা কামড় দেওয়া",
+    forms: {
+      base: { en: "nip", bn: "নিপ" },
+      past: { en: "nipped", bn: "নিপড" },
+      participle: { en: "nipped", bn: "নিপড" },
+      third: { en: "nips", bn: "নিপস" },
+      ing: { en: "nipping", bn: "নিপিং" }
+    }
+  },
+  {
+    word: "nod",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to lower and raise one's head slightly in agreement or greeting",
+    meaningBn: "মাথা নাড়ানো বা সম্মতি জানানো",
+    forms: {
+      base: { en: "nod", bn: "নড" },
+      past: { en: "nodded", bn: "নডেড" },
+      participle: { en: "nodded", bn: "নডেড" },
+      third: { en: "nods", bn: "নডস" },
+      ing: { en: "nodding", bn: "নডিং" }
+    }
+  },
+  {
+    word: "note",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to notice or pay particular attention to; write down",
+    meaningBn: "লক্ষ্য করা বা লিখে রাখা",
+    forms: {
+      base: { en: "note", bn: "নোট" },
+      past: { en: "noted", bn: "নোটেড" },
+      participle: { en: "noted", bn: "নোটেড" },
+      third: { en: "notes", bn: "নোটস" },
+      ing: { en: "noting", bn: "নোটিং" }
+    }
+  },
+  {
+    word: "notice",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to become aware of or observe something",
+    meaningBn: "লক্ষ্য করা বা নজরে আসা",
+    forms: {
+      base: { en: "notice", bn: "নোটিস" },
+      past: { en: "noticed", bn: "নোটিসড" },
+      participle: { en: "noticed", bn: "নোটিসড" },
+      third: { en: "notices", bn: "নোটিসেস" },
+      ing: { en: "noticing", bn: "নোটিসিং" }
+    }
+  },
+  {
+    word: "notify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to inform someone of something, typically in a formal or official manner",
+    meaningBn: "জানানো বা বিজ্ঞপ্তি দেওয়া",
+    forms: {
+      base: { en: "notify", bn: "নোটিফাই" },
+      past: { en: "notified", bn: "নোটিফাইড" },
+      participle: { en: "notified", bn: "নোটিফাইড" },
+      third: { en: "notifies", bn: "নোটিফাইজ" },
+      ing: { en: "notifying", bn: "নোটিফাইং" }
+    }
+  },
+  {
+    word: "nourish",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to provide with the food or other substances necessary for growth and health",
+    meaningBn: "পুষ্টি জোগানো বা লালন-পালন করা",
+    forms: {
+      base: { en: "nourish", bn: "নারিশ" },
+      past: { en: "nourished", bn: "নারিশড" },
+      participle: { en: "nourished", bn: "নারিশড" },
+      third: { en: "nourishes", bn: "নারিশেস" },
+      ing: { en: "nourishing", bn: "নারিশিং" }
+    }
+  },
+  {
+    word: "nurse",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give medical and other attention to a sick person",
+    meaningBn: "সেবা করা বা শুশ্রূষা করা",
+    forms: {
+      base: { en: "nurse", bn: "নার্স" },
+      past: { en: "nursed", bn: "নার্সড" },
+      participle: { en: "nursed", bn: "নার্সড" },
+      third: { en: "nurses", bn: "নার্সেস" },
+      ing: { en: "nursing", bn: "নার্সিং" }
+    }
+  },
   // === O ===
+  {
+    word: "obey",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to comply with the command, direction, or request of a person or law",
+    meaningBn: "মান্য করা বা আদেশ পালন করা",
+    forms: {
+      base: { en: "obey", bn: "ওবে" },
+      past: { en: "obeyed", bn: "ওবেইড" },
+      participle: { en: "obeyed", bn: "ওবেইড" },
+      third: { en: "obeys", bn: "ওবেজ" },
+      ing: { en: "obeying", bn: "ওবেয়িং" }
+    }
+  },
+  {
+    word: "oblige",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make someone legally or morally bound to an action or course of action",
+    meaningBn: "বাধ্য করা বা বাধিত করা",
+    forms: {
+      base: { en: "oblige", bn: "অবলাইজ" },
+      past: { en: "obliged", bn: "অবলাইজড" },
+      participle: { en: "obliged", bn: "অবলাইজড" },
+      third: { en: "obliges", bn: "অবলাইজেস" },
+      ing: { en: "obliging", bn: "অবলাইজিং" }
+    }
+  },
+  {
+    word: "observe",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to notice or perceive something and register it as being significant",
+    meaningBn: "পর্যবেক্ষণ করা বা পালন করা",
+    forms: {
+      base: { en: "observe", bn: "অবজার্ভ" },
+      past: { en: "observed", bn: "অবজার্ভড" },
+      participle: { en: "observed", bn: "অবজার্ভড" },
+      third: { en: "observes", bn: "অবজার্ভস" },
+      ing: { en: "observing", bn: "অবজার্ভিং" }
+    }
+  },
+  {
+    word: "obstruct",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to block an opening, path, road, etc.; be or get in the way of",
+    meaningBn: "বাধা দেওয়া বা পথ রোধ করা",
+    forms: {
+      base: { en: "obstruct", bn: "অবস্ট্রাক্ট" },
+      past: { en: "obstructed", bn: "অবস্ট্রাক্টেড" },
+      participle: { en: "obstructed", bn: "অবস্ট্রাক্টেড" },
+      third: { en: "obstructs", bn: "অবস্ট্রাক্টস" },
+      ing: { en: "obstructing", bn: "অবস্ট্রাক্টিং" }
+    }
+  },
+  {
+    word: "obtain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to get, acquire, or secure something",
+    meaningBn: "অর্জন করা বা লাভ করা",
+    forms: {
+      base: { en: "obtain", bn: "অবটেইন" },
+      past: { en: "obtained", bn: "অবটেইন্ড" },
+      participle: { en: "obtained", bn: "অবটেইন্ড" },
+      third: { en: "obtains", bn: "অবটেইনস" },
+      ing: { en: "obtaining", bn: "অবটেইনিং" }
+    }
+  },
+  {
+    word: "occupy",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to reside or have one's place of business in; fill or take up space or time",
+    meaningBn: "দখল করা বা অধিকার করে থাকা",
+    forms: {
+      base: { en: "occupy", bn: "অকুপাই" },
+      past: { en: "occupied", bn: "অকুপাইড" },
+      participle: { en: "occupied", bn: "অকুপাইড" },
+      third: { en: "occupies", bn: "অকুপাইজ" },
+      ing: { en: "occupying", bn: "অকুপাইং" }
+    }
+  },
+  {
+    word: "occur",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to happen or take place",
+    meaningBn: "ঘটা বা সংঘটিত হওয়া",
+    forms: {
+      base: { en: "occur", bn: "অকার" },
+      past: { en: "occurred", bn: "অকার্ড" },
+      participle: { en: "occurred", bn: "অকার্ড" },
+      third: { en: "occurs", bn: "অকার্স" },
+      ing: { en: "occurring", bn: "অকারিং" }
+    }
+  },
+  {
+    word: "offer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to present or proffer something for someone to accept or reject",
+    meaningBn: "প্রস্তাব দেওয়া বা নিবেদন করা",
+    forms: {
+      base: { en: "offer", bn: "অফার" },
+      past: { en: "offered", bn: "অফার্ড" },
+      participle: { en: "offered", bn: "অফার্ড" },
+      third: { en: "offers", bn: "অফার্স" },
+      ing: { en: "offering", bn: "অফারিং" }
+    }
+  },
+  {
+    word: "offset",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to counteract something by having an equal and opposite force or effect",
+    meaningBn: "ক্ষতিপূরণ করা বা সমতা বিধান করা",
+    forms: {
+      base: { en: "offset", bn: "অফসেট" },
+      past: { en: "offset", bn: "অফসেট" },
+      participle: { en: "offset", bn: "অফসেট" },
+      third: { en: "offsets", bn: "অফসেটস" },
+      ing: { en: "offsetting", bn: "অফসেটিং" }
+    }
+  },
+  {
+    word: "omit",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to leave out or exclude someone or something, either intentionally or forgetfully",
+    meaningBn: "বাদ দেওয়া বা বর্জন করা",
+    forms: {
+      base: { en: "omit", bn: "অমিট" },
+      past: { en: "omitted", bn: "অমিটেড" },
+      participle: { en: "omitted", bn: "অমিটেড" },
+      third: { en: "omits", bn: "অমিটস" },
+      ing: { en: "omitting", bn: "অমিটিং" }
+    }
+  },
+  {
+    word: "ooze",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to slowly trickle or seep out of something",
+    meaningBn: "চুঁইয়ে পড়া বা ক্ষরিত হওয়া",
+    forms: {
+      base: { en: "ooze", bn: "উজ" },
+      past: { en: "oozed", bn: "উজড" },
+      participle: { en: "oozed", bn: "উজড" },
+      third: { en: "oozes", bn: "উজেস" },
+      ing: { en: "oozing", bn: "উজিং" }
+    }
+  },
+  {
+    word: "operate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to control the functioning of a machine, process, or system",
+    meaningBn: "পরিচালনা করা বা চালানো",
+    forms: {
+      base: { en: "operate", bn: "অপারেট" },
+      past: { en: "operated", bn: "অপারেটেড" },
+      participle: { en: "operated", bn: "অপারেটেড" },
+      third: { en: "operates", bn: "অপারেটস" },
+      ing: { en: "operating", bn: "অপারেটিং" }
+    }
+  },
   {
     word: "open",
     type: "regular",
@@ -7648,7 +9118,502 @@ const VERBS_DATA = [
       ing: { en: "opening", bn: "ও-পেনিং" }
     }
   },
+  {
+    word: "opine",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to hold and state as one's opinion",
+    meaningBn: "মতামত প্রকাশ করা",
+    forms: {
+      base: { en: "opine", bn: "ওপাইন" },
+      past: { en: "opined", bn: "ওপাইন্ড" },
+      participle: { en: "opined", bn: "ওপাইন্ড" },
+      third: { en: "opines", bn: "ওপাইনস" },
+      ing: { en: "opining", bn: "ওপাইনিং" }
+    }
+  },
+  {
+    word: "oppress",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep someone in subjection and hardship, especially by the unjust exercise of authority",
+    meaningBn: "নির্যাতন বা নিপীড়ন করা",
+    forms: {
+      base: { en: "oppress", bn: "অপ্রেস" },
+      past: { en: "oppressed", bn: "অপ্রেসড" },
+      participle: { en: "oppressed", bn: "অপ্রেসড" },
+      third: { en: "oppresses", bn: "অপ্রেসেস" },
+      ing: { en: "oppressing", bn: "অপ্রেসিং" }
+    }
+  },
+  {
+    word: "opt",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a choice from a range of possibilities",
+    meaningBn: "বেছে নেওয়া বা পছন্দ করা",
+    forms: {
+      base: { en: "opt", bn: "অপ্ট" },
+      past: { en: "opted", bn: "অপ্টেড" },
+      participle: { en: "opted", bn: "অপ্টেড" },
+      third: { en: "opts", bn: "অপ্টস" },
+      ing: { en: "opting", bn: "অপ্টিং" }
+    }
+  },
+  {
+    word: "optimise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make the best or most effective use of a situation, opportunity, or resource",
+    meaningBn: "সর্বোত্তম ব্যবহার করা বা অনুকূল করা",
+    forms: {
+      base: { en: "optimise", bn: "অপ্টিমাইজ" },
+      past: { en: "optimised", bn: "অপ্টিমাইজড" },
+      participle: { en: "optimised", bn: "অপ্টিমাইজড" },
+      third: { en: "optimises", bn: "অপ্টিমাইজেস" },
+      ing: { en: "optimising", bn: "অপ্টিমাইজিং" }
+    }
+  },
+  {
+    word: "order",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give an authoritative direction or instruction to do something",
+    meaningBn: "আদেশ দেওয়া বা ফরমায়েশ করা",
+    forms: {
+      base: { en: "order", bn: "অর্ডার" },
+      past: { en: "ordered", bn: "অর্ডার্ড" },
+      participle: { en: "ordered", bn: "অর্ডার্ড" },
+      third: { en: "orders", bn: "অর্ডার্স" },
+      ing: { en: "ordering", bn: "অর্ডারিং" }
+    }
+  },
+  {
+    word: "organise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to arrange into a structured whole; order",
+    meaningBn: "সংগঠিত করা বা আয়োজন করা",
+    forms: {
+      base: { en: "organise", bn: "অর্গানাইজ" },
+      past: { en: "organised", bn: "অর্গানাইজড" },
+      participle: { en: "organised", bn: "অর্গানাইজড" },
+      third: { en: "organises", bn: "অর্গানাইজেস" },
+      ing: { en: "organising", bn: "অর্গানাইজিং" }
+    }
+  },
+  {
+    word: "originate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have a specified beginning; initiate",
+    meaningBn: "উৎপত্তি হওয়া বা শুরু হওয়া",
+    forms: {
+      base: { en: "originate", bn: "অরিজিনেট" },
+      past: { en: "originated", bn: "অরিজিনেটেড" },
+      participle: { en: "originated", bn: "অরিজিনেটেড" },
+      third: { en: "originates", bn: "অরিজিনেটস" },
+      ing: { en: "originating", bn: "অরিজিনেটিং" }
+    }
+  },
+  {
+    word: "output",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to produce, deliver, or supply data or goods",
+    meaningBn: "উৎপাদন করা বা ফলাফল প্রদান করা",
+    forms: {
+      base: { en: "output", bn: "আউটপুট" },
+      past: { en: "output", bn: "আউটপুট" },
+      participle: { en: "output", bn: "আউটপুট" },
+      third: { en: "outputs", bn: "আউটপুটস" },
+      ing: { en: "outputting", bn: "আউটপুটিং" }
+    }
+  },
+    {
+    word: "overflow",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to flow over the brim of a container or area",
+    meaningBn: "উপচে পড়া বা প্লাবিত হওয়া",
+    forms: {
+      base: { en: "overflow", bn: "ওভারফ্লো" },
+      past: { en: "overflowed", bn: "ওভারফ্লোড" },
+      participle: { en: "overflowed", bn: "ওভারফ্লোড" },
+      third: { en: "overflows", bn: "ওভারফ্লোজ" },
+      ing: { en: "overflowing", bn: "ওভারফ্লোয়িং" }
+    }
+  },
+  {
+    word: "overtake",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to catch up with and pass while traveling in the same direction",
+    meaningBn: "ছাড়িয়ে যাওয়া বা অতিক্রম করা",
+    forms: {
+      base: { en: "overtake", bn: "ওভারটেক" },
+      past: { en: "overtook", bn: "ওভারটুক" },
+      participle: { en: "overtaken", bn: "ওভারটেকেন" },
+      third: { en: "overtakes", bn: "ওভারটেকস" },
+      ing: { en: "overtaking", bn: "ওভারটেকিং" }
+    }
+  },
+  {
+    word: "owe",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have an obligation to pay or repay something in return for something received",
+    meaningBn: "ঋণী থাকা বা দেনা থাকা",
+    forms: {
+      base: { en: "owe", bn: "ও" },
+      past: { en: "owed", bn: "ওড" },
+      participle: { en: "owed", bn: "ওড" },
+      third: { en: "owes", bn: "ওজ" },
+      ing: { en: "owing", bn: "ওইং" }
+    }
+  },
+  {
+    word: "own",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have something as one's own; possess",
+    meaningBn: "মালিক হওয়া বা অধিকারী হওয়া",
+    forms: {
+      base: { en: "own", bn: "ওন" },
+      past: { en: "owned", bn: "ওনড" },
+      participle: { en: "owned", bn: "ওনড" },
+      third: { en: "owns", bn: "ওনস" },
+      ing: { en: "owning", bn: "ওনিং" }
+    }
+  },
+  {
+    word: "overcome",
+    type: "irregular",
+    pattern: "v1-v3-same",
+    patternLabel: "Base = Past participle",
+    meaningEn: "to succeed in dealing with a problem or difficulty",
+    meaningBn: "জয় করা বা কাটিয়ে ওঠা",
+    forms: {
+      base: { en: "overcome", bn: "ওভারকাম" },
+      past: { en: "overcame", bn: "ওভারকেম" },
+      participle: { en: "overcome", bn: "ওভারকাম" },
+      third: { en: "overcomes", bn: "ওভারকামস" },
+      ing: { en: "overcoming", bn: "ওভারকামিং" }
+    }
+  },
   // === P ===
+  {
+    word: "pacify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to quell the anger, agitation, or excitement of someone",
+    meaningBn: "শান্ত করা বা প্রশমিত করা",
+    forms: {
+      base: { en: "pacify", bn: "প্যাসিফাই" },
+      past: { en: "pacified", bn: "প্যাসিফাইড" },
+      participle: { en: "pacified", bn: "প্যাসিফাইড" },
+      third: { en: "pacifies", bn: "প্যাসিফাইজ" },
+      ing: { en: "pacifying", bn: "প্যাসিফাইং" }
+    }
+  },
+  {
+    word: "paint",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cover the surface of something with paint",
+    meaningBn: "রং করা বা ছবি আঁকা",
+    forms: {
+      base: { en: "paint", bn: "পেইন্ট" },
+      past: { en: "painted", bn: "পেইন্টেড" },
+      participle: { en: "painted", bn: "পেইন্টেড" },
+      third: { en: "paints", bn: "পেইন্টস" },
+      ing: { en: "painting", bn: "পেইন্টিং" }
+    }
+  },
+  {
+    word: "pardon",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to forgive or excuse a person, error, or offense",
+    meaningBn: "ক্ষমা করা বা মাফ করা",
+    forms: {
+      base: { en: "pardon", bn: "পার্ডন" },
+      past: { en: "pardoned", bn: "পার্ডনড" },
+      participle: { en: "pardoned", bn: "পার্ডনড" },
+      third: { en: "pardons", bn: "পার্ডনস" },
+      ing: { en: "pardoning", bn: "পার্ডনিং" }
+    }
+  },
+  {
+    word: "part",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move away from each other; divide or separate",
+    meaningBn: "আলাদা হওয়া বা বিদায় নেওয়া",
+    forms: {
+      base: { en: "part", bn: "পার্ট" },
+      past: { en: "parted", bn: "পার্টেড" },
+      participle: { en: "parted", bn: "পার্টেড" },
+      third: { en: "parts", bn: "পার্টস" },
+      ing: { en: "parting", bn: "পার্টিং" }
+    }
+  },
+  {
+    word: "partake",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to eat or drink something; join in an activity",
+    meaningBn: "অংশগ্রহণ করা বা আহার করা",
+    forms: {
+      base: { en: "partake", bn: "পারটেক" },
+      past: { en: "partook", bn: "পারটুক" },
+      participle: { en: "partaken", bn: "পারটেকেন" },
+      third: { en: "partakes", bn: "পারটেকস" },
+      ing: { en: "partaking", bn: "পারটেকিং" }
+    }
+  },
+  {
+    word: "participate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take part in an action or endeavor",
+    meaningBn: "অংশগ্রহণ করা বা যোগ দেওয়া",
+    forms: {
+      base: { en: "participate", bn: "পার্টিসিপেট" },
+      past: { en: "participated", bn: "পার্টিসিপেটেড" },
+      participle: { en: "participated", bn: "পার্টিসিপেটেড" },
+      third: { en: "participates", bn: "পার্টিসিপেটস" },
+      ing: { en: "participating", bn: "পার্টিসিপেটিং" }
+    }
+  },
+  {
+    word: "pass",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move or cause to move in a specified direction; succeed in an exam",
+    meaningBn: "অতিক্রম করা বা উত্তীর্ণ হওয়া",
+    forms: {
+      base: { en: "pass", bn: "পাস" },
+      past: { en: "passed", bn: "পাসড" },
+      participle: { en: "passed", bn: "পাসড" },
+      third: { en: "passes", bn: "পাসেস" },
+      ing: { en: "passing", bn: "পাসিং" }
+    }
+  },
+  {
+    word: "paste",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to coat or stick something with paste or glue",
+    meaningBn: "আঠা দিয়ে লাগানো বা সাঁটা",
+    forms: {
+      base: { en: "paste", bn: "পেস্ট" },
+      past: { en: "pasted", bn: "পেস্টেড" },
+      participle: { en: "pasted", bn: "পেস্টেড" },
+      third: { en: "pastes", bn: "পেস্টস" },
+      ing: { en: "pasting", bn: "পেস্টিং" }
+    }
+  },
+  {
+    word: "pat",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to touch quickly and gently with the flat of the hand",
+    meaningBn: "চাপড়ানো বা আদর করে হাত বোলানো",
+    forms: {
+      base: { en: "pat", bn: "প্যাট" },
+      past: { en: "patted", bn: "প্যাটেড" },
+      participle: { en: "patted", bn: "প্যাটেড" },
+      third: { en: "pats", bn: "প্যাটস" },
+      ing: { en: "patting", bn: "প্যাটিং" }
+    }
+  },
+  {
+    word: "patch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to mend or strengthen a hole or weak spot with a piece of material",
+    meaningBn: "তালি দেওয়া বা জোড়াতালি লাগানো",
+    forms: {
+      base: { en: "patch", bn: "প্যাচ" },
+      past: { en: "patched", bn: "প্যাচড" },
+      participle: { en: "patched", bn: "প্যাচড" },
+      third: { en: "patches", bn: "প্যাচেস" },
+      ing: { en: "patching", bn: "প্যাচিং" }
+    }
+  },
+  {
+    word: "pause",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to interrupt action or speech briefly",
+    meaningBn: "সাময়িক বিরতি নেওয়া বা থামা",
+    forms: {
+      base: { en: "pause", bn: "পজ" },
+      past: { en: "paused", bn: "পজড" },
+      participle: { en: "paused", bn: "পজড" },
+      third: { en: "pauses", bn: "পজেস" },
+      ing: { en: "pausing", bn: "পজিং" }
+    }
+  },
+  {
+    word: "pay",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to give someone money that is due for work done or goods received",
+    meaningBn: "পরিশোধ করা বা টাকা দেওয়া",
+    forms: {
+      base: { en: "pay", bn: "পে" },
+      past: { en: "paid", bn: "পেইড" },
+      participle: { en: "paid", bn: "পেইড" },
+      third: { en: "pays", bn: "পেজ" },
+      ing: { en: "paying", bn: "পেয়িং" }
+    }
+  },
+  {
+    word: "peep",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look quickly and furtively at something, especially through a narrow opening",
+    meaningBn: "উঁকি দেওয়া বা উঁকি মেরে দেখা",
+    forms: {
+      base: { en: "peep", bn: "পিপ" },
+      past: { en: "peeped", bn: "পিপড" },
+      participle: { en: "peeped", bn: "পিপড" },
+      third: { en: "peeps", bn: "পিপস" },
+      ing: { en: "peeping", bn: "পিপিং" }
+    }
+  },
+  {
+    word: "perish",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to suffer death, typically in a violent, sudden, or untimely way",
+    meaningBn: "ধ্বংস হওয়া বা মারা যাওয়া",
+    forms: {
+      base: { en: "perish", bn: "পেরিশ" },
+      past: { en: "perished", bn: "পেরিশড" },
+      participle: { en: "perished", bn: "পেরিশড" },
+      third: { en: "perishes", bn: "পেরিশেস" },
+      ing: { en: "perishing", bn: "পেরিশিং" }
+    }
+  },
+  {
+    word: "permit",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give authorization or consent to someone to do something",
+    meaningBn: "অনুমতি দেওয়া",
+    forms: {
+      base: { en: "permit", bn: "পারমিট" },
+      past: { en: "permitted", bn: "পারমিটেড" },
+      participle: { en: "permitted", bn: "পারমিটেড" },
+      third: { en: "permits", bn: "পারমিটস" },
+      ing: { en: "permitting", bn: "পারমিটিং" }
+    }
+  },
+  {
+    word: "persuade",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause someone to do something through reasoning or argument",
+    meaningBn: "প্ররোচিত করা বা রাজি করানো",
+    forms: {
+      base: { en: "persuade", bn: "পারসুয়েড" },
+      past: { en: "persuaded", bn: "পারসুয়েডেড" },
+      participle: { en: "persuaded", bn: "পারসুয়েডেড" },
+      third: { en: "persuades", bn: "পারসুয়েডস" },
+      ing: { en: "persuading", bn: "পারসুয়েডিং" }
+    }
+  },
+  {
+    word: "phone",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to call someone on the telephone",
+    meaningBn: "ফোন করা",
+    forms: {
+      base: { en: "phone", bn: "ফোন" },
+      past: { en: "phoned", bn: "ফোনড" },
+      participle: { en: "phoned", bn: "ফোনড" },
+      third: { en: "phones", bn: "ফোনস" },
+      ing: { en: "phoning", bn: "ফোনিং" }
+    }
+  },
+  {
+    word: "pick",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take hold of and remove from a place; choose",
+    meaningBn: "তোলা বা বেছে নেওয়া",
+    forms: {
+      base: { en: "pick", bn: "পিক" },
+      past: { en: "picked", bn: "পিকড" },
+      participle: { en: "picked", bn: "পিকড" },
+      third: { en: "picks", bn: "পিকস" },
+      ing: { en: "picking", bn: "পিকিং" }
+    }
+  },
+  {
+    word: "place",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to put in a particular position",
+    meaningBn: "স্থাপন করা বা রাখা",
+    forms: {
+      base: { en: "place", bn: "প্লেস" },
+      past: { en: "placed", bn: "প্লেসড" },
+      participle: { en: "placed", bn: "প্লেসড" },
+      third: { en: "places", bn: "প্লেসেস" },
+      ing: { en: "placing", bn: "প্লেসিং" }
+    }
+  },
+  {
+    word: "plan",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to decide on and arrange in advance",
+    meaningBn: "পরিকল্পনা করা",
+    forms: {
+      base: { en: "plan", bn: "প্ল্যান" },
+      past: { en: "planned", bn: "প্ল্যানড" },
+      participle: { en: "planned", bn: "প্ল্যানড" },
+      third: { en: "plans", bn: "প্ল্যানস" },
+      ing: { en: "planning", bn: "প্ল্যানিং" }
+    }
+  },
   {
     word: "play",
     type: "regular",
@@ -7662,6 +9627,561 @@ const VERBS_DATA = [
       participle: { en: "played", bn: "প্লেড" },
       third: { en: "plays", bn: "প্লেস" },
       ing: { en: "playing", bn: "প্লেয়িং" }
+    }
+  },
+    {
+    word: "plead",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to make an emotional appeal or argue a case in court",
+    meaningBn: "মিনতি করা বা ওকালতি করা",
+    forms: {
+      base: { en: "plead", bn: "প্লিড" },
+      past: { en: "pled", bn: "প্লেড" },
+      participle: { en: "pled", bn: "প্লেড" },
+      third: { en: "pleads", bn: "প্লিডস" },
+      ing: { en: "pleading", bn: "প্লিডিং" }
+    }
+  },
+  {
+    word: "please",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause to feel happy and satisfied",
+    meaningBn: "খুশি করা বা সন্তুষ্ট করা",
+    forms: {
+      base: { en: "please", bn: "প্লিজ" },
+      past: { en: "pleased", bn: "প্লিজড" },
+      participle: { en: "pleased", bn: "প্লিজড" },
+      third: { en: "pleases", bn: "প্লিজেস" },
+      ing: { en: "pleasing", bn: "প্লিজিং" }
+    }
+  },
+  {
+    word: "plod",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to walk doggedly and slowly with heavy steps",
+    meaningBn: "ধীরে ও ভারী পায়ে হাঁটা বা একঘেয়ে কাজ করা",
+    forms: {
+      base: { en: "plod", bn: "প্লড" },
+      past: { en: "plodded", bn: "প্লডেড" },
+      participle: { en: "plodded", bn: "প্লডেড" },
+      third: { en: "plods", bn: "প্লডস" },
+      ing: { en: "plodding", bn: "প্লডিং" }
+    }
+  },
+  {
+    word: "plot",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to secretly make plans to carry out an illegal or harmful action",
+    meaningBn: "চক্রান্ত করা বা নকশা আঁকা",
+    forms: {
+      base: { en: "plot", bn: "প্লট" },
+      past: { en: "plotted", bn: "প্লটেড" },
+      participle: { en: "plotted", bn: "প্লটেড" },
+      third: { en: "plots", bn: "প্লটস" },
+      ing: { en: "plotting", bn: "প্লটিং" }
+    }
+  },
+  {
+    word: "pluck",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take hold of something and quickly remove it from its place",
+    meaningBn: "ছিঁড়ে তোলা বা উপড়ে ফেলা",
+    forms: {
+      base: { en: "pluck", bn: "প্লাক" },
+      past: { en: "plucked", bn: "প্লাকড" },
+      participle: { en: "plucked", bn: "প্লাকড" },
+      third: { en: "plucks", bn: "প্লাকস" },
+      ing: { en: "plucking", bn: "প্লাকিং" }
+    }
+  },
+  {
+    word: "ply",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to work steadily with a tool; travel regularly over a route",
+    meaningBn: "যাতায়াত করা বা চালানো",
+    forms: {
+      base: { en: "ply", bn: "প্লাই" },
+      past: { en: "plied", bn: "প্লাইড" },
+      participle: { en: "plied", bn: "প্লাইড" },
+      third: { en: "plies", bn: "প্লাইজ" },
+      ing: { en: "plying", bn: "প্লাইং" }
+    }
+  },
+  {
+    word: "point",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to direct someone's attention toward something by extending one's finger",
+    meaningBn: "নির্দেশ করা বা আঙুল দিয়ে দেখানো",
+    forms: {
+      base: { en: "point", bn: "পয়েন্ট" },
+      past: { en: "pointed", bn: "পয়েন্টেড" },
+      participle: { en: "pointed", bn: "পয়েন্টেড" },
+      third: { en: "points", bn: "পয়েন্টস" },
+      ing: { en: "pointing", bn: "পয়েন্টিং" }
+    }
+  },
+  {
+    word: "polish",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make the surface of something smooth and shiny by rubbing it",
+    meaningBn: "পালিশ করা বা চকচকে করা",
+    forms: {
+      base: { en: "polish", bn: "পলিশ" },
+      past: { en: "polished", bn: "পলিশড" },
+      participle: { en: "polished", bn: "পলিশড" },
+      third: { en: "polishes", bn: "পলিশেস" },
+      ing: { en: "polishing", bn: "পলিশিং" }
+    }
+  },
+  {
+    word: "pollute",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to contaminate water, air, or a place with harmful substances",
+    meaningBn: "দূষিত করা",
+    forms: {
+      base: { en: "pollute", bn: "পলিউট" },
+      past: { en: "polluted", bn: "পলিউটেড" },
+      participle: { en: "polluted", bn: "পলিউটেড" },
+      third: { en: "pollutes", bn: "পলিউটস" },
+      ing: { en: "polluting", bn: "পলিউটিং" }
+    }
+  },
+  {
+    word: "ponder",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to think about something carefully before making a decision",
+    meaningBn: "গভীরভাবে চিন্তা করা বা ভাবা",
+    forms: {
+      base: { en: "ponder", bn: "পন্ডার" },
+      past: { en: "pondered", bn: "পন্ডার্ড" },
+      participle: { en: "pondered", bn: "পন্ডার্ড" },
+      third: { en: "ponders", bn: "পন্ডার্স" },
+      ing: { en: "pondering", bn: "পন্ডারিং" }
+    }
+  },
+  {
+    word: "pour",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to flow rapidly in a steady stream or cause a liquid to flow",
+    meaningBn: "ঢালা বা বর্ষণ হওয়া",
+    forms: {
+      base: { en: "pour", bn: "পোর" },
+      past: { en: "poured", bn: "পোর্ড" },
+      participle: { en: "poured", bn: "পোর্ড" },
+      third: { en: "pours", bn: "পোর্স" },
+      ing: { en: "pouring", bn: "পোরিং" }
+    }
+  },
+  {
+    word: "pout",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to push one's lips forward as an expression of petulant annoyance",
+    meaningBn: "ঠোঁট ফোলানো বা মুখ ভার করা",
+    forms: {
+      base: { en: "pout", bn: "পাউট" },
+      past: { en: "pouted", bn: "পাউটেড" },
+      participle: { en: "pouted", bn: "পাউটেড" },
+      third: { en: "pouts", bn: "পাউটস" },
+      ing: { en: "pouting", bn: "পাউটিং" }
+    }
+  },
+  {
+    word: "practise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to perform an activity or exercise a skill repeatedly to improve",
+    meaningBn: "অনুশীলন করা বা চর্চা করা",
+    forms: {
+      base: { en: "practise", bn: "প্র্যাকটিস" },
+      past: { en: "practised", bn: "প্র্যাকটিসড" },
+      participle: { en: "practised", bn: "প্র্যাকটিসড" },
+      third: { en: "practises", bn: "প্র্যাকটিসেস" },
+      ing: { en: "practising", bn: "প্র্যাকটিসিং" }
+    }
+  },
+  {
+    word: "praise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to express warm approval or admiration of someone or something",
+    meaningBn: "প্রশংসা করা",
+    forms: {
+      base: { en: "praise", bn: "প্রেইজ" },
+      past: { en: "praised", bn: "প্রেইজড" },
+      participle: { en: "praised", bn: "প্রেইজড" },
+      third: { en: "praises", bn: "প্রেইজেস" },
+      ing: { en: "praising", bn: "প্রেইজিং" }
+    }
+  },
+  {
+    word: "pray",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to address a solemn request or expression of thanks to God",
+    meaningBn: "প্রার্থনা করা বা দোয়া করা",
+    forms: {
+      base: { en: "pray", bn: "প্রে" },
+      past: { en: "prayed", bn: "প্রেইড" },
+      participle: { en: "prayed", bn: "প্রেইড" },
+      third: { en: "prays", bn: "প্রেজ" },
+      ing: { en: "praying", bn: "প্রেয়িং" }
+    }
+  },
+  {
+    word: "preach",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to deliver a sermon or religious address to an assembled group",
+    meaningBn: "ধর্মপ্রচার করা বা উপদেশ দেওয়া",
+    forms: {
+      base: { en: "preach", bn: "প্রিচ" },
+      past: { en: "preached", bn: "প্রিচড" },
+      participle: { en: "preached", bn: "প্রিচড" },
+      third: { en: "preaches", bn: "প্রিচেস" },
+      ing: { en: "preaching", bn: "প্রিচিং" }
+    }
+  },
+  {
+    word: "prefer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to like one thing or person better than another",
+    meaningBn: "অধিকতর পছন্দ করা বা প্রাধান্য দেওয়া",
+    forms: {
+      base: { en: "prefer", bn: "প্রেফার" },
+      past: { en: "preferred", bn: "প্রেফার্ড" },
+      participle: { en: "preferred", bn: "প্রেফার্ড" },
+      third: { en: "prefers", bn: "প্রেফার্স" },
+      ing: { en: "preferring", bn: "প্রেফারিং" }
+    }
+  },
+  {
+    word: "prepare",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make something ready for use or consideration",
+    meaningBn: "প্রস্তুত করা বা তৈরি হওয়া",
+    forms: {
+      base: { en: "prepare", bn: "প্রিপেয়ার" },
+      past: { en: "prepared", bn: "প্রিপেয়ার্ড" },
+      participle: { en: "prepared", bn: "প্রিপেয়ার্ড" },
+      third: { en: "prepares", bn: "প্রিপেয়ার্স" },
+      ing: { en: "preparing", bn: "প্রিপেয়ারিং" }
+    }
+  },
+  {
+    word: "prescribe",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to advise and authorize the use of a medicine or treatment",
+    meaningBn: "ব্যবস্থাপত্র দেওয়া বা নির্দেশ দেওয়া",
+    forms: {
+      base: { en: "prescribe", bn: "প্রেসক্রাইব" },
+      past: { en: "prescribed", bn: "প্রেসক্রাইবড" },
+      participle: { en: "prescribed", bn: "প্রেসক্রাইবড" },
+      third: { en: "prescribes", bn: "প্রেসক্রাইবস" },
+      ing: { en: "prescribing", bn: "প্রেসক্রাইবিং" }
+    }
+  },
+  {
+    word: "present",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give or award formally or ceremonially; show or offer",
+    meaningBn: "উপস্থাপন করা বা উপহার দেওয়া",
+    forms: {
+      base: { en: "present", bn: "প্রেজেন্ট" },
+      past: { en: "presented", bn: "প্রেজেন্টেড" },
+      participle: { en: "presented", bn: "প্রেজেন্টেড" },
+      third: { en: "presents", bn: "প্রেজেন্টস" },
+      ing: { en: "presenting", bn: "প্রেজেন্টিং" }
+    }
+  },
+    {
+    word: "preserve",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to maintain something in its original or existing state",
+    meaningBn: "সংরক্ষণ করা বা রক্ষা করা",
+    forms: {
+      base: { en: "preserve", bn: "প্রিজার্ভ" },
+      past: { en: "preserved", bn: "প্রিজার্ভড" },
+      participle: { en: "preserved", bn: "প্রিজার্ভড" },
+      third: { en: "preserves", bn: "প্রিজার্ভস" },
+      ing: { en: "preserving", bn: "প্রিজার্ভিং" }
+    }
+  },
+  {
+    word: "preset",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to set or adjust something in advance",
+    meaningBn: "আগে থেকে ঠিক করে রাখা",
+    forms: {
+      base: { en: "preset", bn: "প্রিসেট" },
+      past: { en: "preset", bn: "প্রিসেট" },
+      participle: { en: "preset", bn: "প্রিসেট" },
+      third: { en: "presets", bn: "প্রিসেটস" },
+      ing: { en: "presetting", bn: "প্রিসেটিং" }
+    }
+  },
+  {
+    word: "preside",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be in the position of authority in a meeting or gathering",
+    meaningBn: "সভাপতিত্ব করা বা পরিচালনা করা",
+    forms: {
+      base: { en: "preside", bn: "প্রিসাইড" },
+      past: { en: "presided", bn: "প্রিসাইডেড" },
+      participle: { en: "presided", bn: "প্রিসাইডেড" },
+      third: { en: "presides", bn: "প্রিসাইডস" },
+      ing: { en: "presiding", bn: "প্রিসাইডিং" }
+    }
+  },
+  {
+    word: "press",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move or cause to move into a position of contact with something by exerting continuous physical force",
+    meaningBn: "চাপ দেওয়া বা ইস্ত্রি করা",
+    forms: {
+      base: { en: "press", bn: "প্রেস" },
+      past: { en: "pressed", bn: "প্রেসড" },
+      participle: { en: "pressed", bn: "প্রেসড" },
+      third: { en: "presses", bn: "প্রেসেস" },
+      ing: { en: "pressing", bn: "প্রেসিং" }
+    }
+  },
+  {
+    word: "pretend",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to speak and act so as to make it appear that something is the case when in fact it is not",
+    meaningBn: "ভান করা বা ছলনা করা",
+    forms: {
+      base: { en: "pretend", bn: "প্রিটেন্ড" },
+      past: { en: "pretended", bn: "প্রিটেন্ডেড" },
+      participle: { en: "pretended", bn: "প্রিটেন্ডেড" },
+      third: { en: "pretends", bn: "প্রিটেন্ডস" },
+      ing: { en: "pretending", bn: "প্রিটেন্ডিং" }
+    }
+  },
+  {
+    word: "prevent",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep something from happening or arising",
+    meaningBn: "প্রতিরোধ করা বা বাধা দেওয়া",
+    forms: {
+      base: { en: "prevent", bn: "প্রিভেন্ট" },
+      past: { en: "prevented", bn: "প্রিভেন্টেড" },
+      participle: { en: "prevented", bn: "প্রিভেন্টেড" },
+      third: { en: "prevents", bn: "প্রিভেন্টস" },
+      ing: { en: "preventing", bn: "প্রিভেন্টিং" }
+    }
+  },
+  {
+    word: "print",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to produce books, newspapers, or documents by a mechanical process",
+    meaningBn: "ছাপানো বা মুদ্রণ করা",
+    forms: {
+      base: { en: "print", bn: "প্রিন্ট" },
+      past: { en: "printed", bn: "প্রিন্টেড" },
+      participle: { en: "printed", bn: "প্রিন্টেড" },
+      third: { en: "prints", bn: "প্রিন্টস" },
+      ing: { en: "printing", bn: "প্রিন্টিং" }
+    }
+  },
+  {
+    word: "proceed",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to begin or continue a course of action",
+    meaningBn: "অগ্রসর হওয়া বা এগিয়ে যাওয়া",
+    forms: {
+      base: { en: "proceed", bn: "প্রসিড" },
+      past: { en: "proceeded", bn: "প্রসিডেড" },
+      participle: { en: "proceeded", bn: "প্রসিডেড" },
+      third: { en: "proceeds", bn: "প্রসিডস" },
+      ing: { en: "proceeding", bn: "প্রসিডিং" }
+    }
+  },
+  {
+    word: "produce",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make or manufacture from components or raw materials",
+    meaningBn: "উৎপাদন করা বা তৈরি করা",
+    forms: {
+      base: { en: "produce", bn: "প্রডিউস" },
+      past: { en: "produced", bn: "প্রডিউসড" },
+      participle: { en: "produced", bn: "প্রডিউসড" },
+      third: { en: "produces", bn: "প্রডিউসেস" },
+      ing: { en: "producing", bn: "প্রডিউসিং" }
+    }
+  },
+  {
+    word: "progress",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move forward or onward in space or time; develop toward an improved condition",
+    meaningBn: "উন্নতি করা বা অগ্রগতি লাভ করা",
+    forms: {
+      base: { en: "progress", bn: "প্রোগ্রেস" },
+      past: { en: "progressed", bn: "প্রোগ্রেসড" },
+      participle: { en: "progressed", bn: "প্রোগ্রেসড" },
+      third: { en: "progresses", bn: "প্রোগ্রেসেস" },
+      ing: { en: "progressing", bn: "প্রোগ্রেসিং" }
+    }
+  },
+  {
+    word: "prohibit",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to formally forbid something by law, rule, or other authority",
+    meaningBn: "নিষিদ্ধ করা বা বারণ করা",
+    forms: {
+      base: { en: "prohibit", bn: "প্রোহিবিট" },
+      past: { en: "prohibited", bn: "প্রোহিবিটেড" },
+      participle: { en: "prohibited", bn: "প্রোহিবিটেড" },
+      third: { en: "prohibits", bn: "প্রোহিবিটস" },
+      ing: { en: "prohibiting", bn: "প্রোহিবিটিং" }
+    }
+  },
+  {
+    word: "promise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to assure someone that one will definitely do, give, or arrange something",
+    meaningBn: "প্রতিজ্ঞা করা বা কথা দেওয়া",
+    forms: {
+      base: { en: "promise", bn: "প্রমিস" },
+      past: { en: "promised", bn: "প্রমিসড" },
+      participle: { en: "promised", bn: "প্রমিসড" },
+      third: { en: "promises", bn: "প্রমিসেস" },
+      ing: { en: "promising", bn: "প্রমিসিং" }
+    }
+  },
+  {
+    word: "propose",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to put forward an idea or plan for consideration or discussion by others",
+    meaningBn: "প্রস্তাব করা",
+    forms: {
+      base: { en: "propose", bn: "প্রপোজ" },
+      past: { en: "proposed", bn: "প্রপোজড" },
+      participle: { en: "proposed", bn: "প্রপোজড" },
+      third: { en: "proposes", bn: "প্রপোজেস" },
+      ing: { en: "proposing", bn: "প্রপোজিং" }
+    }
+  },
+  {
+    word: "prosecute",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to institute legal proceedings against a person or organization",
+    meaningBn: "মামলা করা বা অভিযুক্ত করা",
+    forms: {
+      base: { en: "prosecute", bn: "প্রসিকিউট" },
+      past: { en: "prosecuted", bn: "প্রসিকিউটেড" },
+      participle: { en: "prosecuted", bn: "প্রসিকিউটেড" },
+      third: { en: "prosecutes", bn: "প্রসিকিউটস" },
+      ing: { en: "prosecuting", bn: "প্রসিকিউটিং" }
+    }
+  },
+  {
+    word: "protect",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep safe from harm or injury",
+    meaningBn: "রক্ষা করা বা সুরক্ষা দেওয়া",
+    forms: {
+      base: { en: "protect", bn: "প্রোটেক্ট" },
+      past: { en: "protected", bn: "প্রোটেক্টেড" },
+      participle: { en: "protected", bn: "প্রোটেক্টেড" },
+      third: { en: "protects", bn: "প্রোটেক্টস" },
+      ing: { en: "protecting", bn: "প্রোটেক্টিং" }
+    }
+  },
+  {
+    word: "prove",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to demonstrate the truth or existence of something by evidence or argument",
+    meaningBn: "প্রমাণ করা",
+    forms: {
+      base: { en: "prove", bn: "প্রুভ" },
+      past: { en: "proved", bn: "প্রুভড" },
+      participle: { en: "proven", bn: "প্রুভেন" },
+      third: { en: "proves", bn: "প্রুভস" },
+      ing: { en: "proving", bn: "প্রুভিং" }
+    }
+  },
+  {
+    word: "provide",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make available for use; supply",
+    meaningBn: "সরবরাহ করা বা প্রদান করা",
+    forms: {
+      base: { en: "provide", bn: "প্রোভাইড" },
+      past: { en: "provided", bn: "প্রোভাইডেড" },
+      participle: { en: "provided", bn: "প্রোভাইডেড" },
+      third: { en: "provides", bn: "প্রোভাইডস" },
+      ing: { en: "providing", bn: "প্রোভাইডিং" }
     }
   },
   {
@@ -7679,14 +10199,119 @@ const VERBS_DATA = [
       ing: { en: "putting", bn: "পুটিং" }
     }
   },
+    {
+    word: "pull",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to exert force on someone or something so as to cause movement toward oneself",
+    meaningBn: "টানা বা আকর্ষণ করা",
+    forms: {
+      base: { en: "pull", bn: "পুল" },
+      past: { en: "pulled", bn: "পুলড" },
+      participle: { en: "pulled", bn: "পুলড" },
+      third: { en: "pulls", bn: "পুলস" },
+      ing: { en: "pulling", bn: "পুলিং" }
+    }
+  },
+  {
+    word: "punish",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to inflict a penalty or sanction on someone as retribution for an offense",
+    meaningBn: "শাস্তি দেওয়া",
+    forms: {
+      base: { en: "punish", bn: "পানিশ" },
+      past: { en: "punished", bn: "পানিশড" },
+      participle: { en: "punished", bn: "পানিশড" },
+      third: { en: "punishes", bn: "পানিশেস" },
+      ing: { en: "punishing", bn: "পানিশিং" }
+    }
+  },
+  {
+    word: "purify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to remove contaminants from something; make pure",
+    meaningBn: "শুদ্ধ করা বা বিশুদ্ধ করা",
+    forms: {
+      base: { en: "purify", bn: "পিউরিফাই" },
+      past: { en: "purified", bn: "পিউরিফাইড" },
+      participle: { en: "purified", bn: "পিউরিফাইড" },
+      third: { en: "purifies", bn: "পিউরিফাইজ" },
+      ing: { en: "purifying", bn: "পিউরিফাইং" }
+    }
+  },
+  {
+    word: "push",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to exert force on someone or something in order to move them away from oneself",
+    meaningBn: "ধাক্কা দেওয়া বা ঠেলা",
+    forms: {
+      base: { en: "push", bn: "পুশ" },
+      past: { en: "pushed", bn: "পুশড" },
+      participle: { en: "pushed", bn: "পুশড" },
+      third: { en: "pushes", bn: "পুশেস" },
+      ing: { en: "pushing", bn: "পুশিং" }
+    }
+  },
   // === Q ===
+  {
+    word: "qualify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be entitled to a particular benefit or privilege by fulfilling a necessary condition",
+    meaningBn: "যোগ্যতা অর্জন করা বা উত্তীর্ণ হওয়া",
+    forms: {
+      base: { en: "qualify", bn: "কোয়ালিফাই" },
+      past: { en: "qualified", bn: "কোয়ালিফাইড" },
+      participle: { en: "qualified", bn: "কোয়ালিফাইড" },
+      third: { en: "qualifies", bn: "কোয়ালিফাইজ" },
+      ing: { en: "qualifying", bn: "কোয়ালিফাইং" }
+    }
+  },
+  {
+    word: "quarrel",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have an angry argument or disagreement",
+    meaningBn: "ঝগড়া করা বা বিবাদ করা",
+    forms: {
+      base: { en: "quarrel", bn: "কোয়ারেল" },
+      past: { en: "quarrelled", bn: "কোয়ারেলড" },
+      participle: { en: "quarrelled", bn: "কোয়ারেলড" },
+      third: { en: "quarrels", bn: "কোয়ারেলস" },
+      ing: { en: "quarrelling", bn: "কোয়ারেলিং" }
+    }
+  },
+  {
+    word: "question",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to ask questions of someone, especially in an official context; express doubt",
+    meaningBn: "প্রশ্ন করা বা জিজ্ঞাসাবাদ করা",
+    forms: {
+      base: { en: "question", bn: "কোয়েশ্চেন" },
+      past: { en: "questioned", bn: "কোয়েশ্চেনড" },
+      participle: { en: "questioned", bn: "কোয়েশ্চেনড" },
+      third: { en: "questions", bn: "কোয়েশ্চেনস" },
+      ing: { en: "questioning", bn: "কোয়েশ্চেনিং" }
+    }
+  },
   {
     word: "quit",
     type: "irregular",
     pattern: "all-same",
-    patternLabel: "All 3 forms same",
-    meaningEn: "to leave a job or stop doing something",
-    meaningBn: "ছেড়ে দেওয়া বা বিদায় নেওয়া",
+    patternLabel: "All forms same",
+    meaningEn: "to leave a place, usually permanently; resign from a job",
+    meaningBn: "ত্যাগ করা বা ছেড়ে দেওয়া",
     forms: {
       base: { en: "quit", bn: "কুইট" },
       past: { en: "quit", bn: "কুইট" },
@@ -7696,6 +10321,322 @@ const VERBS_DATA = [
     }
   },
   // === R ===
+    // === R ===
+  {
+    word: "race",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to compete in a speed contest; move swiftly",
+    meaningBn: "দৌড় প্রতিযোগিতা করা বা দ্রুত ছুটে চলা",
+    forms: {
+      base: { en: "race", bn: "রেইস" },
+      past: { en: "raced", bn: "রেইসড" },
+      participle: { en: "raced", bn: "রেইসড" },
+      third: { en: "races", bn: "রেইসেস" },
+      ing: { en: "racing", bn: "রেইসিং" }
+    }
+  },
+  {
+    word: "rain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fall as rain from the sky",
+    meaningBn: "বৃষ্টি হওয়া বা বর্ষণ করা",
+    forms: {
+      base: { en: "rain", bn: "রেইন" },
+      past: { en: "rained", bn: "রেইনড" },
+      participle: { en: "rained", bn: "রেইনড" },
+      third: { en: "rains", bn: "রেইনস" },
+      ing: { en: "raining", bn: "রেইনিং" }
+    }
+  },
+  {
+    word: "raise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to lift or move to a higher position or level",
+    meaningBn: "ওপরে তোলা বা বৃদ্ধি করা",
+    forms: {
+      base: { en: "raise", bn: "রেইজ" },
+      past: { en: "raised", bn: "রেইজড" },
+      participle: { en: "raised", bn: "রেইজড" },
+      third: { en: "raises", bn: "রেইজেস" },
+      ing: { en: "raising", bn: "রেইজিং" }
+    }
+  },
+  {
+    word: "rattle",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a rapid succession of short, sharp knocking sounds",
+    meaningBn: "খটখট শব্দ করা বা ঝনঝন করা",
+    forms: {
+      base: { en: "rattle", bn: "র‍্যাটল" },
+      past: { en: "rattled", bn: "র‍্যাটলড" },
+      participle: { en: "rattled", bn: "র‍্যাটলড" },
+      third: { en: "rattles", bn: "র‍্যাটলস" },
+      ing: { en: "rattling", bn: "র‍্যাটলিং" }
+    }
+  },
+  {
+    word: "reach",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to arrive at; stretch out an arm in order to touch or grasp something",
+    meaningBn: "পৌঁছানো বা হাত বাড়িয়ে ধরা",
+    forms: {
+      base: { en: "reach", bn: "রিচ" },
+      past: { en: "reached", bn: "রিচড" },
+      participle: { en: "reached", bn: "রিচড" },
+      third: { en: "reaches", bn: "রিচেস" },
+      ing: { en: "reaching", bn: "রিচিং" }
+    }
+  },
+  {
+    word: "realise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to become fully aware of something as a fact; understand clearly",
+    meaningBn: "উপলব্ধি করা বা বুঝতে পারা",
+    forms: {
+      base: { en: "realise", bn: "রিয়ালাইজ" },
+      past: { en: "realised", bn: "রিয়ালাইজড" },
+      participle: { en: "realised", bn: "রিয়ালাইজড" },
+      third: { en: "realises", bn: "রিয়ালাইজেস" },
+      ing: { en: "realising", bn: "রিয়ালাইজিং" }
+    }
+  },
+  {
+    word: "rebuild",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to build something again after it has been damaged or destroyed",
+    meaningBn: "পুনর্নির্মাণ করা বা আবার গড়া",
+    forms: {
+      base: { en: "rebuild", bn: "রিবিল্ড" },
+      past: { en: "rebuilt", bn: "রিবিল্ট" },
+      participle: { en: "rebuilt", bn: "রিবিল্ট" },
+      third: { en: "rebuilds", bn: "রিবিল্ডস" },
+      ing: { en: "rebuilding", bn: "রিবিল্ডিং" }
+    }
+  },
+  {
+    word: "recall",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to bring a fact, event, or situation back into one's mind; remember",
+    meaningBn: "স্মরণ করা বা মনে করা",
+    forms: {
+      base: { en: "recall", bn: "রিকল" },
+      past: { en: "recalled", bn: "রিকলড" },
+      participle: { en: "recalled", bn: "রিকলড" },
+      third: { en: "recalls", bn: "রিকলস" },
+      ing: { en: "recalling", bn: "রিকলিং" }
+    }
+  },
+  {
+    word: "recast",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to cast again; present or organize in a different form",
+    meaningBn: "নতুন রূপ দেওয়া বা পুনর্গঠন করা",
+    forms: {
+      base: { en: "recast", bn: "রিকাস্ট" },
+      past: { en: "recast", bn: "রিকাস্ট" },
+      participle: { en: "recast", bn: "রিকাস্ট" },
+      third: { en: "recasts", bn: "রিকাস্টস" },
+      ing: { en: "recasting", bn: "রিকাস্টিং" }
+    }
+  },
+  {
+    word: "receive",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be given, presented with, or paid something",
+    meaningBn: "গ্রহণ করা বা পাওয়া",
+    forms: {
+      base: { en: "receive", bn: "রিসিভ" },
+      past: { en: "received", bn: "রিসিভড" },
+      participle: { en: "received", bn: "রিসিভড" },
+      third: { en: "receives", bn: "রিসিভস" },
+      ing: { en: "receiving", bn: "রিসিভিং" }
+    }
+  },
+  {
+    word: "recite",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to repeat aloud or declaim a poem or passage from memory before an audience",
+    meaningBn: "আবৃত্তি করা বা মুখস্থ বলা",
+    forms: {
+      base: { en: "recite", bn: "রিসাইট" },
+      past: { en: "recited", bn: "রিসাইটেড" },
+      participle: { en: "recited", bn: "রিসাইটেড" },
+      third: { en: "recites", bn: "রিসাইটস" },
+      ing: { en: "reciting", bn: "রিসাইটিং" }
+    }
+  },
+  {
+    word: "recognise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to identify someone or something from having encountered them before",
+    meaningBn: "চিনতে পারা বা স্বীকৃতি দেওয়া",
+    forms: {
+      base: { en: "recognise", bn: "রেকগনাইজ" },
+      past: { en: "recognised", bn: "রেকগনাইজড" },
+      participle: { en: "recognised", bn: "রেকগনাইজড" },
+      third: { en: "recognises", bn: "রেকগনাইজেস" },
+      ing: { en: "recognising", bn: "রেকগনাইজিং" }
+    }
+  },
+  {
+    word: "recollect",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to remember something; call to mind",
+    meaningBn: "মনে করা বা স্মরণ করা",
+    forms: {
+      base: { en: "recollect", bn: "রিকলেক্ট" },
+      past: { en: "recollected", bn: "রিকলেক্টেড" },
+      participle: { en: "recollected", bn: "রিকলেক্টেড" },
+      third: { en: "recollects", bn: "রিকলেক্টস" },
+      ing: { en: "recollecting", bn: "রিকলেক্টিং" }
+    }
+  },
+  {
+    word: "recur",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to occur again periodically or repeatedly",
+    meaningBn: "পুনরায় ঘটা বা বারবার ফিরে আসা",
+    forms: {
+      base: { en: "recur", bn: "রিকার" },
+      past: { en: "recurred", bn: "রিকার্ড" },
+      participle: { en: "recurred", bn: "রিকার্ড" },
+      third: { en: "recurs", bn: "রিকার্স" },
+      ing: { en: "recurring", bn: "রিকারিং" }
+    }
+  },
+  {
+    word: "redo",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to do something again or differently",
+    meaningBn: "পুনরায় করা বা নতুন করে করা",
+    forms: {
+      base: { en: "redo", bn: "রিডু" },
+      past: { en: "redid", bn: "রিডিড" },
+      participle: { en: "redone", bn: "রিডান" },
+      third: { en: "redoes", bn: "রিডাজ" },
+      ing: { en: "redoing", bn: "রিডুইং" }
+    }
+  },
+  {
+    word: "reduce",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make smaller or less in amount, degree, or size",
+    meaningBn: "কমানো বা হ্রাস করা",
+    forms: {
+      base: { en: "reduce", bn: "রিডিউস" },
+      past: { en: "reduced", bn: "রিডিউসড" },
+      participle: { en: "reduced", bn: "রিডিউসড" },
+      third: { en: "reduces", bn: "রিডিউসেস" },
+      ing: { en: "reducing", bn: "রিডিউসিং" }
+    }
+  },
+  {
+    word: "refer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to mention or allude to; pass a matter to a higher authority",
+    meaningBn: "উল্লেখ করা বা পাঠানো",
+    forms: {
+      base: { en: "refer", bn: "রেফার" },
+      past: { en: "referred", bn: "রেফার্ড" },
+      participle: { en: "referred", bn: "রেফার্ড" },
+      third: { en: "refers", bn: "রেফার্স" },
+      ing: { en: "referring", bn: "রেফারিং" }
+    }
+  },
+  {
+    word: "reflect",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to throw back heat, light, or sound without absorbing it; think deeply",
+    meaningBn: "প্রতিফলিত করা বা গভীরভাবে ভাবা",
+    forms: {
+      base: { en: "reflect", bn: "রিফ্লেক্ট" },
+      past: { en: "reflected", bn: "রিফ্লেক্টেড" },
+      participle: { en: "reflected", bn: "রিফ্লেক্টেড" },
+      third: { en: "reflects", bn: "রিফ্লেক্টস" },
+      ing: { en: "reflecting", bn: "রিফ্লেক্টিং" }
+    }
+  },
+  {
+    word: "refuse",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to indicate or show that one is not willing to do something",
+    meaningBn: "প্রত্যাখ্যান করা বা অস্বীকার করা",
+    forms: {
+      base: { en: "refuse", bn: "রিফিউজ" },
+      past: { en: "refused", bn: "রিফিউজড" },
+      participle: { en: "refused", bn: "রিফিউজড" },
+      third: { en: "refuses", bn: "রিফিউজেস" },
+      ing: { en: "refusing", bn: "রিফিউজিং" }
+    }
+  },
+  {
+    word: "regard",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to consider or think of someone or something in a specified way",
+    meaningBn: "বিবেচনা করা বা শ্রদ্ধা করা",
+    forms: {
+      base: { en: "regard", bn: "রিগার্ড" },
+      past: { en: "regarded", bn: "রিগার্ডেড" },
+      participle: { en: "regarded", bn: "রিগার্ডেড" },
+      third: { en: "regards", bn: "রিগার্ডস" },
+      ing: { en: "regarding", bn: "রিগার্ডিং" }
+    }
+  },
+  {
+    word: "regret",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to feel sad, repentant, or disappointed over something that has happened",
+    meaningBn: "অনুতাপ করা বা দুঃখ প্রকাশ করা",
+    forms: {
+      base: { en: "regret", bn: "রিগ্রেট" },
+      past: { en: "regretted", bn: "রিগ্রেটেড" },
+      participle: { en: "regretted", bn: "রিগ্রেটেড" },
+      third: { en: "regrets", bn: "রিগ্রেটস" },
+      ing: { en: "regretting", bn: "রিগ্রেটিং" }
+    }
+  },
   {
     word: "read",
     type: "irregular",
@@ -7711,13 +10652,658 @@ const VERBS_DATA = [
       ing: { en: "reading", bn: "রিডিং" }
     }
   },
+    {
+    word: "relate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make or show a connection between; narrate a story or experience",
+    meaningBn: "সম্পর্কযুক্ত করা বা বর্ণনা করা",
+    forms: {
+      base: { en: "relate", bn: "রিলেট" },
+      past: { en: "related", bn: "রিলেটেড" },
+      participle: { en: "related", bn: "রিলেটেড" },
+      third: { en: "relates", bn: "রিলেটস" },
+      ing: { en: "relating", bn: "রিলেটিং" }
+    }
+  },
+  {
+    word: "relax",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make or become less tense or anxious; rest",
+    meaningBn: "বিশ্রাম নেওয়া বা শিথিল হওয়া",
+    forms: {
+      base: { en: "relax", bn: "রিল্যাক্স" },
+      past: { en: "relaxed", bn: "রিল্যাক্সড" },
+      participle: { en: "relaxed", bn: "রিল্যাক্সড" },
+      third: { en: "relaxes", bn: "রিল্যাক্সেস" },
+      ing: { en: "relaxing", bn: "রিল্যাক্সিং" }
+    }
+  },
+  {
+    word: "rely",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to depend on with full trust or confidence",
+    meaningBn: "নির্ভর করা বা ভরসা করা",
+    forms: {
+      base: { en: "rely", bn: "রিলাই" },
+      past: { en: "relied", bn: "রিলাইড" },
+      participle: { en: "relied", bn: "রিলাইড" },
+      third: { en: "relies", bn: "রিলাইজ" },
+      ing: { en: "relying", bn: "রিলাইং" }
+    }
+  },
+  {
+    word: "remain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to continue to exist or stay in the same place or condition",
+    meaningBn: "থাকা বা অবশিষ্ট থাকা",
+    forms: {
+      base: { en: "remain", bn: "রিমেইন" },
+      past: { en: "remained", bn: "রিমেইন্ড" },
+      participle: { en: "remained", bn: "রিমেইন্ড" },
+      third: { en: "remains", bn: "রিমেইনস" },
+      ing: { en: "remaining", bn: "রিমেইনিং" }
+    }
+  },
+  {
+    word: "remake",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to make something again or differently",
+    meaningBn: "পুনরায় তৈরি করা বা নতুনভাবে গড়া",
+    forms: {
+      base: { en: "remake", bn: "রিমেক" },
+      past: { en: "remade", bn: "রিমেড" },
+      participle: { en: "remade", bn: "রিমেড" },
+      third: { en: "remakes", bn: "রিমেকস" },
+      ing: { en: "remaking", bn: "রিমেকিং" }
+    }
+  },
+  {
+    word: "remember",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have in or be able to bring to one's mind an awareness of someone or something from the past",
+    meaningBn: "মনে রাখা বা স্মরণ করা",
+    forms: {
+      base: { en: "remember", bn: "রিমেম্বার" },
+      past: { en: "remembered", bn: "রিমেম্বার্ড" },
+      participle: { en: "remembered", bn: "রিমেম্বার্ড" },
+      third: { en: "remembers", bn: "রিমেম্বার্স" },
+      ing: { en: "remembering", bn: "রিমেম্বারিং" }
+    }
+  },
+  {
+    word: "remove",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take something away or off from the position occupied",
+    meaningBn: "সরিয়ে ফেলা বা দূর করা",
+    forms: {
+      base: { en: "remove", bn: "রিমুভ" },
+      past: { en: "removed", bn: "রিমুভড" },
+      participle: { en: "removed", bn: "রিমুভড" },
+      third: { en: "removes", bn: "রিমুভস" },
+      ing: { en: "removing", bn: "রিমুভিং" }
+    }
+  },
+  {
+    word: "rend",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to tear something into two or more pieces violently",
+    meaningBn: "ছিঁড়ে ফেলা বা বিদীর্ণ করা",
+    forms: {
+      base: { en: "rend", bn: "রেন্ড" },
+      past: { en: "rent", bn: "রেন্ট" },
+      participle: { en: "rent", bn: "রেন্ট" },
+      third: { en: "rends", bn: "রেন্ডস" },
+      ing: { en: "rending", bn: "রেন্ডিং" }
+    }
+  },
+  {
+    word: "renew",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to resume an activity after an interruption; extend the validity of",
+    meaningBn: "নবায়ন করা বা নতুন করে শুরু করা",
+    forms: {
+      base: { en: "renew", bn: "রিনিউ" },
+      past: { en: "renewed", bn: "রিনিউড" },
+      participle: { en: "renewed", bn: "রিনিউড" },
+      third: { en: "renews", bn: "রিনিউজ" },
+      ing: { en: "renewing", bn: "রিনিউয়িং" }
+    }
+  },
+  {
+    word: "renounce",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to formally declare one's abandonment of a claim, right, or possession",
+    meaningBn: "ত্যাগ করা বা বর্জন করা",
+    forms: {
+      base: { en: "renounce", bn: "রিনাউন্স" },
+      past: { en: "renounced", bn: "রিনাউন্সড" },
+      participle: { en: "renounced", bn: "রিনাউন্সড" },
+      third: { en: "renounces", bn: "রিনাউন্সেস" },
+      ing: { en: "renouncing", bn: "রিনাউন্সিং" }
+    }
+  },
+  {
+    word: "repair",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to restore something damaged, faulty, or worn to a good condition",
+    meaningBn: "মেরামত করা বা সারানো",
+    forms: {
+      base: { en: "repair", bn: "রিপেয়ার" },
+      past: { en: "repaired", bn: "রিপেয়ার্ড" },
+      participle: { en: "repaired", bn: "রিপেয়ার্ড" },
+      third: { en: "repairs", bn: "রিপেয়ার্স" },
+      ing: { en: "repairing", bn: "রিপেয়ারিং" }
+    }
+  },
+  {
+    word: "repeat",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to say again something one has already said; do something again",
+    meaningBn: "পুনরাবৃত্তি করা বা আবার বলা",
+    forms: {
+      base: { en: "repeat", bn: "রিপিট" },
+      past: { en: "repeated", bn: "রিপিটেড" },
+      participle: { en: "repeated", bn: "রিপিটেড" },
+      third: { en: "repeats", bn: "রিপিটস" },
+      ing: { en: "repeating", bn: "রিপিটিং" }
+    }
+  },
+  {
+    word: "replace",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take the place of; put something back in a previous place or position",
+    meaningBn: "প্রতিস্থাপন করা বা বদলানো",
+    forms: {
+      base: { en: "replace", bn: "রিপ্লেস" },
+      past: { en: "replaced", bn: "রিপ্লেসড" },
+      participle: { en: "replaced", bn: "রিপ্লেসড" },
+      third: { en: "replaces", bn: "রিপ্লেসেস" },
+      ing: { en: "replacing", bn: "রিপ্লেসিং" }
+    }
+  },
+  {
+    word: "reply",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to say something in response to something someone has said",
+    meaningBn: "উত্তর দেওয়া বা জবাব দেওয়া",
+    forms: {
+      base: { en: "reply", bn: "রিপ্লাই" },
+      past: { en: "replied", bn: "রিপ্লাইড" },
+      participle: { en: "replied", bn: "রিপ্লাইড" },
+      third: { en: "replies", bn: "রিপ্লাইজ" },
+      ing: { en: "replying", bn: "রিপ্লাইং" }
+    }
+  },
+  {
+    word: "report",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give a spoken or written account of something that one has observed, heard, done, or investigated",
+    meaningBn: "প্রতিবেদন দেওয়া বা জানানো",
+    forms: {
+      base: { en: "report", bn: "রিপোর্ট" },
+      past: { en: "reported", bn: "রিপোর্টেড" },
+      participle: { en: "reported", bn: "রিপোর্টেড" },
+      third: { en: "reports", bn: "রিপোর্টস" },
+      ing: { en: "reporting", bn: "রিপোর্টিং" }
+    }
+  },
+  {
+    word: "represent",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be entitled or appointed to act or speak for someone",
+    meaningBn: "প্রতিনিধিত্ব করা",
+    forms: {
+      base: { en: "represent", bn: "রিপ্রেজেন্ট" },
+      past: { en: "represented", bn: "রিপ্রেজেন্টেড" },
+      participle: { en: "represented", bn: "রিপ্রেজেন্টেড" },
+      third: { en: "represents", bn: "রিপ্রেজেন্টস" },
+      ing: { en: "representing", bn: "রিপ্রেজেন্টিং" }
+    }
+  },
+  {
+    word: "request",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to politely or formally ask for something",
+    meaningBn: "অনুরোধ করা",
+    forms: {
+      base: { en: "request", bn: "রিকোয়েস্ট" },
+      past: { en: "requested", bn: "রিকোয়েস্টেড" },
+      participle: { en: "requested", bn: "রিকোয়েস্টেড" },
+      third: { en: "requests", bn: "রিকোয়েস্টস" },
+      ing: { en: "requesting", bn: "রিকোয়েস্টিং" }
+    }
+  },
+  {
+    word: "require",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to need for a particular purpose",
+    meaningBn: "প্রয়োজন হওয়া বা দাবি করা",
+    forms: {
+      base: { en: "require", bn: "রিকোয়্যার" },
+      past: { en: "required", bn: "রিকোয়্যার্ড" },
+      participle: { en: "required", bn: "রিকোয়্যার্ড" },
+      third: { en: "requires", bn: "রিকোয়্যার্স" },
+      ing: { en: "requiring", bn: "রিকোয়্যারিং" }
+    }
+  },
+  {
+    word: "resell",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to sell something one has bought to someone else",
+    meaningBn: "পুনরায় বিক্রি করা",
+    forms: {
+      base: { en: "resell", bn: "রিসেল" },
+      past: { en: "resold", bn: "রিসোল্ড" },
+      participle: { en: "resold", bn: "রিসোল্ড" },
+      third: { en: "resells", bn: "রিসেলস" },
+      ing: { en: "reselling", bn: "রিসেলিং" }
+    }
+  },
+  {
+    word: "resemble",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have qualities or features, especially those of appearance, in common with someone or something",
+    meaningBn: "সদৃশ হওয়া বা দেখতে একই রকম হওয়া",
+    forms: {
+      base: { en: "resemble", bn: "রিজেম্বল" },
+      past: { en: "resembled", bn: "রিজেম্বলড" },
+      participle: { en: "resembled", bn: "রিজেম্বলড" },
+      third: { en: "resembles", bn: "রিজেম্বলস" },
+      ing: { en: "resembling", bn: "রিজেম্বলিং" }
+    }
+  },
+    {
+    word: "reset",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to set again or differently",
+    meaningBn: "পুনরায় সেট করা বা ঠিক করা",
+    forms: {
+      base: { en: "reset", bn: "রিসেট" },
+      past: { en: "reset", bn: "রিসেট" },
+      participle: { en: "reset", bn: "রিসেট" },
+      third: { en: "resets", bn: "রিসেটস" },
+      ing: { en: "resetting", bn: "রিসেটিং" }
+    }
+  },
+  {
+    word: "resist",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to withstand the action or effect of; struggle against",
+    meaningBn: "প্রতিরোধ করা বা বাধা দেওয়া",
+    forms: {
+      base: { en: "resist", bn: "রেজিস্ট" },
+      past: { en: "resisted", bn: "রেজিস্টেড" },
+      participle: { en: "resisted", bn: "রেজিস্টেড" },
+      third: { en: "resists", bn: "রেজিস্টস" },
+      ing: { en: "resisting", bn: "রেজিস্টিং" }
+    }
+  },
+  {
+    word: "resolve",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to settle or find a solution to a problem or contentious matter",
+    meaningBn: "সমাধান করা বা দৃঢ়সংকল্প করা",
+    forms: {
+      base: { en: "resolve", bn: "রিজলভ" },
+      past: { en: "resolved", bn: "রিজলভড" },
+      participle: { en: "resolved", bn: "রিজলভড" },
+      third: { en: "resolves", bn: "রিজলভস" },
+      ing: { en: "resolving", bn: "রিজলভিং" }
+    }
+  },
+  {
+    word: "respect",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to admire someone or something deeply as a result of their abilities or qualities",
+    meaningBn: "সম্মান করা বা শ্রদ্ধা করা",
+    forms: {
+      base: { en: "respect", bn: "রেসপেক্ট" },
+      past: { en: "respected", bn: "রেসপেক্টেড" },
+      participle: { en: "respected", bn: "রেসপেক্টেড" },
+      third: { en: "respects", bn: "রেসপেক্টস" },
+      ing: { en: "respecting", bn: "রেসপেক্টিং" }
+    }
+  },
+  {
+    word: "rest",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cease work or movement in order to relax, sleep, or recover strength",
+    meaningBn: "বিশ্রাম নেওয়া বা জিরানো",
+    forms: {
+      base: { en: "rest", bn: "রেস্ট" },
+      past: { en: "rested", bn: "রেস্টেড" },
+      participle: { en: "rested", bn: "রেস্টেড" },
+      third: { en: "rests", bn: "রেস্টস" },
+      ing: { en: "resting", bn: "রেস্টিং" }
+    }
+  },
+  {
+    word: "restrain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to prevent someone or something from doing something; keep under control",
+    meaningBn: "সংযত করা বা নিয়ন্ত্রণ করা",
+    forms: {
+      base: { en: "restrain", bn: "রেস্ট্রেইন" },
+      past: { en: "restrained", bn: "রেস্ট্রেইন্ড" },
+      participle: { en: "restrained", bn: "রেস্ট্রেইন্ড" },
+      third: { en: "restrains", bn: "রেস্ট্রেইনস" },
+      ing: { en: "restraining", bn: "রেস্ট্রেইনিং" }
+    }
+  },
+  {
+    word: "retain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to continue to have something; keep possession of",
+    meaningBn: "ধরে রাখা বা বজায় রাখা",
+    forms: {
+      base: { en: "retain", bn: "রিটেইন" },
+      past: { en: "retained", bn: "রিটেইন্ড" },
+      participle: { en: "retained", bn: "রিটেইন্ড" },
+      third: { en: "retains", bn: "রিটেইনস" },
+      ing: { en: "retaining", bn: "রিটেইনিং" }
+    }
+  },
+  {
+    word: "retch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make the sound and movement of vomiting",
+    meaningBn: "বমি করার উপক্রম হওয়া বা ওয়াক তোলা",
+    forms: {
+      base: { en: "retch", bn: "রেচ" },
+      past: { en: "retched", bn: "রেচড" },
+      participle: { en: "retched", bn: "রেচড" },
+      third: { en: "retches", bn: "রেচেস" },
+      ing: { en: "retching", bn: "রেচিং" }
+    }
+  },
+  {
+    word: "retire",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to leave one's job and cease to work, typically upon reaching the normal age",
+    meaningBn: "অবসর গ্রহণ করা",
+    forms: {
+      base: { en: "retire", bn: "রিটায়ার" },
+      past: { en: "retired", bn: "রিটায়ার্ড" },
+      participle: { en: "retired", bn: "রিটায়ার্ড" },
+      third: { en: "retires", bn: "রিটায়ার্স" },
+      ing: { en: "retiring", bn: "রিটায়ারিং" }
+    }
+  },
+  {
+    word: "return",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to come or go back to a place or person; give back",
+    meaningBn: "ফিরে আসা বা ফেরত দেওয়া",
+    forms: {
+      base: { en: "return", bn: "রিটার্ন" },
+      past: { en: "returned", bn: "রিটার্নড" },
+      participle: { en: "returned", bn: "রিটার্নড" },
+      third: { en: "returns", bn: "রিটার্নস" },
+      ing: { en: "returning", bn: "রিটার্নিং" }
+    }
+  },
+  {
+    word: "reuse",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to use again or more than once",
+    meaningBn: "পুনরায় ব্যবহার করা",
+    forms: {
+      base: { en: "reuse", bn: "রিইউজ" },
+      past: { en: "reused", bn: "রিইউজড" },
+      participle: { en: "reused", bn: "রিইউজড" },
+      third: { en: "reuses", bn: "রিইউজেস" },
+      ing: { en: "reusing", bn: "রিইউজিং" }
+    }
+  },
+  {
+    word: "review",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to examine or assess something formally with the possibility of instituting change",
+    meaningBn: "পর্যালোচনা করা বা খতিয়ে দেখা",
+    forms: {
+      base: { en: "review", bn: "রিভিউ" },
+      past: { en: "reviewed", bn: "রিভিউড" },
+      participle: { en: "reviewed", bn: "রিভিউড" },
+      third: { en: "reviews", bn: "রিভিউজ" },
+      ing: { en: "reviewing", bn: "রিভিউয়িং" }
+    }
+  },
+  {
+    word: "rewind",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to wind a tape or film back to the beginning",
+    meaningBn: "পেছনে ঘোরানো বা আগের জায়গায় নেওয়া",
+    forms: {
+      base: { en: "rewind", bn: "রিওয়াইন্ড" },
+      past: { en: "rewound", bn: "রিওয়াউন্ড" },
+      participle: { en: "rewound", bn: "রিওয়াউন্ড" },
+      third: { en: "rewinds", bn: "রিওয়াইন্ডস" },
+      ing: { en: "rewinding", bn: "রিওয়াইন্ডিং" }
+    }
+  },
+  {
+    word: "rid",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to make someone or something free of a troublesome or unwanted person or thing",
+    meaningBn: "মুক্ত করা বা রেহাই দেওয়া",
+    forms: {
+      base: { en: "rid", bn: "রিড" },
+      past: { en: "rid", bn: "রিড" },
+      participle: { en: "rid", bn: "রিড" },
+      third: { en: "rids", bn: "রিডস" },
+      ing: { en: "ridding", bn: "রিডিং" }
+    }
+  },
+  {
+    word: "ride",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to sit on and control the movement of an animal, bicycle, or vehicle",
+    meaningBn: "চড়া বা সওয়ার হওয়া",
+    forms: {
+      base: { en: "ride", bn: "রাইড" },
+      past: { en: "rode", bn: "রোড" },
+      participle: { en: "ridden", bn: "রিডেন" },
+      third: { en: "rides", bn: "রাইডস" },
+      ing: { en: "riding", bn: "রাইডিং" }
+    }
+  },
+  {
+    word: "ring",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to make a clear resonant or vibrating sound; call by telephone",
+    meaningBn: "ঘণ্টা বাজানো বা ফোন করা",
+    forms: {
+      base: { en: "ring", bn: "রিং" },
+      past: { en: "rang", bn: "র‍্যাং" },
+      participle: { en: "rung", bn: "রাং" },
+      third: { en: "rings", bn: "রিংস" },
+      ing: { en: "ringing", bn: "রিংয়িং" }
+    }
+  },
+  {
+    word: "rise",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to move from a lower position to a higher one; come or go up",
+    meaningBn: "ওঠা বা উদিত হওয়া",
+    forms: {
+      base: { en: "rise", bn: "রাইজ" },
+      past: { en: "rose", bn: "রোজ" },
+      participle: { en: "risen", bn: "রাইজেন" },
+      third: { en: "rises", bn: "রাইজেস" },
+      ing: { en: "rising", bn: "রাইজিং" }
+    }
+  },
+  {
+    word: "roar",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to utter a full, deep, prolonged cry",
+    meaningBn: "গর্জন করা",
+    forms: {
+      base: { en: "roar", bn: "রোর" },
+      past: { en: "roared", bn: "রোর্ড" },
+      participle: { en: "roared", bn: "রোর্ড" },
+      third: { en: "roars", bn: "রোর্স" },
+      ing: { en: "roaring", bn: "রোরিং" }
+    }
+  },
+  {
+    word: "rob",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take property unlawfully from a person or place by force or threat",
+    meaningBn: "ডাকাতি করা বা লুট করা",
+    forms: {
+      base: { en: "rob", bn: "রব" },
+      past: { en: "robbed", bn: "রবড" },
+      participle: { en: "robbed", bn: "রবড" },
+      third: { en: "robs", bn: "রবস" },
+      ing: { en: "robbing", bn: "রবিং" }
+    }
+  },
+  {
+    word: "roll",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move or cause to move in a particular direction by turning over and over",
+    meaningBn: "গড়ানো বা গড়িয়ে চলা",
+    forms: {
+      base: { en: "roll", bn: "রোল" },
+      past: { en: "rolled", bn: "রোলড" },
+      participle: { en: "rolled", bn: "রোলড" },
+      third: { en: "rolls", bn: "রোলস" },
+      ing: { en: "rolling", bn: "রোলিং" }
+    }
+  },
+  {
+    word: "rot",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to decay or cause to decay by the action of bacteria and fungi; decompose",
+    meaningBn: "পচে যাওয়া বা পচানো",
+    forms: {
+      base: { en: "rot", bn: "রট" },
+      past: { en: "rotted", bn: "রটেড" },
+      participle: { en: "rotted", bn: "রটেড" },
+      third: { en: "rots", bn: "রটস" },
+      ing: { en: "rotting", bn: "রটিং" }
+    }
+  },
+  {
+    word: "rub",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move one's hand or a cloth repeatedly back and forth on the surface of something",
+    meaningBn: "ঘষা বা মাজা",
+    forms: {
+      base: { en: "rub", bn: "রাব" },
+      past: { en: "rubbed", bn: "রাবড" },
+      participle: { en: "rubbed", bn: "রাবড" },
+      third: { en: "rubs", bn: "রাবস" },
+      ing: { en: "rubbing", bn: "রাবিং" }
+    }
+  },
+  {
+    word: "rule",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to exercise ultimate power or authority over an area and its people",
+    meaningBn: "শাসন করা বা নিয়ম করা",
+    forms: {
+      base: { en: "rule", bn: "রুল" },
+      past: { en: "ruled", bn: "রুলড" },
+      participle: { en: "ruled", bn: "রুলড" },
+      third: { en: "rules", bn: "রুলস" },
+      ing: { en: "ruling", bn: "রুলিং" }
+    }
+  },
   {
     word: "run",
     type: "irregular",
     pattern: "v1-v3-same",
     patternLabel: "Base = Past participle",
     meaningEn: "to move at a speed faster than a walk",
-    meaningBn: "দৌড়ানো",
+    meaningBn: "দৌড়ানো বা চালানো",
     forms: {
       base: { en: "run", bn: "রান" },
       past: { en: "ran", bn: "র‍্যান" },
@@ -7726,7 +11312,922 @@ const VERBS_DATA = [
       ing: { en: "running", bn: "রানিং" }
     }
   },
+  {
+    word: "rush",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move with urgent haste",
+    meaningBn: "তাড়াহুড়ো করা বা দ্রুত ছুটে যাওয়া",
+    forms: {
+      base: { en: "rush", bn: "রাশ" },
+      past: { en: "rushed", bn: "রাশড" },
+      participle: { en: "rushed", bn: "রাশড" },
+      third: { en: "rushes", bn: "রাশেস" },
+      ing: { en: "rushing", bn: "রাশিং" }
+    }
+  },
   // === S ===
+  {
+    word: "sabotage",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to deliberately destroy, damage, or obstruct something",
+    meaningBn: "অন্তর্ঘাত করা বা ইচ্ছাকৃতভাবে ক্ষতি করা",
+    forms: {
+      base: { en: "sabotage", bn: "স্যাবোটাজ" },
+      past: { en: "sabotaged", bn: "স্যাবোটাজড" },
+      participle: { en: "sabotaged", bn: "স্যাবোটাজড" },
+      third: { en: "sabotages", bn: "স্যাবোটাজেস" },
+      ing: { en: "sabotaging", bn: "স্যাবোটাজিং" }
+    }
+  },
+  {
+    word: "sack",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to dismiss someone from employment; plunder and destroy",
+    meaningBn: "চাকরি থেকে বরখাস্ত করা বা লুণ্ঠন করা",
+    forms: {
+      base: { en: "sack", bn: "স্যাক" },
+      past: { en: "sacked", bn: "স্যাকড" },
+      participle: { en: "sacked", bn: "স্যাকড" },
+      third: { en: "sacks", bn: "স্যাকস" },
+      ing: { en: "sacking", bn: "স্যাকিং" }
+    }
+  },
+  {
+    word: "sacrifice",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give up something valued for the sake of other considerations",
+    meaningBn: "ত্যাগ করা বা উৎসর্গ করা",
+    forms: {
+      base: { en: "sacrifice", bn: "স্যাক্রিফাইস" },
+      past: { en: "sacrificed", bn: "স্যাক্রিফাইসড" },
+      participle: { en: "sacrificed", bn: "স্যাক্রিফাইসড" },
+      third: { en: "sacrifices", bn: "স্যাক্রিফাইসেস" },
+      ing: { en: "sacrificing", bn: "স্যাক্রিফাইসিং" }
+    }
+  },
+  {
+    word: "sadden",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make someone feel sorrow or unhappiness",
+    meaningBn: "দুঃখিত করা বা ব্যথিত করা",
+    forms: {
+      base: { en: "sadden", bn: "স্যাডেন" },
+      past: { en: "saddened", bn: "স্যাডেনড" },
+      participle: { en: "saddened", bn: "স্যাডেনড" },
+      third: { en: "saddens", bn: "স্যাডেনস" },
+      ing: { en: "saddening", bn: "স্যাডেনিং" }
+    }
+  },
+  {
+    word: "saddle",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to put a saddle on a horse; burden someone with an onerous task",
+    meaningBn: "জিন পরানো বা দায়িত্ব চাপিয়ে দেওয়া",
+    forms: {
+      base: { en: "saddle", bn: "স্যাডল" },
+      past: { en: "saddled", bn: "স্যাডলড" },
+      participle: { en: "saddled", bn: "স্যাডলড" },
+      third: { en: "saddles", bn: "স্যাডলস" },
+      ing: { en: "saddling", bn: "স্যাডলিং" }
+    }
+  },
+  {
+    word: "sag",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to sink, subside, or bulge downward under weight or pressure",
+    meaningBn: "ঝুলে পড়া বা নেতিয়ে পড়া",
+    forms: {
+      base: { en: "sag", bn: "স্যাগ" },
+      past: { en: "sagged", bn: "স্যাগড" },
+      participle: { en: "sagged", bn: "স্যাগড" },
+      third: { en: "sags", bn: "স্যাগস" },
+      ing: { en: "sagging", bn: "স্যাগিং" }
+    }
+  },
+  {
+    word: "sail",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to travel in a boat with sails or on a ship",
+    meaningBn: "পাল তোলা বা নৌযাত্রা করা",
+    forms: {
+      base: { en: "sail", bn: "সেইল" },
+      past: { en: "sailed", bn: "সেইলড" },
+      participle: { en: "sailed", bn: "সেইলড" },
+      third: { en: "sails", bn: "সেইলস" },
+      ing: { en: "sailing", bn: "সেইলিং" }
+    }
+  },
+  {
+    word: "sally",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to set out from a place to do something; make a military sortie",
+    meaningBn: "হঠাৎ বেরিয়ে পড়া বা আক্রমণ করা",
+    forms: {
+      base: { en: "sally", bn: "স্যালি" },
+      past: { en: "sallied", bn: "স্যালিড" },
+      participle: { en: "sallied", bn: "স্যালিড" },
+      third: { en: "sallies", bn: "স্যালিজ" },
+      ing: { en: "sallying", bn: "স্যালিইং" }
+    }
+  },
+  {
+    word: "salute",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a formal gesture of respect to someone",
+    meaningBn: "অভিবাদন জানানো বা সালাম দেওয়া",
+    forms: {
+      base: { en: "salute", bn: "স্যালিউট" },
+      past: { en: "saluted", bn: "স্যালিউটেড" },
+      participle: { en: "saluted", bn: "স্যালিউটেড" },
+      third: { en: "salutes", bn: "স্যালিউটস" },
+      ing: { en: "saluting", bn: "স্যালিউটিং" }
+    }
+  },
+  {
+    word: "salvage",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to rescue a wrecked or disabled ship or its cargo from loss",
+    meaningBn: "উদ্ধার করা বা ধ্বংসের হাত থেকে বাঁচানো",
+    forms: {
+      base: { en: "salvage", bn: "স্যালভেজ" },
+      past: { en: "salvaged", bn: "স্যালভেজড" },
+      participle: { en: "salvaged", bn: "স্যালভেজড" },
+      third: { en: "salvages", bn: "স্যালভেজেস" },
+      ing: { en: "salvaging", bn: "স্যালভেজিং" }
+    }
+  },
+  {
+    word: "salve",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to soothe wounded pride or one's conscience",
+    meaningBn: "প্রলেপ দেওয়া বা উপশম করা",
+    forms: {
+      base: { en: "salve", bn: "স্যালভ" },
+      past: { en: "salved", bn: "স্যালভড" },
+      participle: { en: "salved", bn: "স্যালভড" },
+      third: { en: "salves", bn: "স্যালভস" },
+      ing: { en: "salving", bn: "স্যালভিং" }
+    }
+  },
+  {
+    word: "sample",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take a small part or quantity of something for testing or tasting",
+    meaningBn: "নমুনা পরীক্ষা করা বা চেখে দেখা",
+    forms: {
+      base: { en: "sample", bn: "স্যাম্পল" },
+      past: { en: "sampled", bn: "স্যাম্পলড" },
+      participle: { en: "sampled", bn: "স্যাম্পলড" },
+      third: { en: "samples", bn: "স্যাম্পলস" },
+      ing: { en: "sampling", bn: "স্যাম্পলিং" }
+    }
+  },
+  {
+    word: "sanctify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to set apart as or declare holy; consecrate",
+    meaningBn: "পবিত্র করা বা শুদ্ধ করা",
+    forms: {
+      base: { en: "sanctify", bn: "স্যাংটিফাই" },
+      past: { en: "sanctified", bn: "স্যাংটিফাইড" },
+      participle: { en: "sanctified", bn: "স্যাংটিফাইড" },
+      third: { en: "sanctifies", bn: "স্যাংটিফাইজ" },
+      ing: { en: "sanctifying", bn: "স্যাংটিফাইং" }
+    }
+  },
+  {
+    word: "sanction",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give official permission or approval for an action; impose a penalty",
+    meaningBn: "অনুমোদন দেওয়া বা নিষেধাজ্ঞা আরোপ করা",
+    forms: {
+      base: { en: "sanction", bn: "স্যাংশন" },
+      past: { en: "sanctioned", bn: "স্যাংশনড" },
+      participle: { en: "sanctioned", bn: "স্যাংশনড" },
+      third: { en: "sanctions", bn: "স্যাংশনস" },
+      ing: { en: "sanctioning", bn: "স্যাংশনিং" }
+    }
+  },
+  {
+    word: "sap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to gradually weaken or destroy a person's strength or power",
+    meaningBn: "দুর্বল করা বা শক্তি ক্ষয় করা",
+    forms: {
+      base: { en: "sap", bn: "স্যাপ" },
+      past: { en: "sapped", bn: "স্যাপড" },
+      participle: { en: "sapped", bn: "স্যাপড" },
+      third: { en: "saps", bn: "স্যাপস" },
+      ing: { en: "sapping", bn: "স্যাপিং" }
+    }
+  },
+  {
+    word: "saponify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to turn fat or oil into soap by reaction with an alkali",
+    meaningBn: "সাবানে পরিণত করা",
+    forms: {
+      base: { en: "saponify", bn: "স্যাপোনিফাই" },
+      past: { en: "saponified", bn: "স্যাপোনিফাইড" },
+      participle: { en: "saponified", bn: "স্যাপোনিফাইড" },
+      third: { en: "saponifies", bn: "স্যাপোনিফাইজ" },
+      ing: { en: "saponifying", bn: "স্যাপোনিফাইং" }
+    }
+  },
+  {
+    word: "sash",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to furnish or adorn with a sash",
+    meaningBn: "কোমরবন্ধ বা ফিতা পরানো",
+    forms: {
+      base: { en: "sash", bn: "স্যাশ" },
+      past: { en: "sashed", bn: "স্যাশড" },
+      participle: { en: "sashed", bn: "স্যাশড" },
+      third: { en: "sashes", bn: "স্যাশেস" },
+      ing: { en: "sashing", bn: "স্যাশিং" }
+    }
+  },
+  {
+    word: "sashay",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to walk in an ostentatious yet casual manner, typically with exaggerated movements",
+    meaningBn: "দর্পভরে বা হেলেদুলে হাঁটা",
+    forms: {
+      base: { en: "sashay", bn: "স্যাশে" },
+      past: { en: "sashayed", bn: "স্যাশেইড" },
+      participle: { en: "sashayed", bn: "স্যাশেইড" },
+      third: { en: "sashays", bn: "স্যাশেজ" },
+      ing: { en: "sashaying", bn: "স্যাশেয়িং" }
+    }
+  },
+  {
+    word: "sass",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be cheeky or rude to someone",
+    meaningBn: "মুখে মুখে তর্ক করা বা অভদ্রতা করা",
+    forms: {
+      base: { en: "sass", bn: "স্যাস" },
+      past: { en: "sassed", bn: "স্যাসড" },
+      participle: { en: "sassed", bn: "স্যাসড" },
+      third: { en: "sasses", bn: "স্যাসেস" },
+      ing: { en: "sassing", bn: "স্যাসিং" }
+    }
+  },
+  {
+    word: "sate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to satisfy a desire or an appetite to the full",
+    meaningBn: "পরিতৃপ্ত করা বা আকাঙ্ক্ষা মেটানো",
+    forms: {
+      base: { en: "sate", bn: "সেইট" },
+      past: { en: "sated", bn: "সেইটেড" },
+      participle: { en: "sated", bn: "সেইটেড" },
+      third: { en: "sates", bn: "সেইটস" },
+      ing: { en: "sating", bn: "সেইটিং" }
+    }
+  },
+  {
+    word: "satiate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to satisfy a desire or an appetite to the full",
+    meaningBn: "পরিতৃপ্ত করা বা আকাঙ্ক্ষা মেটানো",
+    forms: {
+      base: { en: "satiate", bn: "সেশিয়েট" },
+      past: { en: "satiated", bn: "সেশিয়েটেড" },
+      participle: { en: "satiated", bn: "সেশিয়েটেড" },
+      third: { en: "satiates", bn: "সেশিয়েটস" },
+      ing: { en: "satiating", bn: "সেশিয়েটিং" }
+    }
+  },
+  {
+    word: "satirise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to deride or criticize using satire, irony, or ridicule",
+    meaningBn: "ব্যঙ্গ করা বা বিদ্রূপ করা",
+    forms: {
+      base: { en: "satirise", bn: "স্যাটাইরাইজ" },
+      past: { en: "satirised", bn: "স্যাটাইরাইজড" },
+      participle: { en: "satirised", bn: "স্যাটাইরাইজড" },
+      third: { en: "satirises", bn: "স্যাটাইরাইজেস" },
+      ing: { en: "satirising", bn: "স্যাটাইরাইজিং" }
+    }
+  },
+  {
+    word: "satisfy",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to meet the expectations, needs, or desires of someone",
+    meaningBn: "সন্তুষ্ট করা বা তৃপ্ত করা",
+    forms: {
+      base: { en: "satisfy", bn: "স্যাটিসফাই" },
+      past: { en: "satisfied", bn: "স্যাটিসফাইড" },
+      participle: { en: "satisfied", bn: "স্যাটিসফাইড" },
+      third: { en: "satisfies", bn: "স্যাটিসফাইজ" },
+      ing: { en: "satisfying", bn: "স্যাটিসফাইং" }
+    }
+  },
+  {
+    word: "saturate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause something to become thoroughly soaked with liquid",
+    meaningBn: "সম্পূর্ণ ভিজিয়ে দেওয়া বা সম্পৃক্ত করা",
+    forms: {
+      base: { en: "saturate", bn: "স্যাচুরেট" },
+      past: { en: "saturated", bn: "স্যাচুরেটেড" },
+      participle: { en: "saturated", bn: "স্যাচুরেটেড" },
+      third: { en: "saturates", bn: "স্যাচুরেটস" },
+      ing: { en: "saturating", bn: "স্যাচুরেটিং" }
+    }
+  },
+  {
+    word: "saunter",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to walk in a slow, relaxed manner, without hurry or effort",
+    meaningBn: "ধীরেসুস্থে পায়চারি করা বা ঘুরে বেড়ানো",
+    forms: {
+      base: { en: "saunter", bn: "সন্টা" },
+      past: { en: "sauntered", bn: "সন্টাড" },
+      participle: { en: "sauntered", bn: "সন্টাড" },
+      third: { en: "saunters", bn: "সন্টাস" },
+      ing: { en: "sauntering", bn: "সন্টাং" }
+    }
+  },
+  {
+    word: "save",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep safe or rescue from harm or danger; keep and store up",
+    meaningBn: "বাঁচানো বা সঞ্চয় করা",
+    forms: {
+      base: { en: "save", bn: "সেভ" },
+      past: { en: "saved", bn: "সেভড" },
+      participle: { en: "saved", bn: "সেভড" },
+      third: { en: "saves", bn: "সেভস" },
+      ing: { en: "saving", bn: "সেভিং" }
+    }
+  },
+  {
+    word: "savour",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to taste good food or drink and enjoy it completely",
+    meaningBn: "আস্বাদন করা বা উপভোগ করা",
+    forms: {
+      base: { en: "savour", bn: "সেইভার" },
+      past: { en: "savoured", bn: "সেইভার্ড" },
+      participle: { en: "savoured", bn: "সেইভার্ড" },
+      third: { en: "savours", bn: "সেইভার্স" },
+      ing: { en: "savouring", bn: "সেইভারিং" }
+    }
+  },
+  {
+    word: "savvy",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to know or understand something practically",
+    meaningBn: "বাস্তব বুদ্ধি দিয়ে বোঝা বা জানা",
+    forms: {
+      base: { en: "savvy", bn: "স্যাভি" },
+      past: { en: "savvied", bn: "স্যাভিড" },
+      participle: { en: "savvied", bn: "স্যাভিড" },
+      third: { en: "savvies", bn: "স্যাভিজ" },
+      ing: { en: "savvying", bn: "স্যাভিইং" }
+    }
+  },
+  {
+    word: "saw",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to cut wood or other hard material using a saw",
+    meaningBn: "করাত দিয়ে কাটা",
+    forms: {
+      base: { en: "saw", bn: "স" },
+      past: { en: "sawed", bn: "সড" },
+      participle: { en: "sawn", bn: "সন" },
+      third: { en: "saws", bn: "সজ" },
+      ing: { en: "sawing", bn: "সয়িং" }
+    }
+  },
+  {
+    word: "say",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to utter words so as to convey information, an opinion, or a feeling",
+    meaningBn: "বলা",
+    forms: {
+      base: { en: "say", bn: "সে" },
+      past: { en: "said", bn: "সেইড" },
+      participle: { en: "said", bn: "সেইড" },
+      third: { en: "says", bn: "সেজ" },
+      ing: { en: "saying", bn: "সেয়িং" }
+    }
+  },
+  {
+    word: "scab",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to become encrusted or covered with a scab",
+    meaningBn: "ক্ষতস্থানে মামড়ি পড়া",
+    forms: {
+      base: { en: "scab", bn: "স্ক্যাব" },
+      past: { en: "scabbed", bn: "স্ক্যাবড" },
+      participle: { en: "scabbed", bn: "স্ক্যাবড" },
+      third: { en: "scabs", bn: "স্ক্যাবস" },
+      ing: { en: "scabbing", bn: "স্ক্যাবিং" }
+    }
+  },
+  {
+    word: "scabble",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to dress or shape rough stone with a pick or chisel",
+    meaningBn: "পাথর ছাঁটা বা সমান করা",
+    forms: {
+      base: { en: "scabble", bn: "স্ক্যাবল" },
+      past: { en: "scabbled", bn: "স্ক্যাবলড" },
+      participle: { en: "scabbled", bn: "স্ক্যাবলড" },
+      third: { en: "scabbles", bn: "স্ক্যাবলস" },
+      ing: { en: "scabbling", bn: "স্ক্যাবলিং" }
+    }
+  },
+  {
+    word: "scald",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to injure with very hot liquid or steam",
+    meaningBn: "গরম তরল বা বাষ্পে পুড়িয়ে দেওয়া",
+    forms: {
+      base: { en: "scald", bn: "স্কল্ড" },
+      past: { en: "scalded", bn: "স্কল্ডেড" },
+      participle: { en: "scalded", bn: "স্কল্ডেড" },
+      third: { en: "scalds", bn: "স্কল্ডস" },
+      ing: { en: "scalding", bn: "স্কল্ডিং" }
+    }
+  },
+  {
+    word: "scale",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to climb up or over something high and steep",
+    meaningBn: "ওপরে ওঠা বা আরোহণ করা",
+    forms: {
+      base: { en: "scale", bn: "স্কেল" },
+      past: { en: "scaled", bn: "স্কেলড" },
+      participle: { en: "scaled", bn: "স্কেলড" },
+      third: { en: "scales", bn: "স্কেলস" },
+      ing: { en: "scaling", bn: "স্কেলিং" }
+    }
+  },
+  {
+    word: "scam",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to swindle or defraud someone",
+    meaningBn: "প্রতারণা করা বা ঠকানো",
+    forms: {
+      base: { en: "scam", bn: "স্ক্যাম" },
+      past: { en: "scammed", bn: "স্ক্যামড" },
+      participle: { en: "scammed", bn: "স্ক্যামড" },
+      third: { en: "scams", bn: "স্ক্যামস" },
+      ing: { en: "scamming", bn: "স্ক্যামিং" }
+    }
+  },
+  {
+    word: "scan",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look at all parts of something carefully in order to detect some feature",
+    meaningBn: "খুঁটিয়ে দেখা বা স্ক্যান করা",
+    forms: {
+      base: { en: "scan", bn: "স্ক্যান" },
+      past: { en: "scanned", bn: "স্ক্যানড" },
+      participle: { en: "scanned", bn: "স্ক্যানড" },
+      third: { en: "scans", bn: "স্ক্যানস" },
+      ing: { en: "scanning", bn: "স্ক্যানিং" }
+    }
+  },
+  {
+    word: "scant",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to provide grudgingly or in insufficient amounts",
+    meaningBn: "অপর্যাপ্তভাবে দেওয়া বা কার্পণ্য করা",
+    forms: {
+      base: { en: "scant", bn: "স্ক্যান্ট" },
+      past: { en: "scanted", bn: "স্ক্যান্টেড" },
+      participle: { en: "scanted", bn: "স্ক্যান্টেড" },
+      third: { en: "scants", bn: "স্ক্যান্টস" },
+      ing: { en: "scanting", bn: "স্ক্যান্টিং" }
+    }
+  },
+  {
+    word: "scar",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to mark with a scar or scars; leave a lasting painful impression",
+    meaningBn: "ক্ষতচিহ্ন রেখে যাওয়া বা দাগ ফেলা",
+    forms: {
+      base: { en: "scar", bn: "স্কার" },
+      past: { en: "scarred", bn: "স্কার্ড" },
+      participle: { en: "scarred", bn: "স্কার্ড" },
+      third: { en: "scars", bn: "স্কার্স" },
+      ing: { en: "scarring", bn: "স্কারিং" }
+    }
+  },
+  {
+    word: "scare",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause great fear or nervousness in someone; frighten",
+    meaningBn: "ভয় দেখানো বা আতঙ্কিত করা",
+    forms: {
+      base: { en: "scare", bn: "স্কেয়ার" },
+      past: { en: "scared", bn: "স্কেয়ার্ড" },
+      participle: { en: "scared", bn: "স্কেয়ার্ড" },
+      third: { en: "scares", bn: "স্কেয়ার্স" },
+      ing: { en: "scaring", bn: "স্কেয়ারিং" }
+    }
+  },
+  {
+    word: "scarify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make shallow incisions in the skin or loosen soil",
+    meaningBn: "আঁচড় কাটা বা মাটি আলগা করা",
+    forms: {
+      base: { en: "scarify", bn: "স্ক্যারিফাই" },
+      past: { en: "scarified", bn: "স্ক্যারিফাইড" },
+      participle: { en: "scarified", bn: "স্ক্যারিফাইড" },
+      third: { en: "scarifies", bn: "স্ক্যারিফাইজ" },
+      ing: { en: "scarifying", bn: "স্ক্যারিফাইং" }
+    }
+  },
+    {
+    word: "scarp",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cut or erode a slope or bank into a steep incline",
+    meaningBn: "খাড়া ঢাল তৈরি করা",
+    forms: {
+      base: { en: "scarp", bn: "স্কার্প" },
+      past: { en: "scarped", bn: "স্কার্পড" },
+      participle: { en: "scarped", bn: "স্কার্পড" },
+      third: { en: "scarps", bn: "স্কার্পস" },
+      ing: { en: "scarping", bn: "স্কার্পিং" }
+    }
+  },
+  {
+    word: "scat",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to leave quickly or go away; improvise jazz singing",
+    meaningBn: "দ্রুত পালানো বা তাড়াতাড়ি চলে যাওয়া",
+    forms: {
+      base: { en: "scat", bn: "স্ক্যাট" },
+      past: { en: "scatted", bn: "স্ক্যাটেড" },
+      participle: { en: "scatted", bn: "স্ক্যাটেড" },
+      third: { en: "scats", bn: "স্ক্যাটস" },
+      ing: { en: "scatting", bn: "স্ক্যাটিং" }
+    }
+  },
+  {
+    word: "scatter",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to throw in various random directions; disperse",
+    meaningBn: "ছড়িয়ে দেওয়া বা ছত্রভঙ্গ হওয়া",
+    forms: {
+      base: { en: "scatter", bn: "স্ক্যাটার" },
+      past: { en: "scattered", bn: "স্ক্যাটার্ড" },
+      participle: { en: "scattered", bn: "স্ক্যাটার্ড" },
+      third: { en: "scatters", bn: "স্ক্যাটার্স" },
+      ing: { en: "scattering", bn: "স্ক্যাটারিং" }
+    }
+  },
+  {
+    word: "scold",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to remonstrate with or rebuke someone angrily",
+    meaningBn: "বকাঝকা করা বা তিরস্কার করা",
+    forms: {
+      base: { en: "scold", bn: "স্কোল্ড" },
+      past: { en: "scolded", bn: "স্কোল্ডেড" },
+      participle: { en: "scolded", bn: "স্কোল্ডেড" },
+      third: { en: "scolds", bn: "স্কোল্ডস" },
+      ing: { en: "scolding", bn: "স্কোল্ডিং" }
+    }
+  },
+  {
+    word: "scorch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to burn the surface of something with flame or heat",
+    meaningBn: "ঝলসে যাওয়া বা পুড়ে যাওয়া",
+    forms: {
+      base: { en: "scorch", bn: "স্কর্চ" },
+      past: { en: "scorched", bn: "স্কর্চড" },
+      participle: { en: "scorched", bn: "স্কর্চড" },
+      third: { en: "scorches", bn: "স্কর্চেস" },
+      ing: { en: "scorching", bn: "স্কর্চিং" }
+    }
+  },
+  {
+    word: "scowl",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to frown in an angry or bad-tempered way",
+    meaningBn: "ভ্রুকুটি করা বা রাগান্বিত দৃষ্টিতে তাকানো",
+    forms: {
+      base: { en: "scowl", bn: "স্কাউল" },
+      past: { en: "scowled", bn: "স্কাউলড" },
+      participle: { en: "scowled", bn: "স্কাউলড" },
+      third: { en: "scowls", bn: "স্কাউলস" },
+      ing: { en: "scowling", bn: "স্কাউলিং" }
+    }
+  },
+  {
+    word: "scrawl",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to write or draw something in a hurried, careless way",
+    meaningBn: "হিজিবিজি লেখা বা তাড়াহুড়ো করে লেখা",
+    forms: {
+      base: { en: "scrawl", bn: "স্ক্রল" },
+      past: { en: "scrawled", bn: "স্ক্রলড" },
+      participle: { en: "scrawled", bn: "স্ক্রলড" },
+      third: { en: "scrawls", bn: "স্ক্রলস" },
+      ing: { en: "scrawling", bn: "স্ক্রলিং" }
+    }
+  },
+  {
+    word: "scream",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give a long, loud, piercing cry or cries expressing extreme emotion or pain",
+    meaningBn: "চিৎকার করা বা আর্তনাদ করা",
+    forms: {
+      base: { en: "scream", bn: "স্ক্রিম" },
+      past: { en: "screamed", bn: "স্ক্রিমড" },
+      participle: { en: "screamed", bn: "স্ক্রিমড" },
+      third: { en: "screams", bn: "স্ক্রিমস" },
+      ing: { en: "screaming", bn: "স্ক্রিমিং" }
+    }
+  },
+  {
+    word: "screw",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fasten or tighten with a screw or screws",
+    meaningBn: "স্ক্রু দিয়ে আটকানো বা মোচড়ানো",
+    forms: {
+      base: { en: "screw", bn: "স্ক্রু" },
+      past: { en: "screwed", bn: "স্ক্রুড" },
+      participle: { en: "screwed", bn: "স্ক্রুড" },
+      third: { en: "screws", bn: "স্ক্রুজ" },
+      ing: { en: "screwing", bn: "স্ক্রুইং" }
+    }
+  },
+  {
+    word: "scrub",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to rub someone or something hard so as to clean them, typically with a brush and water",
+    meaningBn: "ঘষে ঘষে পরিষ্কার করা বা মাজা",
+    forms: {
+      base: { en: "scrub", bn: "স্ক্রাব" },
+      past: { en: "scrubbed", bn: "স্ক্রাবড" },
+      participle: { en: "scrubbed", bn: "স্ক্রাবড" },
+      third: { en: "scrubs", bn: "স্ক্রাবস" },
+      ing: { en: "scrubbing", bn: "স্ক্রাবিং" }
+    }
+  },
+  {
+    word: "search",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to try to find something by looking or otherwise seeking carefully and thoroughly",
+    meaningBn: "খোঁজা বা অনুসন্ধান করা",
+    forms: {
+      base: { en: "search", bn: "সার্চ" },
+      past: { en: "searched", bn: "সার্চড" },
+      participle: { en: "searched", bn: "সার্চড" },
+      third: { en: "searches", bn: "সার্চেস" },
+      ing: { en: "searching", bn: "সার্চিং" }
+    }
+  },
+  {
+    word: "seat",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to arrange for someone to sit somewhere; have seats for",
+    meaningBn: "বসানো বা আসন গ্রহণ করানো",
+    forms: {
+      base: { en: "seat", bn: "সিট" },
+      past: { en: "seated", bn: "সিটেড" },
+      participle: { en: "seated", bn: "সিটেড" },
+      third: { en: "seats", bn: "সিটস" },
+      ing: { en: "seating", bn: "সিটিং" }
+    }
+  },
+  {
+    word: "secure",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fix or attach something firmly so that it cannot be moved or lost; protect",
+    meaningBn: "নিরাপদ করা বা সুরক্ষিত করা",
+    forms: {
+      base: { en: "secure", bn: "সিকিউর" },
+      past: { en: "secured", bn: "সিকিউরড" },
+      participle: { en: "secured", bn: "সিকিউরড" },
+      third: { en: "secures", bn: "সিকিউরস" },
+      ing: { en: "securing", bn: "সিকিউরিং" }
+    }
+  },
+  {
+    word: "seek",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to attempt to find something; ask for help or approval",
+    meaningBn: "খোঁজা বা প্রার্থনা করা",
+    forms: {
+      base: { en: "seek", bn: "সিক" },
+      past: { en: "sought", bn: "সট" },
+      participle: { en: "sought", bn: "সট" },
+      third: { en: "seeks", bn: "সিকস" },
+      ing: { en: "seeking", bn: "সিকিং" }
+    }
+  },
+  {
+    word: "seem",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give the impression or sensation of being something or having a particular quality",
+    meaningBn: "মনে হওয়া বা প্রতীয়মান হওয়া",
+    forms: {
+      base: { en: "seem", bn: "সিম" },
+      past: { en: "seemed", bn: "সিমড" },
+      participle: { en: "seemed", bn: "সিমড" },
+      third: { en: "seems", bn: "সিমস" },
+      ing: { en: "seeming", bn: "সিমিং" }
+    }
+  },
+  {
+    word: "seize",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take hold of suddenly and forcibly; capture",
+    meaningBn: "জব্দ করা বা ছিনিয়ে নেওয়া",
+    forms: {
+      base: { en: "seize", bn: "সিজ" },
+      past: { en: "seized", bn: "সিজড" },
+      participle: { en: "seized", bn: "সিজড" },
+      third: { en: "seizes", bn: "সিজেস" },
+      ing: { en: "seizing", bn: "সিজিং" }
+    }
+  },
+  {
+    word: "select",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to carefully choose as being the best or most suitable",
+    meaningBn: "নির্বাচন করা বা বাছাই করা",
+    forms: {
+      base: { en: "select", bn: "সিলেক্ট" },
+      past: { en: "selected", bn: "সিলেক্টেড" },
+      participle: { en: "selected", bn: "সিলেক্টেড" },
+      third: { en: "selects", bn: "সিলেক্টস" },
+      ing: { en: "selecting", bn: "সিলেক্টিং" }
+    }
+  },
+  {
+    word: "sell",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to give or hand over something in exchange for money",
+    meaningBn: "বিক্রি করা",
+    forms: {
+      base: { en: "sell", bn: "সেল" },
+      past: { en: "sold", bn: "সোল্ড" },
+      participle: { en: "sold", bn: "সোল্ড" },
+      third: { en: "sells", bn: "সেলস" },
+      ing: { en: "selling", bn: "সেলিং" }
+    }
+  },
+  {
+    word: "send",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to cause to go or be taken to a particular destination",
+    meaningBn: "পাঠানো বা প্রেরণ করা",
+    forms: {
+      base: { en: "send", bn: "সেন্ড" },
+      past: { en: "sent", bn: "সেন্ট" },
+      participle: { en: "sent", bn: "সেন্ট" },
+      third: { en: "sends", bn: "সেন্ডস" },
+      ing: { en: "sending", bn: "সেন্ডিং" }
+    }
+  },
+  {
+    word: "sentence",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to declare the punishment decided for an offender",
+    meaningBn: "দণ্ডাদেশ দেওয়া বা সাজা ঘোষণা করা",
+    forms: {
+      base: { en: "sentence", bn: "সেন্টেন্স" },
+      past: { en: "sentenced", bn: "সেন্টেন্সড" },
+      participle: { en: "sentenced", bn: "সেন্টেন্সড" },
+      third: { en: "sentences", bn: "সেন্টেন্সেস" },
+      ing: { en: "sentencing", bn: "সেন্টেন্সিং" }
+    }
+  },
   {
     word: "see",
     type: "irregular",
@@ -7742,6 +12243,1116 @@ const VERBS_DATA = [
       ing: { en: "seeing", bn: "সিয়িং" }
     }
   },
+    {
+    word: "separate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause to move or be apart",
+    meaningBn: "আলাদা করা বা পৃথক হওয়া",
+    forms: {
+      base: { en: "separate", bn: "সেপারেট" },
+      past: { en: "separated", bn: "সেপারেটেড" },
+      participle: { en: "separated", bn: "সেপারেটেড" },
+      third: { en: "separates", bn: "সেপারেটস" },
+      ing: { en: "separating", bn: "সেপারেটিং" }
+    }
+  },
+  {
+    word: "serve",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to perform duties or services for another person or an organization; present food",
+    meaningBn: "সেবা করা বা পরিবেশন করা",
+    forms: {
+      base: { en: "serve", bn: "সার্ভ" },
+      past: { en: "served", bn: "সার্ভড" },
+      participle: { en: "served", bn: "সার্ভড" },
+      third: { en: "serves", bn: "সার্ভস" },
+      ing: { en: "serving", bn: "সার্ভিং" }
+    }
+  },
+  {
+    word: "set",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to put, lay, or stand something in a specified place or position",
+    meaningBn: "স্থাপন করা বা অস্ত যাওয়া",
+    forms: {
+      base: { en: "set", bn: "সেট" },
+      past: { en: "set", bn: "সেট" },
+      participle: { en: "set", bn: "সেট" },
+      third: { en: "sets", bn: "সেটস" },
+      ing: { en: "setting", bn: "সেটিং" }
+    }
+  },
+  {
+    word: "sever",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to divide by cutting or slicing, especially suddenly and forcibly",
+    meaningBn: "ছিন্ন করা বা কেটে আলাদা করা",
+    forms: {
+      base: { en: "sever", bn: "সেভার" },
+      past: { en: "severed", bn: "সেভার্ড" },
+      participle: { en: "severed", bn: "সেভার্ড" },
+      third: { en: "severs", bn: "সেভার্স" },
+      ing: { en: "severing", bn: "সেভারিং" }
+    }
+  },
+  {
+    word: "sew",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to join, fasten, or repair something by making stitches with a needle and thread",
+    meaningBn: "সেলাই করা",
+    forms: {
+      base: { en: "sew", bn: "সো" },
+      past: { en: "sewed", bn: "সোড" },
+      participle: { en: "sewn", bn: "সোন" },
+      third: { en: "sews", bn: "সোজ" },
+      ing: { en: "sewing", bn: "সোয়িং" }
+    }
+  },
+  {
+    word: "shake",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to move up and down or from side to side with rapid, forceful, jerky movements",
+    meaningBn: "ঝাঁকানো বা কাঁপা",
+    forms: {
+      base: { en: "shake", bn: "শেক" },
+      past: { en: "shook", bn: "শুক" },
+      participle: { en: "shaken", bn: "শেকেন" },
+      third: { en: "shakes", bn: "শেকস" },
+      ing: { en: "shaking", bn: "শেকিং" }
+    }
+  },
+  {
+    word: "shape",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give a particular shape or form to something",
+    meaningBn: "আকার দেওয়া বা গড়ে তোলা",
+    forms: {
+      base: { en: "shape", bn: "শেপ" },
+      past: { en: "shaped", bn: "শেপড" },
+      participle: { en: "shaped", bn: "শেপড" },
+      third: { en: "shapes", bn: "শেপস" },
+      ing: { en: "shaping", bn: "শেপিং" }
+    }
+  },
+  {
+    word: "share",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have a portion of something with another or others",
+    meaningBn: "ভাগ করে নেওয়া",
+    forms: {
+      base: { en: "share", bn: "শেয়ার" },
+      past: { en: "shared", bn: "শেয়ার্ড" },
+      participle: { en: "shared", bn: "শেয়ার্ড" },
+      third: { en: "shares", bn: "শেয়ার্স" },
+      ing: { en: "sharing", bn: "শেয়ারিং" }
+    }
+  },
+  {
+    word: "shatter",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to break or cause to break suddenly and violently into pieces",
+    meaningBn: "চূর্ণবিচূর্ণ করা বা ভেঙে টুকরো টুকরো হওয়া",
+    forms: {
+      base: { en: "shatter", bn: "শ্যাটার" },
+      past: { en: "shattered", bn: "শ্যাটার্ড" },
+      participle: { en: "shattered", bn: "শ্যাটার্ড" },
+      third: { en: "shatters", bn: "শ্যাটার্স" },
+      ing: { en: "shattering", bn: "শ্যাটারিং" }
+    }
+  },
+  {
+    word: "shave",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cut the hair off one's face or body with a razor",
+    meaningBn: "দাড়ি কামানো বা চাঁছা",
+    forms: {
+      base: { en: "shave", bn: "শেভ" },
+      past: { en: "shaved", bn: "শেভড" },
+      participle: { en: "shaved", bn: "শেভড" },
+      third: { en: "shaves", bn: "শেভস" },
+      ing: { en: "shaving", bn: "শেভিং" }
+    }
+  },
+  {
+    word: "shear",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to cut the wool off a sheep or other animal",
+    meaningBn: "লোম ছাঁটা বা কাটা",
+    forms: {
+      base: { en: "shear", bn: "শিয়ার" },
+      past: { en: "sheared", bn: "শিয়ার্ড" },
+      participle: { en: "shorn", bn: "শর্ন" },
+      third: { en: "shears", bn: "শিয়ার্স" },
+      ing: { en: "shearing", bn: "শিয়ারিং" }
+    }
+  },
+  {
+    word: "shed",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to cast off hair, skin, or leaves; let fall tears or blood",
+    meaningBn: "ঝরানো বা ত্যাগ করা",
+    forms: {
+      base: { en: "shed", bn: "শেড" },
+      past: { en: "shed", bn: "শেড" },
+      participle: { en: "shed", bn: "শেড" },
+      third: { en: "sheds", bn: "শেডস" },
+      ing: { en: "shedding", bn: "শেডিং" }
+    }
+  },
+  {
+    word: "shine",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to give out a bright light; glow",
+    meaningBn: "কিরণ দেওয়া বা চকচক করা",
+    forms: {
+      base: { en: "shine", bn: "শাইন" },
+      past: { en: "shone", bn: "শোন" },
+      participle: { en: "shone", bn: "শোন" },
+      third: { en: "shines", bn: "শাইনস" },
+      ing: { en: "shining", bn: "শাইনিং" }
+    }
+  },
+  {
+    word: "shirk",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to avoid or neglect a duty or responsibility",
+    meaningBn: "দায়িত্ব এড়ানো বা ফাঁকি দেওয়া",
+    forms: {
+      base: { en: "shirk", bn: "শার্ক" },
+      past: { en: "shirked", bn: "শার্কড" },
+      participle: { en: "shirked", bn: "শার্কড" },
+      third: { en: "shirks", bn: "শার্কস" },
+      ing: { en: "shirking", bn: "শার্কিং" }
+    }
+  },
+  {
+    word: "shiver",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to shake slightly and uncontrollably as a result of being cold, frightened, or excited",
+    meaningBn: "কাঁপা বা থরথর করে কাঁপা",
+    forms: {
+      base: { en: "shiver", bn: "শিভার" },
+      past: { en: "shivered", bn: "শিভার্ড" },
+      participle: { en: "shivered", bn: "শিভার্ড" },
+      third: { en: "shivers", bn: "শিভার্স" },
+      ing: { en: "shivering", bn: "শিভারিং" }
+    }
+  },
+  {
+    word: "shock",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause someone to feel surprised and upset",
+    meaningBn: "ধাক্কা দেওয়া বা স্তম্ভিত করা",
+    forms: {
+      base: { en: "shock", bn: "শক" },
+      past: { en: "shocked", bn: "শকড" },
+      participle: { en: "shocked", bn: "শকড" },
+      third: { en: "shocks", bn: "শকস" },
+      ing: { en: "shocking", bn: "শকিং" }
+    }
+  },
+  {
+    word: "shoe",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to fit a horse with a shoe or shoes",
+    meaningBn: "ঘোড়ার খুরে নাল পরানো",
+    forms: {
+      base: { en: "shoe", bn: "শু" },
+      past: { en: "shod", bn: "শড" },
+      participle: { en: "shod", bn: "শড" },
+      third: { en: "shoes", bn: "শুজ" },
+      ing: { en: "shoeing", bn: "শুইং" }
+    }
+  },
+  {
+    word: "shoot",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to kill or wound a person or animal with a bullet or arrow",
+    meaningBn: "গুলি করা বা তীর ছোড়া",
+    forms: {
+      base: { en: "shoot", bn: "শুট" },
+      past: { en: "shot", bn: "শট" },
+      participle: { en: "shot", bn: "শট" },
+      third: { en: "shoots", bn: "শুটস" },
+      ing: { en: "shooting", bn: "শুটিং" }
+    }
+  },
+  {
+    word: "shorten",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make or become shorter",
+    meaningBn: "ছোট করা বা সংক্ষিপ্ত করা",
+    forms: {
+      base: { en: "shorten", bn: "শর্টেন" },
+      past: { en: "shortened", bn: "শর্টেনড" },
+      participle: { en: "shortened", bn: "শর্টেনড" },
+      third: { en: "shortens", bn: "শর্টেনস" },
+      ing: { en: "shortening", bn: "শর্টেনিং" }
+    }
+  },
+  {
+    word: "shout",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to utter a loud call or cry, typically as an expression of a strong emotion",
+    meaningBn: "চিৎকার করা বা চেঁচানো",
+    forms: {
+      base: { en: "shout", bn: "শাউট" },
+      past: { en: "shouted", bn: "শাউটেড" },
+      participle: { en: "shouted", bn: "শাউটেড" },
+      third: { en: "shouts", bn: "শাউটস" },
+      ing: { en: "shouting", bn: "শাউটিং" }
+    }
+  },
+    {
+    word: "show",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to allow or cause something to be visible; demonstrate",
+    meaningBn: "দেখানো বা প্রদর্শন করা",
+    forms: {
+      base: { en: "show", bn: "শো" },
+      past: { en: "showed", bn: "শোড" },
+      participle: { en: "shown", bn: "শোন" },
+      third: { en: "shows", bn: "শোজ" },
+      ing: { en: "showing", bn: "শোয়িং" }
+    }
+  },
+  {
+    word: "shrink",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to become or make smaller in size or amount",
+    meaningBn: "সংকুচিত হওয়া বা ছোট হয়ে যাওয়া",
+    forms: {
+      base: { en: "shrink", bn: "শ্রিঙ্ক" },
+      past: { en: "shrank", bn: "শ্র্যাঙ্ক" },
+      participle: { en: "shrunk", bn: "শ্রাঙ্ক" },
+      third: { en: "shrinks", bn: "শ্রিঙ্কস" },
+      ing: { en: "shrinking", bn: "শ্রিঙ্কিং" }
+    }
+  },
+  {
+    word: "shun",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to persistently avoid, ignore, or reject someone or something",
+    meaningBn: "এড়িয়ে চলা বা বর্জন করা",
+    forms: {
+      base: { en: "shun", bn: "শান" },
+      past: { en: "shunned", bn: "শানড" },
+      participle: { en: "shunned", bn: "শানড" },
+      third: { en: "shuns", bn: "শানস" },
+      ing: { en: "shunning", bn: "শানিং" }
+    }
+  },
+  {
+    word: "shut",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to move something into position so as to block an opening; close",
+    meaningBn: "বন্ধ করা",
+    forms: {
+      base: { en: "shut", bn: "শাট" },
+      past: { en: "shut", bn: "শাট" },
+      participle: { en: "shut", bn: "শাট" },
+      third: { en: "shuts", bn: "শাটস" },
+      ing: { en: "shutting", bn: "শাটিং" }
+    }
+  },
+  {
+    word: "sight",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to manage to see or observe someone or something",
+    meaningBn: "দেখতে পাওয়া বা নজরে পড়া",
+    forms: {
+      base: { en: "sight", bn: "সাইট" },
+      past: { en: "sighted", bn: "সাইটেড" },
+      participle: { en: "sighted", bn: "সাইটেড" },
+      third: { en: "sights", bn: "সাইটস" },
+      ing: { en: "sighting", bn: "সাইটিং" }
+    }
+  },
+  {
+    word: "sign",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to write one's name on a document to authorize or validate it",
+    meaningBn: "স্বাক্ষর করা বা সই করা",
+    forms: {
+      base: { en: "sign", bn: "সাইন" },
+      past: { en: "signed", bn: "সাইনড" },
+      participle: { en: "signed", bn: "সাইনড" },
+      third: { en: "signs", bn: "সাইনস" },
+      ing: { en: "signing", bn: "সাইনিং" }
+    }
+  },
+  {
+    word: "signal",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to convey information or instructions by means of a gesture, action, or sound",
+    meaningBn: "সংকেত দেওয়া বা ইশারা করা",
+    forms: {
+      base: { en: "signal", bn: "সিগন্যাল" },
+      past: { en: "signalled", bn: "সিগন্যালড" },
+      participle: { en: "signalled", bn: "সিগন্যালড" },
+      third: { en: "signals", bn: "সিগন্যালস" },
+      ing: { en: "signalling", bn: "সিগন্যালিং" }
+    }
+  },
+  {
+    word: "signify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be an indication of; mean",
+    meaningBn: "বোঝানো বা অর্থ প্রকাশ করা",
+    forms: {
+      base: { en: "signify", bn: "সিগনিফাই" },
+      past: { en: "signified", bn: "সিগনিফাইড" },
+      participle: { en: "signified", bn: "সিগনিফাইড" },
+      third: { en: "signifies", bn: "সিগনিফাইজ" },
+      ing: { en: "signifying", bn: "সিগনিফাইং" }
+    }
+  },
+  {
+    word: "sing",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to make musical sounds with the voice",
+    meaningBn: "গান গাওয়া",
+    forms: {
+      base: { en: "sing", bn: "সিং" },
+      past: { en: "sang", bn: "স্যাং" },
+      participle: { en: "sung", bn: "সাং" },
+      third: { en: "sings", bn: "সিংস" },
+      ing: { en: "singing", bn: "সিংয়িং" }
+    }
+  },
+  {
+    word: "sink",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to go down below the surface of something, especially of a liquid; become submerged",
+    meaningBn: "ডুবে যাওয়া বা তলিয়ে যাওয়া",
+    forms: {
+      base: { en: "sink", bn: "সিঙ্ক" },
+      past: { en: "sank", bn: "স্যাঙ্ক" },
+      participle: { en: "sunk", bn: "সাঙ্ক" },
+      third: { en: "sinks", bn: "সিঙ্কস" },
+      ing: { en: "sinking", bn: "সিঙ্কিং" }
+    }
+  },
+  {
+    word: "sip",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to drink something by taking small mouthfuls",
+    meaningBn: "চুমুক দিয়ে পান করা",
+    forms: {
+      base: { en: "sip", bn: "সিপ" },
+      past: { en: "sipped", bn: "সিপড" },
+      participle: { en: "sipped", bn: "সিপড" },
+      third: { en: "sips", bn: "সিপস" },
+      ing: { en: "sipping", bn: "সিপিং" }
+    }
+  },
+  {
+    word: "sit",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to adopt or be in a position in which one's weight is supported by one's buttocks",
+    meaningBn: "বসা বা আসন গ্রহণ করা",
+    forms: {
+      base: { en: "sit", bn: "সিট" },
+      past: { en: "sat", bn: "স্যাট" },
+      participle: { en: "sat", bn: "স্যাট" },
+      third: { en: "sits", bn: "সিটস" },
+      ing: { en: "sitting", bn: "সিটিং" }
+    }
+  },
+  {
+    word: "ski",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to travel over snow on skis",
+    meaningBn: "বরফের ওপর স্কি করা",
+    forms: {
+      base: { en: "ski", bn: "স্কি" },
+      past: { en: "skied", bn: "স্কিড" },
+      participle: { en: "skied", bn: "স্কিড" },
+      third: { en: "skis", bn: "স্কিজ" },
+      ing: { en: "skiing", bn: "স্কিইং" }
+    }
+  },
+  {
+    word: "skid",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to slide, typically sideways or obliquely, on slippery ground",
+    meaningBn: "পিছলে যাওয়া বা চাকা পিছলানো",
+    forms: {
+      base: { en: "skid", bn: "স্কিড" },
+      past: { en: "skidded", bn: "স্কিডেড" },
+      participle: { en: "skidded", bn: "স্কিডেড" },
+      third: { en: "skids", bn: "স্কিডস" },
+      ing: { en: "skidding", bn: "স্কিডিং" }
+    }
+  },
+  {
+    word: "slam",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to shut a door, window, or lid forcefully and loudly",
+    meaningBn: "সজোরে বন্ধ করা বা আছাড় মারা",
+    forms: {
+      base: { en: "slam", bn: "স্ল্যাম" },
+      past: { en: "slammed", bn: "স্ল্যামড" },
+      participle: { en: "slammed", bn: "স্ল্যামড" },
+      third: { en: "slams", bn: "স্ল্যামস" },
+      ing: { en: "slamming", bn: "স্ল্যামিং" }
+    }
+  },
+  {
+    word: "slay",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to kill a person or animal in a violent way",
+    meaningBn: "বধ করা বা নির্মমভাবে হত্যা করা",
+    forms: {
+      base: { en: "slay", bn: "স্লে" },
+      past: { en: "slew", bn: "স্লু" },
+      participle: { en: "slain", bn: "স্লেইন" },
+      third: { en: "slays", bn: "স্লেজ" },
+      ing: { en: "slaying", bn: "স্লেয়িং" }
+    }
+  },
+  {
+    word: "sleep",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to rest with eyes closed and mind and body inactive",
+    meaningBn: "ঘুমানো",
+    forms: {
+      base: { en: "sleep", bn: "স্লিপ" },
+      past: { en: "slept", bn: "স্লেপ্ট" },
+      participle: { en: "slept", bn: "স্লেপ্ট" },
+      third: { en: "sleeps", bn: "স্লিপস" },
+      ing: { en: "sleeping", bn: "স্লিপিং" }
+    }
+  },
+  {
+    word: "slide",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to move smoothly along a surface while maintaining continuous contact with it",
+    meaningBn: "পিছলে যাওয়া বা গড়িয়ে চলা",
+    forms: {
+      base: { en: "slide", bn: "স্লাইড" },
+      past: { en: "slid", bn: "স্লিড" },
+      participle: { en: "slid", bn: "স্লিড" },
+      third: { en: "slides", bn: "স্লাইডস" },
+      ing: { en: "sliding", bn: "স্লাইডিং" }
+    }
+  },
+  {
+    word: "slim",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make oneself thinner, especially by dieting or exercise",
+    meaningBn: "রোগা হওয়া বা ওজন কমানো",
+    forms: {
+      base: { en: "slim", bn: "স্লিম" },
+      past: { en: "slimmed", bn: "স্লিমড" },
+      participle: { en: "slimmed", bn: "স্লিমড" },
+      third: { en: "slims", bn: "স্লিমস" },
+      ing: { en: "slimming", bn: "স্লিমিং" }
+    }
+  },
+  {
+    word: "sling",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to suspend or arrange so as to hang loosely; throw casually",
+    meaningBn: "ঝুলিয়ে রাখা বা ছুঁড়ে মারা",
+    forms: {
+      base: { en: "sling", bn: "স্লিং" },
+      past: { en: "slung", bn: "স্লাং" },
+      participle: { en: "slung", bn: "স্লাং" },
+      third: { en: "slings", bn: "স্লিংস" },
+      ing: { en: "slinging", bn: "স্লিংয়িং" }
+    }
+  },
+    {
+    word: "slink",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to move smoothly and quietly with gliding steps, in a stealthy or sensuous manner",
+    meaningBn: "চুপিসারে সরে পড়া বা লুকিয়ে হাঁটা",
+    forms: {
+      base: { en: "slink", bn: "স্লিঙ্ক" },
+      past: { en: "slunk", bn: "স্লাঙ্ক" },
+      participle: { en: "slunk", bn: "স্লাঙ্ক" },
+      third: { en: "slinks", bn: "স্লিঙ্কস" },
+      ing: { en: "slinking", bn: "স্লিঙ্কিং" }
+    }
+  },
+  {
+    word: "slip",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to slide unintentionally for a short distance, typically losing one's balance",
+    meaningBn: "পিছলে যাওয়া বা ফসকে যাওয়া",
+    forms: {
+      base: { en: "slip", bn: "স্লিপ" },
+      past: { en: "slipped", bn: "স্লিপড" },
+      participle: { en: "slipped", bn: "স্লিপড" },
+      third: { en: "slips", bn: "স্লিপস" },
+      ing: { en: "slipping", bn: "স্লিপিং" }
+    }
+  },
+  {
+    word: "slit",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to make a long, narrow cut or opening in something",
+    meaningBn: "চিরে ফেলা বা লম্বালম্বি কাটা",
+    forms: {
+      base: { en: "slit", bn: "স্লিট" },
+      past: { en: "slit", bn: "স্লিট" },
+      participle: { en: "slit", bn: "স্লিট" },
+      third: { en: "slits", bn: "স্লিটস" },
+      ing: { en: "slitting", bn: "স্লিটিং" }
+    }
+  },
+  {
+    word: "smash",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to violently break something into pieces",
+    meaningBn: "চূর্ণবিচূর্ণ করা বা সজোরে ভেঙে ফেলা",
+    forms: {
+      base: { en: "smash", bn: "স্ম্যাশ" },
+      past: { en: "smashed", bn: "স্ম্যাশড" },
+      participle: { en: "smashed", bn: "স্ম্যাশড" },
+      third: { en: "smashes", bn: "স্ম্যাশেস" },
+      ing: { en: "smashing", bn: "স্ম্যাশিং" }
+    }
+  },
+  {
+    word: "smell",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to perceive or detect the odor or scent of something",
+    meaningBn: "গন্ধ নেওয়া বা গন্ধ ছড়ানো",
+    forms: {
+      base: { en: "smell", bn: "স্মেল" },
+      past: { en: "smelt", bn: "স্মেল্ট" },
+      participle: { en: "smelt", bn: "স্মেল্ট" },
+      third: { en: "smells", bn: "স্মেলস" },
+      ing: { en: "smelling", bn: "স্মেলিং" }
+    }
+  },
+  {
+    word: "smile",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to form one's features into a pleased, kind, or amused expression",
+    meaningBn: "মুচকি হাসা বা মৃদু হাসা",
+    forms: {
+      base: { en: "smile", bn: "স্মাইল" },
+      past: { en: "smiled", bn: "স্মাইলড" },
+      participle: { en: "smiled", bn: "স্মাইলড" },
+      third: { en: "smiles", bn: "স্মাইলস" },
+      ing: { en: "smiling", bn: "স্মাইলিং" }
+    }
+  },
+  {
+    word: "smite",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to strike with a firm blow; affect strongly",
+    meaningBn: "সজোরে আঘাত করা বা বধ করা",
+    forms: {
+      base: { en: "smite", bn: "স্মাইট" },
+      past: { en: "smote", bn: "স্মোট" },
+      participle: { en: "smitten", bn: "স্মিটেন" },
+      third: { en: "smites", bn: "স্মাইটস" },
+      ing: { en: "smiting", bn: "স্মাইটিং" }
+    }
+  },
+  {
+    word: "smooth",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give a flat, regular surface or appearance to something",
+    meaningBn: "মসৃণ করা বা সমান করা",
+    forms: {
+      base: { en: "smooth", bn: "স্মুদ" },
+      past: { en: "smoothed", bn: "স্মুদড" },
+      participle: { en: "smoothed", bn: "স্মুদড" },
+      third: { en: "smooths", bn: "স্মুদস" },
+      ing: { en: "smoothing", bn: "স্মুদিং" }
+    }
+  },
+  {
+    word: "smother",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to suffocate or stifle; cover completely",
+    meaningBn: "শ্বাসরোধ করা বা চেপে ধরা",
+    forms: {
+      base: { en: "smother", bn: "স্মাদার" },
+      past: { en: "smothered", bn: "স্মাদার্ড" },
+      participle: { en: "smothered", bn: "স্মাদার্ড" },
+      third: { en: "smothers", bn: "স্মাদার্স" },
+      ing: { en: "smothering", bn: "স্মাদারিং" }
+    }
+  },
+  {
+    word: "snap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to break suddenly and completely, typically with a sharp cracking sound",
+    meaningBn: "মট করে ভেঙে যাওয়া বা ছবি তোলা",
+    forms: {
+      base: { en: "snap", bn: "স্ন্যাপ" },
+      past: { en: "snapped", bn: "স্ন্যাপড" },
+      participle: { en: "snapped", bn: "স্ন্যাপড" },
+      third: { en: "snaps", bn: "স্ন্যাপস" },
+      ing: { en: "snapping", bn: "স্ন্যাপিং" }
+    }
+  },
+  {
+    word: "snatch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to quickly seize something in a rude or eager way",
+    meaningBn: "ছিনিয়ে নেওয়া বা কেড়ে নেওয়া",
+    forms: {
+      base: { en: "snatch", bn: "স্ন্যাচ" },
+      past: { en: "snatched", bn: "স্ন্যাচড" },
+      participle: { en: "snatched", bn: "স্ন্যাচড" },
+      third: { en: "snatches", bn: "স্ন্যাচেস" },
+      ing: { en: "snatching", bn: "স্ন্যাচিং" }
+    }
+  },
+  {
+    word: "sneak",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to move or go in a furtive or stealthy manner",
+    meaningBn: "চুপিচুপি যাওয়া বা লুকিয়ে প্রবেশ করা",
+    forms: {
+      base: { en: "sneak", bn: "স্নিক" },
+      past: { en: "snuck", bn: "স্নাক" },
+      participle: { en: "snuck", bn: "স্নাক" },
+      third: { en: "sneaks", bn: "স্নিকস" },
+      ing: { en: "sneaking", bn: "স্নিকিং" }
+    }
+  },
+  {
+    word: "sneeze",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a sudden involuntary expulsion of air from the nose and mouth",
+    meaningBn: "হাঁচি দেওয়া",
+    forms: {
+      base: { en: "sneeze", bn: "স্নিজ" },
+      past: { en: "sneezed", bn: "স্নিজড" },
+      participle: { en: "sneezed", bn: "স্নিজড" },
+      third: { en: "sneezes", bn: "স্নিজেস" },
+      ing: { en: "sneezing", bn: "স্নিজিং" }
+    }
+  },
+  {
+    word: "sniff",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to draw in air audibly through the nose to detect a smell or stop it from running",
+    meaningBn: "নাক টানা বা গন্ধ শোঁকা",
+    forms: {
+      base: { en: "sniff", bn: "স্নিফ" },
+      past: { en: "sniffed", bn: "স্নিফড" },
+      participle: { en: "sniffed", bn: "স্নিফড" },
+      third: { en: "sniffs", bn: "স্নিফস" },
+      ing: { en: "sniffing", bn: "স্নিফিং" }
+    }
+  },
+  {
+    word: "soar",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fly or rise high in the air; increase rapidly",
+    meaningBn: "অনেক উঁচুতে ওড়া বা দ্রুত বৃদ্ধি পাওয়া",
+    forms: {
+      base: { en: "soar", bn: "সোর" },
+      past: { en: "soared", bn: "সোর্ড" },
+      participle: { en: "soared", bn: "সোর্ড" },
+      third: { en: "soars", bn: "সোর্স" },
+      ing: { en: "soaring", bn: "সোরিং" }
+    }
+  },
+  {
+    word: "sob",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cry noisily, making loud, convulsive gasps",
+    meaningBn: "ফুঁপিয়ে ফুঁপিয়ে কাঁদা",
+    forms: {
+      base: { en: "sob", bn: "সব" },
+      past: { en: "sobbed", bn: "সবড" },
+      participle: { en: "sobbed", bn: "সবড" },
+      third: { en: "sobs", bn: "সবস" },
+      ing: { en: "sobbing", bn: "সবিং" }
+    }
+  },
+  {
+    word: "solicit",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to ask for or try to obtain something from someone",
+    meaningBn: "আবেদন করা বা অনুনয় করা",
+    forms: {
+      base: { en: "solicit", bn: "সলিসিট" },
+      past: { en: "solicited", bn: "সলিসিটেড" },
+      participle: { en: "solicited", bn: "সলিসিটেড" },
+      third: { en: "solicits", bn: "সলিসিটস" },
+      ing: { en: "soliciting", bn: "সলিসিটিং" }
+    }
+  },
+  {
+    word: "solve",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to find an answer to, explanation for, or means of effectively dealing with a problem",
+    meaningBn: "সমাধান করা",
+    forms: {
+      base: { en: "solve", bn: "সলভ" },
+      past: { en: "solved", bn: "সলভড" },
+      participle: { en: "solved", bn: "সলভড" },
+      third: { en: "solves", bn: "সলভস" },
+      ing: { en: "solving", bn: "সলভিং" }
+    }
+  },
+  {
+    word: "soothe",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to gently calm a person or their feelings; relieve pain",
+    meaningBn: "প্রশমিত করা বা শান্ত করা",
+    forms: {
+      base: { en: "soothe", bn: "সুদ" },
+      past: { en: "soothed", bn: "সুদড" },
+      participle: { en: "soothed", bn: "সুদড" },
+      third: { en: "soothes", bn: "সুদস" },
+      ing: { en: "soothing", bn: "সুদিং" }
+    }
+  },
+  {
+    word: "sort",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to arrange systematically in groups; separate according to type",
+    meaningBn: "বাছাই করা বা সাজানো",
+    forms: {
+      base: { en: "sort", bn: "সর্ট" },
+      past: { en: "sorted", bn: "সর্টেড" },
+      participle: { en: "sorted", bn: "সর্টেড" },
+      third: { en: "sorts", bn: "সর্টস" },
+      ing: { en: "sorting", bn: "সর্টিং" }
+    }
+  },
+  {
+    word: "sow",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to plant seed by scattering it on or in the earth",
+    meaningBn: "বীজ বপন করা",
+    forms: {
+      base: { en: "sow", bn: "সো" },
+      past: { en: "sowed", bn: "সোড" },
+      participle: { en: "sown", bn: "সোন" },
+      third: { en: "sows", bn: "সোজ" },
+      ing: { en: "sowing", bn: "সোয়িং" }
+    }
+  },
+    {
+    word: "sparkle",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to shine brightly with flashes of light",
+    meaningBn: "ঝিকমিক করা বা ঝলমল করা",
+    forms: {
+      base: { en: "sparkle", bn: "স্পার্কল" },
+      past: { en: "sparkled", bn: "স্পার্কলড" },
+      participle: { en: "sparkled", bn: "স্পার্কলড" },
+      third: { en: "sparkles", bn: "স্পার্কলস" },
+      ing: { en: "sparkling", bn: "স্পার্কলিং" }
+    }
+  },
+  {
+    word: "speak",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to say something in order to convey information, an opinion, or a feeling",
+    meaningBn: "কথা বলা",
+    forms: {
+      base: { en: "speak", bn: "স্পিক" },
+      past: { en: "spoke", bn: "স্পোক" },
+      participle: { en: "spoken", bn: "স্পোকেন" },
+      third: { en: "speaks", bn: "স্পিকস" },
+      ing: { en: "speaking", bn: "স্পিকিং" }
+    }
+  },
+  {
+    word: "speed",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to move quickly; travel at an excessive or illegal speed",
+    meaningBn: "দ্রুতগতিতে চলা বা গতি বাড়ানো",
+    forms: {
+      base: { en: "speed", bn: "স্পিড" },
+      past: { en: "sped", bn: "স্পেড" },
+      participle: { en: "sped", bn: "স্পেড" },
+      third: { en: "speeds", bn: "স্পিডস" },
+      ing: { en: "speeding", bn: "স্পিডিং" }
+    }
+  },
+  {
+    word: "spell",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to write or name the letters that form a word in correct sequence",
+    meaningBn: "বানান করা",
+    forms: {
+      base: { en: "spell", bn: "স্পেল" },
+      past: { en: "spelt", bn: "স্পেল্ট" },
+      participle: { en: "spelt", bn: "স্পেল্ট" },
+      third: { en: "spells", bn: "স্পেলস" },
+      ing: { en: "spelling", bn: "স্পেলিং" }
+    }
+  },
+  {
+    word: "spend",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to pay out money in buying or hiring goods or services; pass time",
+    meaningBn: "খরচ করা বা সময় কাটানো",
+    forms: {
+      base: { en: "spend", bn: "স্পেন্ড" },
+      past: { en: "spent", bn: "স্পেন্ট" },
+      participle: { en: "spent", bn: "স্পেন্ট" },
+      third: { en: "spends", bn: "স্পেন্ডস" },
+      ing: { en: "spending", bn: "স্পেন্ডিং" }
+    }
+  },
+  {
+    word: "spill",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to cause or allow liquid to flow over the edge of its container",
+    meaningBn: "ছলকে পড়া বা পড়ে যাওয়া",
+    forms: {
+      base: { en: "spill", bn: "স্পিল" },
+      past: { en: "spilt", bn: "স্পিল্ট" },
+      participle: { en: "spilt", bn: "স্পিল্ট" },
+      third: { en: "spills", bn: "স্পিলস" },
+      ing: { en: "spilling", bn: "স্পিলিং" }
+    }
+  },
+  {
+    word: "spin",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to turn or cause to turn or whirl around quickly; draw out and twist fibers into thread",
+    meaningBn: "ঘোরা বা সুতা কাটা",
+    forms: {
+      base: { en: "spin", bn: "স্পিন" },
+      past: { en: "spun", bn: "স্পান" },
+      participle: { en: "spun", bn: "স্পান" },
+      third: { en: "spins", bn: "স্পিনস" },
+      ing: { en: "spinning", bn: "স্পিনিং" }
+    }
+  },
+  {
+    word: "spit",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to eject saliva forcibly from one's mouth",
+    meaningBn: "থুতু ফেলা",
+    forms: {
+      base: { en: "spit", bn: "স্পিট" },
+      past: { en: "spat", bn: "স্প্যাট" },
+      participle: { en: "spat", bn: "স্প্যাট" },
+      third: { en: "spits", bn: "স্পিটস" },
+      ing: { en: "spitting", bn: "স্পিটিং" }
+    }
+  },
+  {
+    word: "split",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to break or cause to break forcibly into parts, especially into halves",
+    meaningBn: "ভাগ করা বা চিরে ফেলা",
+    forms: {
+      base: { en: "split", bn: "স্প্লিট" },
+      past: { en: "split", bn: "স্প্লিট" },
+      participle: { en: "split", bn: "স্প্লিট" },
+      third: { en: "splits", bn: "স্প্লিটস" },
+      ing: { en: "splitting", bn: "স্প্লিটিং" }
+    }
+  },
+  {
+    word: "spoil",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to diminish or destroy the value or quality of; harm the character of a child by being too indulgent",
+    meaningBn: "নষ্ট করা বা প্রশ্রয় দিয়ে বিগড়ে দেওয়া",
+    forms: {
+      base: { en: "spoil", bn: "স্পয়েল" },
+      past: { en: "spoilt", bn: "স্পয়েল্ট" },
+      participle: { en: "spoilt", bn: "স্পয়েল্ট" },
+      third: { en: "spoils", bn: "স্পয়েলস" },
+      ing: { en: "spoiling", bn: "স্পয়েলিং" }
+    }
+  },
+  {
+    word: "spray",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to apply liquid in the form of tiny drops",
+    meaningBn: "ছিটানো বা স্প্রে করা",
+    forms: {
+      base: { en: "spray", bn: "স্প্রে" },
+      past: { en: "sprayed", bn: "স্প্রেইড" },
+      participle: { en: "sprayed", bn: "স্প্রেইড" },
+      third: { en: "sprays", bn: "স্প্রেজ" },
+      ing: { en: "spraying", bn: "স্প্রেয়িং" }
+    }
+  },
+  {
+    word: "spread",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to open out something so as to extend its surface area, width, or length",
+    meaningBn: "ছড়িয়ে দেওয়া বা বিস্তৃত করা",
+    forms: {
+      base: { en: "spread", bn: "স্প্রেড" },
+      past: { en: "spread", bn: "স্প্রেড" },
+      participle: { en: "spread", bn: "স্প্রেড" },
+      third: { en: "spreads", bn: "স্প্রেডস" },
+      ing: { en: "spreading", bn: "স্প্রেডিং" }
+    }
+  },
+  {
+    word: "spring",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to move or jump suddenly or rapidly upward or forward",
+    meaningBn: "লাফিয়ে ওঠা বা উৎপন্ন হওয়া",
+    forms: {
+      base: { en: "spring", bn: "স্প্রিং" },
+      past: { en: "sprang", bn: "স্প্র্যাং" },
+      participle: { en: "sprung", bn: "স্প্রাং" },
+      third: { en: "springs", bn: "স্প্রিংস" },
+      ing: { en: "springing", bn: "স্প্রিংয়িং" }
+    }
+  },
   {
     word: "speak",
     type: "irregular",
@@ -7755,6 +13366,861 @@ const VERBS_DATA = [
       participle: { en: "spoken", bn: "স্পোকেন" },
       third: { en: "speaks", bn: "স্পিকস" },
       ing: { en: "speaking", bn: "স্পিকিং" }
+    }
+  },
+  {
+    word: "sprout",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to put forth shoots; begin to grow",
+    meaningBn: "অঙ্কুরিত হওয়া বা গজানো",
+    forms: {
+      base: { en: "sprout", bn: "স্প্রাউট" },
+      past: { en: "sprouted", bn: "স্প্রাউটেড" },
+      participle: { en: "sprouted", bn: "স্প্রাউটেড" },
+      third: { en: "sprouts", bn: "স্প্রাউটস" },
+      ing: { en: "sprouting", bn: "স্প্রাউটিং" }
+    }
+  },
+  {
+    word: "squeeze",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to firmly press something from opposite or all sides",
+    meaningBn: "চাপা বা নিংড়ানো",
+    forms: {
+      base: { en: "squeeze", bn: "স্কুইজ" },
+      past: { en: "squeezed", bn: "স্কুইজড" },
+      participle: { en: "squeezed", bn: "স্কুইজড" },
+      third: { en: "squeezes", bn: "স্কুইজেস" },
+      ing: { en: "squeezing", bn: "স্কুইজিং" }
+    }
+  },
+  {
+    word: "stand",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to have or maintain an upright position, supported by one's feet",
+    meaningBn: "দাঁড়ানো",
+    forms: {
+      base: { en: "stand", bn: "স্ট্যান্ড" },
+      past: { en: "stood", bn: "স্টুড" },
+      participle: { en: "stood", bn: "স্টুড" },
+      third: { en: "stands", bn: "স্ট্যান্ডস" },
+      ing: { en: "standing", bn: "স্ট্যান্ডিং" }
+    }
+  },
+  {
+    word: "stare",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look fixedly or vacantly at someone or something with one's eyes wide open",
+    meaningBn: "একদৃষ্টিতে তাকিয়ে থাকা",
+    forms: {
+      base: { en: "stare", bn: "স্টেয়ার" },
+      past: { en: "stared", bn: "স্টেয়ার্ড" },
+      participle: { en: "stared", bn: "স্টেয়ার্ড" },
+      third: { en: "stares", bn: "স্টেয়ার্স" },
+      ing: { en: "staring", bn: "স্টেয়ারিং" }
+    }
+  },
+  {
+    word: "start",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to begin or be reckoned from a particular point in time or space",
+    meaningBn: "শুরু করা বা আরম্ভ করা",
+    forms: {
+      base: { en: "start", bn: "স্টার্ট" },
+      past: { en: "started", bn: "স্টার্টেড" },
+      participle: { en: "started", bn: "স্টার্টেড" },
+      third: { en: "starts", bn: "স্টার্টস" },
+      ing: { en: "starting", bn: "স্টার্টিং" }
+    }
+  },
+  {
+    word: "state",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to express something definitely or clearly in speech or writing",
+    meaningBn: "বিবৃত করা বা বলা",
+    forms: {
+      base: { en: "state", bn: "স্টেট" },
+      past: { en: "stated", bn: "স্টেটেড" },
+      participle: { en: "stated", bn: "স্টেটেড" },
+      third: { en: "states", bn: "স্টেটস" },
+      ing: { en: "stating", bn: "স্টেটিং" }
+    }
+  },
+  {
+    word: "stay",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to remain in the same place",
+    meaningBn: "থাকা বা অবস্থান করা",
+    forms: {
+      base: { en: "stay", bn: "স্টে" },
+      past: { en: "stayed", bn: "স্টেইড" },
+      participle: { en: "stayed", bn: "স্টেইড" },
+      third: { en: "stays", bn: "স্টেজ" },
+      ing: { en: "staying", bn: "স্টেয়িং" }
+    }
+  },
+  {
+    word: "steal",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to take another person's property without permission or legal right",
+    meaningBn: "চুরি করা",
+    forms: {
+      base: { en: "steal", bn: "স্টিল" },
+      past: { en: "stole", bn: "স্টোল" },
+      participle: { en: "stolen", bn: "স্টোলেন" },
+      third: { en: "steals", bn: "স্টিলস" },
+      ing: { en: "stealing", bn: "স্টিলিং" }
+    }
+  },
+  {
+    word: "steep",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to soak food or tea in water or other liquid so as to extract its flavor or soften it",
+    meaningBn: "ভিজিয়ে রাখা বা ডুবিয়ে রাখা",
+    forms: {
+      base: { en: "steep", bn: "স্টিপ" },
+      past: { en: "steeped", bn: "স্টিপড" },
+      participle: { en: "steeped", bn: "স্টিপড" },
+      third: { en: "steeps", bn: "স্টিপস" },
+      ing: { en: "steeping", bn: "স্টিপিং" }
+    }
+  },
+  {
+    word: "stem",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to stop or restrict the flow of something; originate in or be caused by",
+    meaningBn: "উৎপন্ন হওয়া বা গতিরোধ করা",
+    forms: {
+      base: { en: "stem", bn: "স্টেম" },
+      past: { en: "stemmed", bn: "স্টেমড" },
+      participle: { en: "stemmed", bn: "স্টেমড" },
+      third: { en: "stems", bn: "স্টেমস" },
+      ing: { en: "stemming", bn: "স্টেমিং" }
+    }
+  },
+    {
+    word: "step",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to lift and set down one's foot or one foot after the other in order to walk",
+    meaningBn: "পা ফেলা বা পদক্ষেপ নেওয়া",
+    forms: {
+      base: { en: "step", bn: "স্টেপ" },
+      past: { en: "stepped", bn: "স্টেপড" },
+      participle: { en: "stepped", bn: "স্টেপড" },
+      third: { en: "steps", bn: "স্টেপস" },
+      ing: { en: "stepping", bn: "স্টেপিং" }
+    }
+  },
+  {
+    word: "sterilise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make something free from bacteria or other living microorganisms",
+    meaningBn: "জীবাণুমুক্ত করা",
+    forms: {
+      base: { en: "sterilise", bn: "স্টেরিলাইজ" },
+      past: { en: "sterilised", bn: "স্টেরিলাইজড" },
+      participle: { en: "sterilised", bn: "স্টেরিলাইজড" },
+      third: { en: "sterilises", bn: "স্টেরিলাইজেস" },
+      ing: { en: "sterilising", bn: "স্টেরিলাইজিং" }
+    }
+  },
+  {
+    word: "stick",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to push a sharp or pointed object into something; adhere or cling to",
+    meaningBn: "লেগে থাকা বা বিঁধে দেওয়া",
+    forms: {
+      base: { en: "stick", bn: "স্টিক" },
+      past: { en: "stuck", bn: "স্টাক" },
+      participle: { en: "stuck", bn: "স্টাক" },
+      third: { en: "sticks", bn: "স্টিকস" },
+      ing: { en: "sticking", bn: "স্টিকিং" }
+    }
+  },
+  {
+    word: "stimulate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to raise levels of physiological or nervous activity; encourage interest or activity",
+    meaningBn: "উদ্দীপিত করা বা উৎসাহিত করা",
+    forms: {
+      base: { en: "stimulate", bn: "স্টিমিউলেট" },
+      past: { en: "stimulated", bn: "স্টিমিউলেটেড" },
+      participle: { en: "stimulated", bn: "স্টিমিউলেটেড" },
+      third: { en: "stimulates", bn: "স্টিমিউলেটস" },
+      ing: { en: "stimulating", bn: "স্টিমিউলেটিং" }
+    }
+  },
+  {
+    word: "sting",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to wound or pierce with a sting; cause sharp pain",
+    meaningBn: "হুল ফোটানো বা জ্বালা করা",
+    forms: {
+      base: { en: "sting", bn: "স্টিং" },
+      past: { en: "stung", bn: "স্টাং" },
+      participle: { en: "stung", bn: "স্টাং" },
+      third: { en: "stings", bn: "স্টিংস" },
+      ing: { en: "stinging", bn: "স্টিংয়িং" }
+    }
+  },
+  {
+    word: "stink",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to have a strong unpleasant smell",
+    meaningBn: "দুর্গন্ধ ছড়ানো",
+    forms: {
+      base: { en: "stink", bn: "স্টিঙ্ক" },
+      past: { en: "stank", bn: "স্ট্যাঙ্ক" },
+      participle: { en: "stunk", bn: "স্টাঙ্ক" },
+      third: { en: "stinks", bn: "স্টিঙ্কস" },
+      ing: { en: "stinking", bn: "স্টিঙ্কিং" }
+    }
+  },
+  {
+    word: "stir",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move a spoon or other implement round and round in a liquid or other substance",
+    meaningBn: "নাড়ানো বা আলোড়িত করা",
+    forms: {
+      base: { en: "stir", bn: "স্টার" },
+      past: { en: "stirred", bn: "স্টার্ড" },
+      participle: { en: "stirred", bn: "স্টার্ড" },
+      third: { en: "stirs", bn: "স্টার্স" },
+      ing: { en: "stirring", bn: "স্টারিং" }
+    }
+  },
+  {
+    word: "stitch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make, mend, or join something with stitches",
+    meaningBn: "সেলাই করা বা ফোঁড় দেওয়া",
+    forms: {
+      base: { en: "stitch", bn: "স্টিচ" },
+      past: { en: "stitched", bn: "স্টিচড" },
+      participle: { en: "stitched", bn: "স্টিচড" },
+      third: { en: "stitches", bn: "স্টিচেস" },
+      ing: { en: "stitching", bn: "স্টিচিং" }
+    }
+  },
+  {
+    word: "stoop",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to bend one's head or body forward and downward",
+    meaningBn: "নত হওয়া বা ঝুঁকে পড়া",
+    forms: {
+      base: { en: "stoop", bn: "স্টুপ" },
+      past: { en: "stooped", bn: "স্টুপড" },
+      participle: { en: "stooped", bn: "স্টুপড" },
+      third: { en: "stoops", bn: "স্টুপস" },
+      ing: { en: "stooping", bn: "স্টুপিং" }
+    }
+  },
+  {
+    word: "stop",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to come to an end; cease to happen or move",
+    meaningBn: "থামা বা বন্ধ করা",
+    forms: {
+      base: { en: "stop", bn: "স্টপ" },
+      past: { en: "stopped", bn: "স্টপড" },
+      participle: { en: "stopped", bn: "স্টপড" },
+      third: { en: "stops", bn: "স্টপস" },
+      ing: { en: "stopping", bn: "স্টপিং" }
+    }
+  },
+  {
+    word: "store",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep or accumulate something for future use",
+    meaningBn: "জমা করা বা সংরক্ষণ করা",
+    forms: {
+      base: { en: "store", bn: "স্টোর" },
+      past: { en: "stored", bn: "স্টোর্ড" },
+      participle: { en: "stored", bn: "স্টোর্ড" },
+      third: { en: "stores", bn: "স্টোর্স" },
+      ing: { en: "storing", bn: "স্টোরিং" }
+    }
+  },
+  {
+    word: "strain",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to force a part of one's body or oneself to make a strenuous effort; filter",
+    meaningBn: "ছাঁকা বা অতিরিক্ত চাপ দেওয়া",
+    forms: {
+      base: { en: "strain", bn: "স্ট্রেইন" },
+      past: { en: "strained", bn: "স্ট্রেইন্ড" },
+      participle: { en: "strained", bn: "স্ট্রেইন্ড" },
+      third: { en: "strains", bn: "স্ট্রেইনস" },
+      ing: { en: "straining", bn: "স্ট্রেইনিং" }
+    }
+  },
+  {
+    word: "stray",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move away aimlessly from a group or from the right course or place",
+    meaningBn: "পথভ্রষ্ট হওয়া বা দলছুট হওয়া",
+    forms: {
+      base: { en: "stray", bn: "স্ট্রে" },
+      past: { en: "strayed", bn: "স্ট্রেইড" },
+      participle: { en: "strayed", bn: "স্ট্রেইড" },
+      third: { en: "strays", bn: "স্ট্রেজ" },
+      ing: { en: "straying", bn: "স্ট্রেয়িং" }
+    }
+  },
+  {
+    word: "stress",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give particular emphasis or importance to a point, statement, or idea",
+    meaningBn: "জোর দেওয়া বা মানসিক চাপ সৃষ্টি করা",
+    forms: {
+      base: { en: "stress", bn: "স্ট্রেস" },
+      past: { en: "stressed", bn: "স্ট্রেসড" },
+      participle: { en: "stressed", bn: "স্ট্রেসড" },
+      third: { en: "stresses", bn: "স্ট্রেসেস" },
+      ing: { en: "stressing", bn: "স্ট্রেসিং" }
+    }
+  },
+  {
+    word: "stretch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be made or be capable of being made longer or wider without tearing or breaking",
+    meaningBn: "প্রসারিত করা বা টেনে লম্বা করা",
+    forms: {
+      base: { en: "stretch", bn: "স্ট্রেচ" },
+      past: { en: "stretched", bn: "স্ট্রেচড" },
+      participle: { en: "stretched", bn: "স্ট্রেচড" },
+      third: { en: "stretches", bn: "স্ট্রেচেস" },
+      ing: { en: "stretching", bn: "স্ট্রেচিং" }
+    }
+  },
+  {
+    word: "strew",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to scatter or spread things untidily over a surface or area",
+    meaningBn: "ছড়িয়ে ছিটিয়ে রাখা",
+    forms: {
+      base: { en: "strew", bn: "স্ট্রু" },
+      past: { en: "strewed", bn: "স্ট্রুড" },
+      participle: { en: "strewn", bn: "স্ট্রুন" },
+      third: { en: "strews", bn: "স্ট্রুজ" },
+      ing: { en: "strewing", bn: "স্ট্রুইং" }
+    }
+  },
+  {
+    word: "stride",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to walk with long, decisive steps in a specified direction",
+    meaningBn: "লম্বা পা ফেলে হাঁটা",
+    forms: {
+      base: { en: "stride", bn: "স্ট্রাইড" },
+      past: { en: "strode", bn: "স্ট্রোড" },
+      participle: { en: "stridden", bn: "স্ট্রিডেন" },
+      third: { en: "strides", bn: "স্ট্রাইডস" },
+      ing: { en: "striding", bn: "স্ট্রাইডিং" }
+    }
+  },
+  {
+    word: "strike",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to hit forcibly and deliberately with one's hand or a weapon; go on strike",
+    meaningBn: "আঘাত করা বা ধর্মঘট করা",
+    forms: {
+      base: { en: "strike", bn: "স্ট্রাইক" },
+      past: { en: "struck", bn: "স্ট্রাক" },
+      participle: { en: "struck", bn: "স্ট্রাক" },
+      third: { en: "strikes", bn: "স্ট্রাইকস" },
+      ing: { en: "striking", bn: "স্ট্রাইকিং" }
+    }
+  },
+  {
+    word: "string",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to hang something so that it stretches in a long line; thread beads",
+    meaningBn: "সুতায় গাঁথা বা তার লাগানো",
+    forms: {
+      base: { en: "string", bn: "স্ট্রিং" },
+      past: { en: "strung", bn: "স্ট্রাং" },
+      participle: { en: "strung", bn: "স্ট্রাং" },
+      third: { en: "strings", bn: "স্ট্রিংস" },
+      ing: { en: "stringing", bn: "স্ট্রিংয়িং" }
+    }
+  },
+  {
+    word: "strive",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to make great efforts to achieve or obtain something",
+    meaningBn: "প্রাণপণ চেষ্টা করা বা সংগ্রাম করা",
+    forms: {
+      base: { en: "strive", bn: "স্ট্রাইভ" },
+      past: { en: "strove", bn: "স্ট্রোভ" },
+      participle: { en: "striven", bn: "স্ট্রিভেন" },
+      third: { en: "strives", bn: "স্ট্রাইভস" },
+      ing: { en: "striving", bn: "স্ট্রাইভিং" }
+    }
+  },
+    {
+    word: "study",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to devote time and attention to acquiring knowledge on an academic subject",
+    meaningBn: "পড়াশোনা করা বা অধ্যয়ন করা",
+    forms: {
+      base: { en: "study", bn: "স্টাডি" },
+      past: { en: "studied", bn: "স্টাডিড" },
+      participle: { en: "studied", bn: "স্টাডিড" },
+      third: { en: "studies", bn: "স্টাডিজ" },
+      ing: { en: "studying", bn: "স্টাডিইং" }
+    }
+  },
+  {
+    word: "submit",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to accept or yield to a superior force or to the authority or will of another person; present for consideration",
+    meaningBn: "জমা দেওয়া বা বশ্যতা স্বীকার করা",
+    forms: {
+      base: { en: "submit", bn: "সাবমিট" },
+      past: { en: "submitted", bn: "সাবমিটেড" },
+      participle: { en: "submitted", bn: "সাবমিটেড" },
+      third: { en: "submits", bn: "সাবমিটস" },
+      ing: { en: "submitting", bn: "সাবমিটিং" }
+    }
+  },
+  {
+    word: "subscribe",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to arrange to receive something regularly, typically a publication, by paying in advance",
+    meaningBn: "সদস্য হওয়া বা গ্রাহক হওয়া",
+    forms: {
+      base: { en: "subscribe", bn: "সাবস্ক্রাইব" },
+      past: { en: "subscribed", bn: "সাবস্ক্রাইবড" },
+      participle: { en: "subscribed", bn: "সাবস্ক্রাইবড" },
+      third: { en: "subscribes", bn: "সাবস্ক্রাইবস" },
+      ing: { en: "subscribing", bn: "সাবস্ক্রাইবিং" }
+    }
+  },
+  {
+    word: "subtract",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take away a number or amount from another to calculate the difference",
+    meaningBn: "বিয়োগ করা বা বাদ দেওয়া",
+    forms: {
+      base: { en: "subtract", bn: "সাবট্রাক্ট" },
+      past: { en: "subtracted", bn: "সাবট্রাক্টেড" },
+      participle: { en: "subtracted", bn: "সাবট্রাক্টেড" },
+      third: { en: "subtracts", bn: "সাবট্রাক্টস" },
+      ing: { en: "subtracting", bn: "সাবট্রাক্টিং" }
+    }
+  },
+  {
+    word: "succeed",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to achieve the desired aim or result",
+    meaningBn: "সফল হওয়া বা কৃতকার্য হওয়া",
+    forms: {
+      base: { en: "succeed", bn: "সাকসিড" },
+      past: { en: "succeeded", bn: "সাকসিডেড" },
+      participle: { en: "succeeded", bn: "সাকসিডেড" },
+      third: { en: "succeeds", bn: "সাকসিডস" },
+      ing: { en: "succeeding", bn: "সাকসিডিং" }
+    }
+  },
+  {
+    word: "suck",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to draw into the mouth by contracting the muscles of the lip and mouth to make a partial vacuum",
+    meaningBn: "চোষা বা শুষে নেওয়া",
+    forms: {
+      base: { en: "suck", bn: "সাক" },
+      past: { en: "sucked", bn: "সাকড" },
+      participle: { en: "sucked", bn: "সাকড" },
+      third: { en: "sucks", bn: "সাকস" },
+      ing: { en: "sucking", bn: "সাকিং" }
+    }
+  },
+  {
+    word: "suffer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to experience or be subjected to something bad or unpleasant",
+    meaningBn: "কষ্ট পাওয়া বা ভোগা",
+    forms: {
+      base: { en: "suffer", bn: "সাফার" },
+      past: { en: "suffered", bn: "সাফার্ড" },
+      participle: { en: "suffered", bn: "সাফার্ড" },
+      third: { en: "suffers", bn: "সাফার্স" },
+      ing: { en: "suffering", bn: "সাফারিং" }
+    }
+  },
+  {
+    word: "suggest",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to put forward for consideration",
+    meaningBn: "পরামর্শ দেওয়া বা প্রস্তাব করা",
+    forms: {
+      base: { en: "suggest", bn: "সাজেস্ট" },
+      past: { en: "suggested", bn: "সাজেস্টেড" },
+      participle: { en: "suggested", bn: "সাজেস্টেড" },
+      third: { en: "suggests", bn: "সাজেস্টস" },
+      ing: { en: "suggesting", bn: "সাজেস্টিং" }
+    }
+  },
+  {
+    word: "summon",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to authoritatively or urgently call on someone to be present",
+    meaningBn: "তলব করা বা ডেকে পাঠানো",
+    forms: {
+      base: { en: "summon", bn: "সামন" },
+      past: { en: "summoned", bn: "সামনড" },
+      participle: { en: "summoned", bn: "সামনড" },
+      third: { en: "summons", bn: "সামনস" },
+      ing: { en: "summoning", bn: "সামনিং" }
+    }
+  },
+  {
+    word: "supply",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make something needed or wanted available to someone; provide",
+    meaningBn: "সরবরাহ করা বা জোগান দেওয়া",
+    forms: {
+      base: { en: "supply", bn: "সাপ্লাই" },
+      past: { en: "supplied", bn: "সাপ্লাইড" },
+      participle: { en: "supplied", bn: "সাপ্লাইড" },
+      third: { en: "supplies", bn: "সাপ্লাইজ" },
+      ing: { en: "supplying", bn: "সাপ্লাইং" }
+    }
+  },
+  {
+    word: "support",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to bear all or part of the weight of; give assistance to",
+    meaningBn: "সমর্থন করা বা সাহায্য করা",
+    forms: {
+      base: { en: "support", bn: "সাপোর্ট" },
+      past: { en: "supported", bn: "সাপোর্টেড" },
+      participle: { en: "supported", bn: "সাপোর্টেড" },
+      third: { en: "supports", bn: "সাপোর্টস" },
+      ing: { en: "supporting", bn: "সাপোর্টিং" }
+    }
+  },
+  {
+    word: "suppose",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to assume that something is the case on the basis of evidence or probability",
+    meaningBn: "মনে করা বা অনুমান করা",
+    forms: {
+      base: { en: "suppose", bn: "সাপোজ" },
+      past: { en: "supposed", bn: "সাপোজড" },
+      participle: { en: "supposed", bn: "সাপোজড" },
+      third: { en: "supposes", bn: "সাপোজেস" },
+      ing: { en: "supposing", bn: "সাপোজিং" }
+    }
+  },
+  {
+    word: "surge",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move suddenly and powerfully forward or upward",
+    meaningBn: "উথলে ওঠা বা প্রবল বেগে এগিয়ে যাওয়া",
+    forms: {
+      base: { en: "surge", bn: "সার্জ" },
+      past: { en: "surged", bn: "সার্জড" },
+      participle: { en: "surged", bn: "সার্জড" },
+      third: { en: "surges", bn: "সার্জেস" },
+      ing: { en: "surging", bn: "সার্জিং" }
+    }
+  },
+  {
+    word: "surmise",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to suppose that something is true without having evidence to confirm it",
+    meaningBn: "অনুমান করা বা আন্দাজ করা",
+    forms: {
+      base: { en: "surmise", bn: "সারমাইজ" },
+      past: { en: "surmised", bn: "সারমাইজড" },
+      participle: { en: "surmised", bn: "সারমাইজড" },
+      third: { en: "surmises", bn: "সারমাইজেস" },
+      ing: { en: "surmising", bn: "সারমাইজিং" }
+    }
+  },
+  {
+    word: "surpass",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to exceed; be greater than",
+    meaningBn: "ছাড়িয়ে যাওয়া বা অতিক্রম করা",
+    forms: {
+      base: { en: "surpass", bn: "সারপাস" },
+      past: { en: "surpassed", bn: "সারপাসড" },
+      participle: { en: "surpassed", bn: "সারপাসড" },
+      third: { en: "surpasses", bn: "সারপাসেস" },
+      ing: { en: "surpassing", bn: "সারপাসিং" }
+    }
+  },
+  {
+    word: "surround",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be all around someone or something",
+    meaningBn: "ঘিরে ফেলা বা বেষ্টন করা",
+    forms: {
+      base: { en: "surround", bn: "সারাউন্ড" },
+      past: { en: "surrounded", bn: "সারাউন্ডেড" },
+      participle: { en: "surrounded", bn: "সারাউন্ডেড" },
+      third: { en: "surrounds", bn: "সারাউন্ডস" },
+      ing: { en: "surrounding", bn: "সারাউন্ডিং" }
+    }
+  },
+  {
+    word: "survey",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look closely at or examine someone or something; conduct a poll",
+    meaningBn: "জরিপ করা বা পরিদর্শন করা",
+    forms: {
+      base: { en: "survey", bn: "সার্ভে" },
+      past: { en: "surveyed", bn: "সার্ভেইড" },
+      participle: { en: "surveyed", bn: "সার্ভেইড" },
+      third: { en: "surveys", bn: "সার্ভেজ" },
+      ing: { en: "surveying", bn: "সার্ভেয়িং" }
+    }
+  },
+  {
+    word: "survive",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to continue to live or exist, especially in spite of danger or hardship",
+    meaningBn: "বেঁচে থাকা বা টিকে থাকা",
+    forms: {
+      base: { en: "survive", bn: "সারভাইভ" },
+      past: { en: "survived", bn: "সারভাইভড" },
+      participle: { en: "survived", bn: "সারভাইভড" },
+      third: { en: "survives", bn: "সারভাইভস" },
+      ing: { en: "surviving", bn: "সারভাইভিং" }
+    }
+  },
+  {
+    word: "swallow",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause or allow something, especially food or drink, to pass down the throat",
+    meaningBn: "গিলে ফেলা বা গলাধঃকরণ করা",
+    forms: {
+      base: { en: "swallow", bn: "সোয়ালো" },
+      past: { en: "swallowed", bn: "সোয়ালোড" },
+      participle: { en: "swallowed", bn: "সোয়ালোড" },
+      third: { en: "swallows", bn: "সোয়ালোজ" },
+      ing: { en: "swallowing", bn: "সোয়ালোয়িং" }
+    }
+  },
+  {
+    word: "sway",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move or cause to move slowly or rhythmically backward and forward or from side to side",
+    meaningBn: "দোলা বা প্রভাবিত করা",
+    forms: {
+      base: { en: "sway", bn: "সোয়ে" },
+      past: { en: "swayed", bn: "সোয়েইড" },
+      participle: { en: "swayed", bn: "সোয়েইড" },
+      third: { en: "sways", bn: "সোয়েজ" },
+      ing: { en: "swaying", bn: "সোয়েয়িং" }
+    }
+  },
+    {
+    word: "swear",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to make a solemn statement or promise undertaking to do something",
+    meaningBn: "শপথ করা বা দিব্যি কাটা",
+    forms: {
+      base: { en: "swear", bn: "সোয়েয়ার" },
+      past: { en: "swore", bn: "সোর" },
+      participle: { en: "sworn", bn: "সোর্ন" },
+      third: { en: "swears", bn: "সোয়েয়ার্স" },
+      ing: { en: "swearing", bn: "সোয়েয়ারিং" }
+    }
+  },
+  {
+    word: "sweat",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to exude sweat through the pores of the skin",
+    meaningBn: "ঘামা বা ঘাম ঝরানো",
+    forms: {
+      base: { en: "sweat", bn: "সোয়েট" },
+      past: { en: "sweat", bn: "সোয়েট" },
+      participle: { en: "sweat", bn: "সোয়েট" },
+      third: { en: "sweats", bn: "সোয়েটস" },
+      ing: { en: "sweating", bn: "সোয়েটিং" }
+    }
+  },
+  {
+    word: "sweep",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to clean an area by brushing away dirt or litter",
+    meaningBn: "ঝাড়ু দেওয়া বা পরিষ্কার করা",
+    forms: {
+      base: { en: "sweep", bn: "সুইপ" },
+      past: { en: "swept", bn: "সোয়েপ্ট" },
+      participle: { en: "swept", bn: "সোয়েপ্ট" },
+      third: { en: "sweeps", bn: "সুইপস" },
+      ing: { en: "sweeping", bn: "সুইপিং" }
+    }
+  },
+  {
+    word: "swell",
+    type: "irregular",
+    pattern: "v1-v2-regular-v3-en",
+    patternLabel: "Regular past + -en participle",
+    meaningEn: "to become larger or rounder in size, typically as a result of an accumulation of fluid",
+    meaningBn: "ফুলে ওঠা বা স্ফীত হওয়া",
+    forms: {
+      base: { en: "swell", bn: "সোয়েল" },
+      past: { en: "swelled", bn: "সোয়েলড" },
+      participle: { en: "swollen", bn: "সোলেন" },
+      third: { en: "swells", bn: "সোয়েলস" },
+      ing: { en: "swelling", bn: "সোয়েলিং" }
+    }
+  },
+  {
+    word: "swim",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to propel the body through water by using the limbs",
+    meaningBn: "সাঁতার কাটা",
+    forms: {
+      base: { en: "swim", bn: "সুইম" },
+      past: { en: "swam", bn: "সোয়াম" },
+      participle: { en: "swum", bn: "সোয়াম" },
+      third: { en: "swims", bn: "সুইমস" },
+      ing: { en: "swimming", bn: "সুইমিং" }
+    }
+  },
+  {
+    word: "swing",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to move or cause to move back and forth or from side to side while suspended",
+    meaningBn: "দোলা বা ঝোলা",
+    forms: {
+      base: { en: "swing", bn: "সুইং" },
+      past: { en: "swung", bn: "সোয়াং" },
+      participle: { en: "swung", bn: "সোয়াং" },
+      third: { en: "swings", bn: "সুইংস" },
+      ing: { en: "swinging", bn: "সুইংয়িং" }
+    }
+  },
+  {
+    word: "swot",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to study hard, especially before an examination",
+    meaningBn: "খুব মনোযোগ দিয়ে পড়াশোনা করা বা মুখস্থ করা",
+    forms: {
+      base: { en: "swot", bn: "সোয়ট" },
+      past: { en: "swotted", bn: "সোয়টেড" },
+      participle: { en: "swotted", bn: "সোয়টেড" },
+      third: { en: "swots", bn: "সোয়টস" },
+      ing: { en: "swotting", bn: "সোয়টিং" }
     }
   },
   // === T ===
@@ -7773,23 +14239,833 @@ const VERBS_DATA = [
       ing: { en: "taking", bn: "টেকিং" }
     }
   },
+  {
+    word: "talk",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to speak in order to give information or express ideas or feelings",
+    meaningBn: "কথা বলা",
+    forms: {
+      base: { en: "talk", bn: "টক" },
+      past: { en: "talked", bn: "টকড" },
+      participle: { en: "talked", bn: "টকড" },
+      third: { en: "talks", bn: "টকস" },
+      ing: { en: "talking", bn: "টকিং" }
+    }
+  },
+  {
+    word: "tap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to strike with a quick light blow or blows",
+    meaningBn: "আলতোভাবে টোকা দেওয়া",
+    forms: {
+      base: { en: "tap", bn: "ট্যাপ" },
+      past: { en: "tapped", bn: "ট্যাপড" },
+      participle: { en: "tapped", bn: "ট্যাপড" },
+      third: { en: "taps", bn: "ট্যাপস" },
+      ing: { en: "tapping", bn: "ট্যাপিং" }
+    }
+  },
+  {
+    word: "taste",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to perceive or experience the flavor of food or drink",
+    meaningBn: "স্বাদ নেওয়া বা চেখে দেখা",
+    forms: {
+      base: { en: "taste", bn: "টেস্ট" },
+      past: { en: "tasted", bn: "টেস্টেড" },
+      participle: { en: "tasted", bn: "টেস্টেড" },
+      third: { en: "tastes", bn: "টেস্টস" },
+      ing: { en: "tasting", bn: "টেস্টিং" }
+    }
+  },
+  {
+    word: "tax",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to impose a tax on someone or something; make heavy demands on",
+    meaningBn: "কর ধার্য করা বা অতিরিক্ত চাপ দেওয়া",
+    forms: {
+      base: { en: "tax", bn: "ট্যাক্স" },
+      past: { en: "taxed", bn: "ট্যাক্সড" },
+      participle: { en: "taxed", bn: "ট্যাক্সড" },
+      third: { en: "taxes", bn: "ট্যাক্সেস" },
+      ing: { en: "taxing", bn: "ট্যাক্সিং" }
+    }
+  },
+  {
+    word: "teach",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to impart knowledge to or instruct someone as to how to do something",
+    meaningBn: "শিক্ষা দেওয়া বা পড়ানো",
+    forms: {
+      base: { en: "teach", bn: "টিচ" },
+      past: { en: "taught", bn: "টট" },
+      participle: { en: "taught", bn: "টট" },
+      third: { en: "teaches", bn: "টিচেস" },
+      ing: { en: "teaching", bn: "টিচিং" }
+    }
+  },
+  {
+    word: "tear",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to pull or rip something apart or to pieces with force",
+    meaningBn: "ছিঁড়ে ফেলা বা ফেড়ে ফেলা",
+    forms: {
+      base: { en: "tear", bn: "টেয়ার" },
+      past: { en: "tore", bn: "টোর" },
+      participle: { en: "torn", bn: "টর্ন" },
+      third: { en: "tears", bn: "টেয়ার্স" },
+      ing: { en: "tearing", bn: "টেয়ারিং" }
+    }
+  },
+  {
+    word: "tee",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to place a golf ball on a tee ready to strike it",
+    meaningBn: "গলফ বল টি-এর ওপর রাখা",
+    forms: {
+      base: { en: "tee", bn: "টি" },
+      past: { en: "teed", bn: "টিড" },
+      participle: { en: "teed", bn: "টিড" },
+      third: { en: "tees", bn: "টিজ" },
+      ing: { en: "teeing", bn: "টিইং" }
+    }
+  },
+  {
+    word: "tell",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to communicate information, facts, or news to someone in spoken or written words",
+    meaningBn: "বলা বা জানানো",
+    forms: {
+      base: { en: "tell", bn: "টেল" },
+      past: { en: "told", bn: "টোল্ড" },
+      participle: { en: "told", bn: "টোল্ড" },
+      third: { en: "tells", bn: "টেলস" },
+      ing: { en: "telling", bn: "টেলিং" }
+    }
+  },
+  {
+    word: "tempt",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to entice or attempt to entice someone to do or acquire something that they find attractive",
+    meaningBn: "প্রলুব্ধ করা বা লোভ দেখানো",
+    forms: {
+      base: { en: "tempt", bn: "টেম্পট" },
+      past: { en: "tempted", bn: "টেম্পটেড" },
+      participle: { en: "tempted", bn: "টেম্পটেড" },
+      third: { en: "tempts", bn: "টেম্পটস" },
+      ing: { en: "tempting", bn: "টেম্পটিং" }
+    }
+  },
+  {
+    word: "tend",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to regularly or frequently behave in a particular way; care for or look after",
+    meaningBn: "ঝোঁক থাকা বা যত্ন নেওয়া",
+    forms: {
+      base: { en: "tend", bn: "টেন্ড" },
+      past: { en: "tended", bn: "টেন্ডেড" },
+      participle: { en: "tended", bn: "টেন্ডেড" },
+      third: { en: "tends", bn: "টেন্ডস" },
+      ing: { en: "tending", bn: "টেন্ডিং" }
+    }
+  },
+  {
+    word: "terminate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to bring to an end",
+    meaningBn: "শেষ করা বা বরখাস্ত করা",
+    forms: {
+      base: { en: "terminate", bn: "টার্মিনেট" },
+      past: { en: "terminated", bn: "টার্মিনেটেড" },
+      participle: { en: "terminated", bn: "টার্মিনেটেড" },
+      third: { en: "terminates", bn: "টার্মিনেটস" },
+      ing: { en: "terminating", bn: "টার্মিনেটিং" }
+    }
+  },
+  {
+    word: "terrify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cause to feel extreme fear",
+    meaningBn: "আতঙ্কিত করা বা ভয় দেখানো",
+    forms: {
+      base: { en: "terrify", bn: "টেরিফাই" },
+      past: { en: "terrified", bn: "টেরিফাইড" },
+      participle: { en: "terrified", bn: "টেরিফাইড" },
+      third: { en: "terrifies", bn: "টেরিফাইজ" },
+      ing: { en: "terrifying", bn: "টেরিফাইং" }
+    }
+  },
+  {
+    word: "test",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take measures to check the quality, performance, or reliability of something",
+    meaningBn: "পরীক্ষা করা বা যাচাই করা",
+    forms: {
+      base: { en: "test", bn: "টেস্ট" },
+      past: { en: "tested", bn: "টেস্টেড" },
+      participle: { en: "tested", bn: "টেস্টেড" },
+      third: { en: "tests", bn: "টেস্টস" },
+      ing: { en: "testing", bn: "টেস্টিং" }
+    }
+  },
+  {
+    word: "thank",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to express gratitude to someone, especially by saying 'Thank you'",
+    meaningBn: "ধন্যবাদ জানানো",
+    forms: {
+      base: { en: "thank", bn: "থ্যাঙ্ক" },
+      past: { en: "thanked", bn: "থ্যাঙ্কড" },
+      participle: { en: "thanked", bn: "থ্যাঙ্কড" },
+      third: { en: "thanks", bn: "থ্যাঙ্কস" },
+      ing: { en: "thanking", bn: "থ্যাঙ্কিং" }
+    }
+  },
+  {
+    word: "think",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to have a particular opinion, belief, or idea about someone or something",
+    meaningBn: "চিন্তা করা বা ভাবা",
+    forms: {
+      base: { en: "think", bn: "থিঙ্ক" },
+      past: { en: "thought", bn: "থট" },
+      participle: { en: "thought", bn: "থট" },
+      third: { en: "thinks", bn: "থিঙ্কস" },
+      ing: { en: "thinking", bn: "থিঙ্কিং" }
+    }
+  },
+  {
+    word: "thrive",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to grow or develop well or vigorously; prosper",
+    meaningBn: "উন্নতি করা বা সমৃদ্ধ হওয়া",
+    forms: {
+      base: { en: "thrive", bn: "থ্রাইভ" },
+      past: { en: "throve", bn: "থ্রোভ" },
+      participle: { en: "thriven", bn: "থ্রিভেন" },
+      third: { en: "thrives", bn: "থ্রাইভস" },
+      ing: { en: "thriving", bn: "থ্রাইভিং" }
+    }
+  },
+  {
+    word: "throw",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to propel something with force through the air by a movement of the arm and hand",
+    meaningBn: "নিক্ষেপ করা বা ছুঁড়ে মারা",
+    forms: {
+      base: { en: "throw", bn: "থ্রো" },
+      past: { en: "threw", bn: "থ্রু" },
+      participle: { en: "thrown", bn: "থ্রোন" },
+      third: { en: "throws", bn: "থ্রোজ" },
+      ing: { en: "throwing", bn: "থ্রোয়িং" }
+    }
+  },
+  {
+    word: "thrust",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to push suddenly or violently in a specified direction",
+    meaningBn: "সজোরে ধাক্কা দেওয়া বা বিদ্ধ করা",
+    forms: {
+      base: { en: "thrust", bn: "থ্রাস্ট" },
+      past: { en: "thrust", bn: "থ্রাস্ট" },
+      participle: { en: "thrust", bn: "থ্রাস্ট" },
+      third: { en: "thrusts", bn: "থ্রাস্টস" },
+      ing: { en: "thrusting", bn: "থ্রাস্টিং" }
+    }
+  },
+  {
+    word: "thump",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to hit or strike heavily, especially with the fist or a blunt implement",
+    meaningBn: "জোরে আঘাত করা বা ধপাস করে পড়া",
+    forms: {
+      base: { en: "thump", bn: "থাম্প" },
+      past: { en: "thumped", bn: "থাম্পড" },
+      participle: { en: "thumped", bn: "থাম্পড" },
+      third: { en: "thumps", bn: "থাম্পস" },
+      ing: { en: "thumping", bn: "থাম্পিং" }
+    }
+  },
+  {
+    word: "tie",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to attach or fasten with string or similar cord",
+    meaningBn: "বাঁধা বা গিঁট দেওয়া",
+    forms: {
+      base: { en: "tie", bn: "টাই" },
+      past: { en: "tied", bn: "টাইড" },
+      participle: { en: "tied", bn: "টাইড" },
+      third: { en: "ties", bn: "টাইজ" },
+      ing: { en: "tying", bn: "টাইং" }
+    }
+  },
+  {
+    word: "tire",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to feel or cause to feel in need of rest or sleep",
+    meaningBn: "ক্লান্ত হওয়া বা ক্লান্ত করা",
+    forms: {
+      base: { en: "tire", bn: "টায়ার" },
+      past: { en: "tired", bn: "টায়ার্ড" },
+      participle: { en: "tired", bn: "টায়ার্ড" },
+      third: { en: "tires", bn: "টায়ার্স" },
+      ing: { en: "tiring", bn: "টায়ারিং" }
+    }
+  },
+  {
+    word: "toss",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to throw something lightly or casually",
+    meaningBn: "টস করা বা হালকাভাবে ছুঁড়ে দেওয়া",
+    forms: {
+      base: { en: "toss", bn: "টস" },
+      past: { en: "tossed", bn: "টসড" },
+      participle: { en: "tossed", bn: "টসড" },
+      third: { en: "tosses", bn: "টসেস" },
+      ing: { en: "tossing", bn: "টসিং" }
+    }
+  },
+  {
+    word: "touch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to come into or be in contact with",
+    meaningBn: "স্পর্শ করা বা ছোঁয়া",
+    forms: {
+      base: { en: "touch", bn: "টাচ" },
+      past: { en: "touched", bn: "টাচড" },
+      participle: { en: "touched", bn: "টাচড" },
+      third: { en: "touches", bn: "টাচেস" },
+      ing: { en: "touching", bn: "টাচিং" }
+    }
+  },
+    {
+    word: "train",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to teach a person or animal a particular skill or type of behavior",
+    meaningBn: "প্রশিক্ষণ দেওয়া বা শেখানো",
+    forms: {
+      base: { en: "train", bn: "ট্রেইন" },
+      past: { en: "trained", bn: "ট্রেইন্ড" },
+      participle: { en: "trained", bn: "ট্রেইন্ড" },
+      third: { en: "trains", bn: "ট্রেইনস" },
+      ing: { en: "training", bn: "ট্রেইনিং" }
+    }
+  },
+  {
+    word: "trample",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to tread on and crush something",
+    meaningBn: "পদদলিত করা বা পায়ে মাড়ানো",
+    forms: {
+      base: { en: "trample", bn: "ট্র্যাম্পল" },
+      past: { en: "trampled", bn: "ট্র্যাম্পলড" },
+      participle: { en: "trampled", bn: "ট্র্যাম্পলড" },
+      third: { en: "tramples", bn: "ট্র্যাম্পলস" },
+      ing: { en: "trampling", bn: "ট্র্যাম্পলিং" }
+    }
+  },
+  {
+    word: "transfer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move from one place to another",
+    meaningBn: "স্থানান্তর করা বা বদলি করা",
+    forms: {
+      base: { en: "transfer", bn: "ট্রান্সফার" },
+      past: { en: "transferred", bn: "ট্রান্সফার্ড" },
+      participle: { en: "transferred", bn: "ট্রান্সফার্ড" },
+      third: { en: "transfers", bn: "ট্রান্সফার্স" },
+      ing: { en: "transferring", bn: "ট্রান্সফারিং" }
+    }
+  },
+  {
+    word: "transform",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a thorough or dramatic change in the form, appearance, or character of",
+    meaningBn: "রূপান্তরিত করা বা বদলে দেওয়া",
+    forms: {
+      base: { en: "transform", bn: "ট্রান্সফর্ম" },
+      past: { en: "transformed", bn: "ট্রান্সফর্মড" },
+      participle: { en: "transformed", bn: "ট্রান্সফর্মড" },
+      third: { en: "transforms", bn: "ট্রান্সফর্মস" },
+      ing: { en: "transforming", bn: "ট্রান্সফর্মিং" }
+    }
+  },
+  {
+    word: "translate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to express the sense of words or text in another language",
+    meaningBn: "অনুবাদ করা বা ভাষান্তর করা",
+    forms: {
+      base: { en: "translate", bn: "ট্রান্সলেট" },
+      past: { en: "translated", bn: "ট্রান্সলেটেড" },
+      participle: { en: "translated", bn: "ট্রান্সলেটেড" },
+      third: { en: "translates", bn: "ট্রান্সলেটস" },
+      ing: { en: "translating", bn: "ট্রান্সলেটিং" }
+    }
+  },
+  {
+    word: "trap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to catch an animal or person in a trap",
+    meaningBn: "ফাঁদে ফেলা বা আটকে ফেলা",
+    forms: {
+      base: { en: "trap", bn: "ট্র্যাপ" },
+      past: { en: "trapped", bn: "ট্র্যাপড" },
+      participle: { en: "trapped", bn: "ট্র্যাপড" },
+      third: { en: "traps", bn: "ট্র্যাপস" },
+      ing: { en: "trapping", bn: "ট্র্যাপিং" }
+    }
+  },
+  {
+    word: "travel",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a journey, typically of some length or abroad",
+    meaningBn: "ভ্রমণ করা বা যাত্রা করা",
+    forms: {
+      base: { en: "travel", bn: "ট্র্যাভেল" },
+      past: { en: "travelled", bn: "ট্র্যাভেলড" },
+      participle: { en: "travelled", bn: "ট্র্যাভেলড" },
+      third: { en: "travels", bn: "ট্র্যাভেলস" },
+      ing: { en: "travelling", bn: "ট্র্যাভেলিং" }
+    }
+  },
+  {
+    word: "tread",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to walk in a specified way; press down or crush with the feet",
+    meaningBn: "পা ফেলা বা মাড়ানো",
+    forms: {
+      base: { en: "tread", bn: "ট্রেড" },
+      past: { en: "trod", bn: "ট্রড" },
+      participle: { en: "trodden", bn: "ট্রডেন" },
+      third: { en: "treads", bn: "ট্রেডস" },
+      ing: { en: "treading", bn: "ট্রেডিং" }
+    }
+  },
+  {
+    word: "treasure",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to keep carefully something valued; value highly",
+    meaningBn: "যত্ন করে রাখা বা খুব মূল্যবান মনে করা",
+    forms: {
+      base: { en: "treasure", bn: "ট্রেজার" },
+      past: { en: "treasured", bn: "ট্রেজার্ড" },
+      participle: { en: "treasured", bn: "ট্রেজার্ড" },
+      third: { en: "treasures", bn: "ট্রেজার্স" },
+      ing: { en: "treasuring", bn: "ট্রেজারিং" }
+    }
+  },
+  {
+    word: "treat",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to behave toward or deal with in a certain way; give medical care to",
+    meaningBn: "আচরণ করা বা চিকিৎসা করা",
+    forms: {
+      base: { en: "treat", bn: "ট্রিট" },
+      past: { en: "treated", bn: "ট্রিটেড" },
+      participle: { en: "treated", bn: "ট্রিটেড" },
+      third: { en: "treats", bn: "ট্রিটস" },
+      ing: { en: "treating", bn: "ট্রিটিং" }
+    }
+  },
+  {
+    word: "tree",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to force an animal or person to take refuge in a tree",
+    meaningBn: "গাছে চড়তে বাধ্য করা বা কোণঠাসা করা",
+    forms: {
+      base: { en: "tree", bn: "ট্রি" },
+      past: { en: "treed", bn: "ট্রিড" },
+      participle: { en: "treed", bn: "ট্রিড" },
+      third: { en: "trees", bn: "ট্রিজ" },
+      ing: { en: "treeing", bn: "ট্রিইং" }
+    }
+  },
+  {
+    word: "tremble",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to shake involuntarily, typically as a result of anxiety, excitement, or frailty",
+    meaningBn: "ভয়ে বা শীতে কাঁপা",
+    forms: {
+      base: { en: "tremble", bn: "ট্রেম্বল" },
+      past: { en: "trembled", bn: "ট্রেম্বলড" },
+      participle: { en: "trembled", bn: "ট্রেম্বলড" },
+      third: { en: "trembles", bn: "ট্রেম্বলস" },
+      ing: { en: "trembling", bn: "ট্রেম্বলিং" }
+    }
+  },
+  {
+    word: "triumph",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to achieve a victory; be successful",
+    meaningBn: "বিজয় লাভ করা বা জয়ী হওয়া",
+    forms: {
+      base: { en: "triumph", bn: "ট্রায়াম্ফ" },
+      past: { en: "triumphed", bn: "ট্রায়াম্ফড" },
+      participle: { en: "triumphed", bn: "ট্রায়াম্ফড" },
+      third: { en: "triumphs", bn: "ট্রায়াম্ফস" },
+      ing: { en: "triumphing", bn: "ট্রায়াম্ফিং" }
+    }
+  },
+  {
+    word: "trust",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to believe in the reliability, truth, ability, or strength of someone or something",
+    meaningBn: "বিশ্বাস করা বা ভরসা করা",
+    forms: {
+      base: { en: "trust", bn: "ট্রাস্ট" },
+      past: { en: "trusted", bn: "ট্রাস্টেড" },
+      participle: { en: "trusted", bn: "ট্রাস্টেড" },
+      third: { en: "trusts", bn: "ট্রাস্টস" },
+      ing: { en: "trusting", bn: "ট্রাস্টিং" }
+    }
+  },
+  {
+    word: "try",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make an attempt or effort to do something",
+    meaningBn: "চেষ্টা করা",
+    forms: {
+      base: { en: "try", bn: "ট্রাই" },
+      past: { en: "tried", bn: "ট্রাইড" },
+      participle: { en: "tried", bn: "ট্রাইড" },
+      third: { en: "tries", bn: "ট্রাইজ" },
+      ing: { en: "trying", bn: "ট্রাইং" }
+    }
+  },
+  {
+    word: "turn",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move in a circular direction wholly or partly around an axis or point",
+    meaningBn: "ঘোরা বা মোড় নেওয়া",
+    forms: {
+      base: { en: "turn", bn: "টার্ন" },
+      past: { en: "turned", bn: "টার্নড" },
+      participle: { en: "turned", bn: "টার্নড" },
+      third: { en: "turns", bn: "টার্নস" },
+      ing: { en: "turning", bn: "টার্নিং" }
+    }
+  },
+  {
+    word: "type",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to write something on a typewriter or computer by pressing the keys",
+    meaningBn: "টাইপ করা",
+    forms: {
+      base: { en: "type", bn: "টাইপ" },
+      past: { en: "typed", bn: "টাইপড" },
+      participle: { en: "typed", bn: "টাইপড" },
+      third: { en: "types", bn: "টাইপস" },
+      ing: { en: "typing", bn: "টাইপিং" }
+    }
+  },
+  {
+    word: "typeset",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to arrange text and images in preparation for printing",
+    meaningBn: "মুদ্রণের জন্য অক্ষর বিন্যাস করা",
+    forms: {
+      base: { en: "typeset", bn: "টাইপসেট" },
+      past: { en: "typeset", bn: "টাইপসেট" },
+      participle: { en: "typeset", bn: "টাইপসেট" },
+      third: { en: "typesets", bn: "টাইপসেটস" },
+      ing: { en: "typesetting", bn: "টাইপসেটিং" }
+    }
+  },
    // === U ===
+  {
+    word: "undergo",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to experience or be subjected to something, typically something unpleasant or arduous",
+    meaningBn: "অভিজ্ঞতা লাভ করা বা সহ্য করা",
+    forms: {
+      base: { en: "undergo", bn: "আন্ডারগো" },
+      past: { en: "underwent", bn: "আন্ডারওয়েন্ট" },
+      participle: { en: "undergone", bn: "আন্ডারগন" },
+      third: { en: "undergoes", bn: "আন্ডারগোজ" },
+      ing: { en: "undergoing", bn: "আন্ডারগোয়িং" }
+    }
+  },
   {
     word: "understand",
     type: "irregular",
     pattern: "v2-v3-same",
     patternLabel: "Past = Past participle",
-    meaningEn: "to perceive the intended meaning of words",
-    meaningBn: "বুঝতে পারা",
+    meaningEn: "to perceive the intended meaning of words, a language, or a speaker",
+    meaningBn: "বুঝতে পারা বা উপলব্ধি করা",
     forms: {
-      base: { en: "understand", bn: "আন্ডার-স্ট্যান্ড" },
-      past: { en: "understood", bn: "আন্ডার-স্টুড" },
-      participle: { en: "understood", bn: "আন্ডার-স্টুড" },
-      third: { en: "understands", bn: "আন্ডার-স্ট্যান্ডস" },
-      ing: { en: "understanding", bn: "আন্ডার-স্ট্যান্ডিং" }
+      base: { en: "understand", bn: "আন্ডারস্ট্যান্ড" },
+      past: { en: "understood", bn: "আন্ডারস্টুড" },
+      participle: { en: "understood", bn: "আন্ডারস্টুড" },
+      third: { en: "understands", bn: "আন্ডারস্ট্যান্ডস" },
+      ing: { en: "understanding", bn: "আন্ডারস্ট্যান্ডিং" }
+    }
+  },
+  {
+    word: "undo",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to unfasten, untie, or loosen something; cancel or reverse the effects of",
+    meaningBn: "খুলে ফেলা বা পূর্বাবস্থায় ফিরিয়ে নেওয়া",
+    forms: {
+      base: { en: "undo", bn: "আনডু" },
+      past: { en: "undid", bn: "আনডিড" },
+      participle: { en: "undone", bn: "আনডান" },
+      third: { en: "undoes", bn: "আনডাজ" },
+      ing: { en: "undoing", bn: "আনডুইং" }
+    }
+  },
+  {
+    word: "uproot",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to pull a plant, tree, or other object out of the ground",
+    meaningBn: "উপড়ে ফেলা বা মূলোৎপাটন করা",
+    forms: {
+      base: { en: "uproot", bn: "আপরুট" },
+      past: { en: "uprooted", bn: "আপরুটেড" },
+      participle: { en: "uprooted", bn: "আপরুটেড" },
+      third: { en: "uproots", bn: "আপরুটস" },
+      ing: { en: "uprooting", bn: "আপরুটিং" }
+    }
+  },
+  {
+    word: "upset",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to make someone unhappy, disappointed, or worried; knock over",
+    meaningBn: "মন খারাপ করা বা উল্টে দেওয়া",
+    forms: {
+      base: { en: "upset", bn: "আপসেট" },
+      past: { en: "upset", bn: "আপসেট" },
+      participle: { en: "upset", bn: "আপসেট" },
+      third: { en: "upsets", bn: "আপসেটস" },
+      ing: { en: "upsetting", bn: "আপসেটিং" }
+    }
+  },
+  {
+    word: "urge",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to try earnestly or persistently to persuade someone to do something",
+    meaningBn: "অনুরোধ করা বা তাগিদ দেওয়া",
+    forms: {
+      base: { en: "urge", bn: "আর্জ" },
+      past: { en: "urged", bn: "আর্জড" },
+      participle: { en: "urged", bn: "আর্জড" },
+      third: { en: "urges", bn: "আর্জেস" },
+      ing: { en: "urging", bn: "আর্জিং" }
+    }
+  },
+  {
+    word: "use",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to take, hold, or deploy something as a means of accomplishing a purpose",
+    meaningBn: "ব্যবহার করা",
+    forms: {
+      base: { en: "use", bn: "ইউজ" },
+      past: { en: "used", bn: "ইউজড" },
+      participle: { en: "used", bn: "ইউজড" },
+      third: { en: "uses", bn: "ইউজেস" },
+      ing: { en: "using", bn: "ইউজিং" }
+    }
+  },
+  {
+    word: "utter",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a sound with one's voice; say something aloud",
+    meaningBn: "উচ্চারণ করা বা বলা",
+    forms: {
+      base: { en: "utter", bn: "আটার" },
+      past: { en: "uttered", bn: "আটার্ড" },
+      participle: { en: "uttered", bn: "আটার্ড" },
+      third: { en: "utters", bn: "আটার্স" },
+      ing: { en: "uttering", bn: "আটারিং" }
     }
   },
   // === V ===
+  {
+    word: "value",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to estimate the monetary worth of; consider someone or something to be important",
+    meaningBn: "মূল্যায়ন করা বা গুরুত্ব দেওয়া",
+    forms: {
+      base: { en: "value", bn: "ভ্যালু" },
+      past: { en: "valued", bn: "ভ্যালুড" },
+      participle: { en: "valued", bn: "ভ্যালুড" },
+      third: { en: "values", bn: "ভ্যালুজ" },
+      ing: { en: "valuing", bn: "ভ্যালুইং" }
+    }
+  },
+  {
+    word: "vanish",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to disappear suddenly and completely",
+    meaningBn: "অদৃশ্য হওয়া বা উধাও হয়ে যাওয়া",
+    forms: {
+      base: { en: "vanish", bn: "ভ্যানিশ" },
+      past: { en: "vanished", bn: "ভ্যানিশড" },
+      participle: { en: "vanished", bn: "ভ্যানিশড" },
+      third: { en: "vanishes", bn: "ভ্যানিশেস" },
+      ing: { en: "vanishing", bn: "ভ্যানিশিং" }
+    }
+  },
+  {
+    word: "vary",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to differ in size, amount, degree, or nature from something else",
+    meaningBn: "ভিন্ন হওয়া বা পরিবর্তিত হওয়া",
+    forms: {
+      base: { en: "vary", bn: "ভ্যারি" },
+      past: { en: "varied", bn: "ভ্যারিড" },
+      participle: { en: "varied", bn: "ভ্যারিড" },
+      third: { en: "varies", bn: "ভ্যারিজ" },
+      ing: { en: "varying", bn: "ভ্যারিইং" }
+    }
+  },
+  {
+    word: "verify",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make sure or demonstrate that something is true, accurate, or justified",
+    meaningBn: "যাচাই করা বা সত্যতা প্রমাণ করা",
+    forms: {
+      base: { en: "verify", bn: "ভেরিফাই" },
+      past: { en: "verified", bn: "ভেরিফাইড" },
+      participle: { en: "verified", bn: "ভেরিফাইড" },
+      third: { en: "verifies", bn: "ভেরিফাইজ" },
+      ing: { en: "verifying", bn: "ভেরিফাইং" }
+    }
+  },
+  {
+    word: "vex",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make someone feel annoyed, frustrated, or worried",
+    meaningBn: "বিরক্ত করা বা জ্বালাতন করা",
+    forms: {
+      base: { en: "vex", bn: "ভেক্স" },
+      past: { en: "vexed", bn: "ভেক্সড" },
+      participle: { en: "vexed", bn: "ভেক্সড" },
+      third: { en: "vexes", bn: "ভেক্সেস" },
+      ing: { en: "vexing", bn: "ভেক্সিং" }
+    }
+  },
+  {
+    word: "vie",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to compete eagerly with someone in order to do or achieve something",
+    meaningBn: "প্রতিযোগিতা করা বা পাল্লা দেওয়া",
+    forms: {
+      base: { en: "vie", bn: "ভাই" },
+      past: { en: "vied", bn: "ভাইড" },
+      participle: { en: "vied", bn: "ভাইড" },
+      third: { en: "vies", bn: "ভাইজ" },
+      ing: { en: "vying", bn: "ভাইং" }
+    }
+  },
   {
     word: "visit",
     type: "regular",
@@ -7803,6 +15079,51 @@ const VERBS_DATA = [
       participle: { en: "visited", bn: "ভি-জিটেড" },
       third: { en: "visits", bn: "ভি-জিটস" },
       ing: { en: "visiting", bn: "ভি-জিটিং" }
+    }
+  },
+  {
+    word: "view",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look at or inspect something",
+    meaningBn: "দেখা বা পর্যবেক্ষণ করা",
+    forms: {
+      base: { en: "view", bn: "ভিউ" },
+      past: { en: "viewed", bn: "ভিউড" },
+      participle: { en: "viewed", bn: "ভিউড" },
+      third: { en: "views", bn: "ভিউজ" },
+      ing: { en: "viewing", bn: "ভিউয়িং" }
+    }
+  },
+  {
+    word: "violate",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to break or fail to comply with a rule or formal agreement",
+    meaningBn: "লঙ্ঘন করা বা অমান্য করা",
+    forms: {
+      base: { en: "violate", bn: "ভায়োলেট" },
+      past: { en: "violated", bn: "ভায়োলেটেড" },
+      participle: { en: "violated", bn: "ভায়োলেটেড" },
+      third: { en: "violates", bn: "ভায়োলেটস" },
+      ing: { en: "violating", bn: "ভায়োলেটিং" }
+    }
+  },
+  {
+    word: "vomit",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to eject matter from the stomach through the mouth",
+    meaningBn: "বমি করা",
+    forms: {
+      base: { en: "vomit", bn: "ভমিট" },
+      past: { en: "vomited", bn: "ভমিটেড" },
+      participle: { en: "vomited", bn: "ভমিটেড" },
+      third: { en: "vomits", bn: "ভমিটস" },
+      ing: { en: "vomiting", bn: "ভমিটিং" }
     }
   },
   // === W ===
@@ -7822,6 +15143,486 @@ const VERBS_DATA = [
     }
   },
   {
+    word: "wait",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to stay where one is or delay action until a particular time or event",
+    meaningBn: "অপেক্ষা করা",
+    forms: {
+      base: { en: "wait", bn: "ওয়েট" },
+      past: { en: "waited", bn: "ওয়েটেড" },
+      participle: { en: "waited", bn: "ওয়েটেড" },
+      third: { en: "waits", bn: "ওয়েটস" },
+      ing: { en: "waiting", bn: "ওয়েটিং" }
+    }
+  },
+  {
+    word: "wake",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to emerge or cause to emerge from sleep; stop sleeping",
+    meaningBn: "জেগে ওঠা বা ঘুম থেকে জাগানো",
+    forms: {
+      base: { en: "wake", bn: "ওয়েক" },
+      past: { en: "woke", bn: "ওক" },
+      participle: { en: "woken", bn: "ওকেন" },
+      third: { en: "wakes", bn: "ওয়েকস" },
+      ing: { en: "waking", bn: "ওয়েকিং" }
+    }
+  },
+  {
+    word: "wander",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to walk or move in a leisurely, casual, or aimless way",
+    meaningBn: "উদ্দেশ্যহীনভাবে ঘুরে বেড়ানো",
+    forms: {
+      base: { en: "wander", bn: "ওয়ান্ডার" },
+      past: { en: "wandered", bn: "ওয়ান্ডার্ড" },
+      participle: { en: "wandered", bn: "ওয়ান্ডার্ড" },
+      third: { en: "wanders", bn: "ওয়ান্ডার্স" },
+      ing: { en: "wandering", bn: "ওয়ান্ডারিং" }
+    }
+  },
+  {
+    word: "want",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have a desire to possess or do something; wish for",
+    meaningBn: "চাওয়া বা অভাব বোধ করা",
+    forms: {
+      base: { en: "want", bn: "ওয়ান্ট" },
+      past: { en: "wanted", bn: "ওয়ান্টেড" },
+      participle: { en: "wanted", bn: "ওয়ান্টেড" },
+      third: { en: "wants", bn: "ওয়ান্টস" },
+      ing: { en: "wanting", bn: "ওয়ান্টিং" }
+    }
+  },
+  {
+    word: "warn",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to inform someone in advance of an impending or possible danger, problem, or other unpleasant situation",
+    meaningBn: "সতর্ক করা বা সাবধান করা",
+    forms: {
+      base: { en: "warn", bn: "ওয়ার্ন" },
+      past: { en: "warned", bn: "ওয়ার্নড" },
+      participle: { en: "warned", bn: "ওয়ার্নড" },
+      third: { en: "warns", bn: "ওয়ার্নস" },
+      ing: { en: "warning", bn: "ওয়ার্নিং" }
+    }
+  },
+  {
+    word: "wash",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to clean with water and, typically, soap or detergent",
+    meaningBn: "ধোয়া বা পরিষ্কার করা",
+    forms: {
+      base: { en: "wash", bn: "ওয়াশ" },
+      past: { en: "washed", bn: "ওয়াশড" },
+      participle: { en: "washed", bn: "ওয়াশড" },
+      third: { en: "washes", bn: "ওয়াশেস" },
+      ing: { en: "washing", bn: "ওয়াশিং" }
+    }
+  },
+  {
+    word: "waste",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to use or expend carelessly, extravagantly, or to no purpose",
+    meaningBn: "অপচয় করা বা নষ্ট করা",
+    forms: {
+      base: { en: "waste", bn: "ওয়েস্ট" },
+      past: { en: "wasted", bn: "ওয়েস্টেড" },
+      participle: { en: "wasted", bn: "ওয়েস্টেড" },
+      third: { en: "wastes", bn: "ওয়েস্টস" },
+      ing: { en: "wasting", bn: "ওয়েস্টিং" }
+    }
+  },
+  {
+    word: "watch",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to look at or observe attentively over a period of time",
+    meaningBn: "দেখা বা নজর রাখা",
+    forms: {
+      base: { en: "watch", bn: "ওয়াচ" },
+      past: { en: "watched", bn: "ওয়াচড" },
+      participle: { en: "watched", bn: "ওয়াচড" },
+      third: { en: "watches", bn: "ওয়াচেস" },
+      ing: { en: "watching", bn: "ওয়াচিং" }
+    }
+  },
+  {
+    word: "water",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to pour or sprinkle water over a plant or area in order to encourage plant growth",
+    meaningBn: "পানি দেওয়া বা সেচ দেওয়া",
+    forms: {
+      base: { en: "water", bn: "ওয়াটার" },
+      past: { en: "watered", bn: "ওয়াটার্ড" },
+      participle: { en: "watered", bn: "ওয়াটার্ড" },
+      third: { en: "waters", bn: "ওয়াটার্স" },
+      ing: { en: "watering", bn: "ওয়াটারিং" }
+    }
+  },
+  {
+    word: "wave",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move one's hand to and fro in greeting or as a signal",
+    meaningBn: "হাত নাড়ানো বা ঢেউ খেলানো",
+    forms: {
+      base: { en: "wave", bn: "ওয়েভ" },
+      past: { en: "waved", bn: "ওয়েভড" },
+      participle: { en: "waved", bn: "ওয়েভড" },
+      third: { en: "waves", bn: "ওয়েভস" },
+      ing: { en: "waving", bn: "ওয়েভিং" }
+    }
+  },
+  {
+    word: "wax",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cover or treat something with wax; become larger or stronger",
+    meaningBn: "মোম লাগানো বা বৃদ্ধি পাওয়া",
+    forms: {
+      base: { en: "wax", bn: "ওয়াক্স" },
+      past: { en: "waxed", bn: "ওয়াক্সড" },
+      participle: { en: "waxed", bn: "ওয়াক্সড" },
+      third: { en: "waxes", bn: "ওয়াক্সেস" },
+      ing: { en: "waxing", bn: "ওয়াক্সিং" }
+    }
+  },
+  {
+    word: "waylay",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to stop or interrupt someone and detain them in conversation or trouble them",
+    meaningBn: "পথরোধ করা বা ওত পেতে আক্রমণ করা",
+    forms: {
+      base: { en: "waylay", bn: "ওয়েলে" },
+      past: { en: "waylaid", bn: "ওয়েলেইড" },
+      participle: { en: "waylaid", bn: "ওয়েলেইড" },
+      third: { en: "waylays", bn: "ওয়েলেজ" },
+      ing: { en: "waylaying", bn: "ওয়েলেয়িং" }
+    }
+  },
+  {
+    word: "wear",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to have on one's body as clothing, decoration, or protection",
+    meaningBn: "পরিধান করা বা পরা",
+    forms: {
+      base: { en: "wear", bn: "ওয়্যার" },
+      past: { en: "wore", bn: "ওর" },
+      participle: { en: "worn", bn: "ওর্ন" },
+      third: { en: "wears", bn: "ওয়্যার্স" },
+      ing: { en: "wearing", bn: "ওয়্যারিং" }
+    }
+  },
+  {
+    word: "weave",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to form fabric or a fabric item by interlacing long threads",
+    meaningBn: "বোনা বা তাঁত বোনা",
+    forms: {
+      base: { en: "weave", bn: "উইভ" },
+      past: { en: "wove", bn: "ওভ" },
+      participle: { en: "woven", bn: "ওভেন" },
+      third: { en: "weaves", bn: "উইভস" },
+      ing: { en: "weaving", bn: "উইভিং" }
+    }
+  },
+  {
+    word: "wed",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to marry someone",
+    meaningBn: "বিবাহ করা",
+    forms: {
+      base: { en: "wed", bn: "ওয়েড" },
+      past: { en: "wed", bn: "ওয়েড" },
+      participle: { en: "wed", bn: "ওয়েড" },
+      third: { en: "weds", bn: "ওয়েডস" },
+      ing: { en: "wedding", bn: "ওয়েডিং" }
+    }
+  },
+  {
+    word: "weep",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to shed tears; cry",
+    meaningBn: "কাঁদা বা অশ্রুপাত করা",
+    forms: {
+      base: { en: "weep", bn: "উইপ" },
+      past: { en: "wept", bn: "ওয়েপ্ট" },
+      participle: { en: "wept", bn: "ওয়েপ্ট" },
+      third: { en: "weeps", bn: "উইপস" },
+      ing: { en: "weeping", bn: "উইপিং" }
+    }
+  },
+  {
+    word: "weigh",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to find out how heavy someone or something is",
+    meaningBn: "ওজন করা বা বিবেচনা করা",
+    forms: {
+      base: { en: "weigh", bn: "ওয়ে" },
+      past: { en: "weighed", bn: "ওয়েইড" },
+      participle: { en: "weighed", bn: "ওয়েইড" },
+      third: { en: "weighs", bn: "ওয়েজ" },
+      ing: { en: "weighing", bn: "ওয়েয়িং" }
+    }
+  },
+  {
+    word: "welcome",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to greet someone arriving in a glad, polite, or friendly way",
+    meaningBn: "স্বাগতম জানানো বা অভ্যর্থনা করা",
+    forms: {
+      base: { en: "welcome", bn: "ওয়েলকাম" },
+      past: { en: "welcomed", bn: "ওয়েলকামড" },
+      participle: { en: "welcomed", bn: "ওয়েলকামড" },
+      third: { en: "welcomes", bn: "ওয়েলকামস" },
+      ing: { en: "welcoming", bn: "ওয়েলকামিং" }
+    }
+  },
+  {
+    word: "wend",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to go in a specified direction, typically slowly or by an indirect route",
+    meaningBn: "ধীরে ধীরে চলা বা গমন করা",
+    forms: {
+      base: { en: "wend", bn: "ওয়েন্ড" },
+      past: { en: "wended", bn: "ওয়েন্ডেড" },
+      participle: { en: "wended", bn: "ওয়েন্ডেড" },
+      third: { en: "wends", bn: "ওয়েন্ডস" },
+      ing: { en: "wending", bn: "ওয়েন্ডিং" }
+    }
+  },
+  {
+    word: "wet",
+    type: "irregular",
+    pattern: "all-same",
+    patternLabel: "All forms same",
+    meaningEn: "to cover or touch with liquid; moisten",
+    meaningBn: "ভেজানো বা সিক্ত করা",
+    forms: {
+      base: { en: "wet", bn: "ওয়েট" },
+      past: { en: "wet", bn: "ওয়েট" },
+      participle: { en: "wet", bn: "ওয়েট" },
+      third: { en: "wets", bn: "ওয়েটস" },
+      ing: { en: "wetting", bn: "ওয়েটিং" }
+    }
+  },
+  {
+    word: "whip",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to beat a person or animal with a whip or similar instrument",
+    meaningBn: "চাবুক মারা বা ফেটানো",
+    forms: {
+      base: { en: "whip", bn: "হুইপ" },
+      past: { en: "whipped", bn: "হুইপড" },
+      participle: { en: "whipped", bn: "হুইপড" },
+      third: { en: "whips", bn: "হুইপস" },
+      ing: { en: "whipping", bn: "হুইপিং" }
+    }
+  },
+  {
+    word: "whisper",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to speak very softly using one's breath without one's vocal cords",
+    meaningBn: "ফিসফিস করে কথা বলা",
+    forms: {
+      base: { en: "whisper", bn: "হুইস্পার" },
+      past: { en: "whispered", bn: "হুইস্পার্ড" },
+      participle: { en: "whispered", bn: "হুইস্পার্ড" },
+      third: { en: "whispers", bn: "হুইস্পার্স" },
+      ing: { en: "whispering", bn: "হুইস্পারিং" }
+    }
+  },
+  {
+    word: "win",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to be successful or victorious in a contest or conflict",
+    meaningBn: "জয়লাভ করা বা জেতা",
+    forms: {
+      base: { en: "win", bn: "উইন" },
+      past: { en: "won", bn: "ওন" },
+      participle: { en: "won", bn: "ওন" },
+      third: { en: "wins", bn: "উইনস" },
+      ing: { en: "winning", bn: "উইনিং" }
+    }
+  },
+  {
+    word: "wind",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to move in or take a twisting or spiral course; turn a key or handle",
+    meaningBn: "প্যাঁচানো বা দম দেওয়া",
+    forms: {
+      base: { en: "wind", bn: "ওয়াইন্ড" },
+      past: { en: "wound", bn: "ওয়াউন্ড" },
+      participle: { en: "wound", bn: "ওয়াউন্ড" },
+      third: { en: "winds", bn: "ওয়াইন্ডস" },
+      ing: { en: "winding", bn: "ওয়াইন্ডিং" }
+    }
+  },
+  {
+    word: "wish",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to feel or express a strong desire or hope for something",
+    meaningBn: "ইচ্ছা করা বা কামনা করা",
+    forms: {
+      base: { en: "wish", bn: "উইশ" },
+      past: { en: "wished", bn: "উইশড" },
+      participle: { en: "wished", bn: "উইশড" },
+      third: { en: "wishes", bn: "উইশেস" },
+      ing: { en: "wishing", bn: "উইশিং" }
+    }
+  },
+  {
+    word: "withdraw",
+    type: "irregular",
+    pattern: "all-different",
+    patternLabel: "All forms different",
+    meaningEn: "to remove or take away something from a particular place or position",
+    meaningBn: "প্রত্যাহার করা বা তুলে নেওয়া",
+    forms: {
+      base: { en: "withdraw", bn: "উইথড্র" },
+      past: { en: "withdrew", bn: "উইথড্রু" },
+      participle: { en: "withdrawn", bn: "উইথড্রন" },
+      third: { en: "withdraws", bn: "উইথড্রজ" },
+      ing: { en: "withdrawing", bn: "উইথড্রয়িং" }
+    }
+  },
+  {
+    word: "withstand",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to remain undamaged or unaffected by; resist",
+    meaningBn: "সহ্য করা বা প্রতিরোধ করা",
+    forms: {
+      base: { en: "withstand", bn: "উইথস্ট্যান্ড" },
+      past: { en: "withstood", bn: "উইথস্টুড" },
+      participle: { en: "withstood", bn: "উইথস্টুড" },
+      third: { en: "withstands", bn: "উইথস্ট্যান্ডস" },
+      ing: { en: "withstanding", bn: "উইথস্ট্যান্ডিং" }
+    }
+  },
+  {
+    word: "wonder",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to desire or be curious to know something; feel admiration and amazement",
+    meaningBn: "অবাক হওয়া বা বিস্মিত হওয়া",
+    forms: {
+      base: { en: "wonder", bn: "ওয়ান্ডার" },
+      past: { en: "wondered", bn: "ওয়ান্ডার্ড" },
+      participle: { en: "wondered", bn: "ওয়ান্ডার্ড" },
+      third: { en: "wonders", bn: "ওয়ান্ডার্স" },
+      ing: { en: "wondering", bn: "ওয়ান্ডারিং" }
+    }
+  },
+  {
+    word: "work",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to be engaged in physical or mental activity in order to achieve a purpose or result",
+    meaningBn: "কাজ করা",
+    forms: {
+      base: { en: "work", bn: "ওয়ার্ক" },
+      past: { en: "worked", bn: "ওয়ার্কড" },
+      participle: { en: "worked", bn: "ওয়ার্কড" },
+      third: { en: "works", bn: "ওয়ার্কস" },
+      ing: { en: "working", bn: "ওয়ার্কিং" }
+    }
+  },
+  {
+    word: "worry",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give way to anxiety or unease; allow one's mind to dwell on difficulty or troubles",
+    meaningBn: "দুশ্চিন্তা করা বা উদ্বিগ্ন হওয়া",
+    forms: {
+      base: { en: "worry", bn: "ওয়ারি" },
+      past: { en: "worried", bn: "ওয়ারিড" },
+      participle: { en: "worried", bn: "ওয়ারিড" },
+      third: { en: "worries", bn: "ওয়ারিজ" },
+      ing: { en: "worrying", bn: "ওয়ারিইং" }
+    }
+  },
+  {
+    word: "worship",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to show reverence and adoration for a deity; honor with religious rites",
+    meaningBn: "উপাসনা করা বা পূজা করা",
+    forms: {
+      base: { en: "worship", bn: "ওয়ারশিপ" },
+      past: { en: "worshipped", bn: "ওয়ারশিপড" },
+      participle: { en: "worshipped", bn: "ওয়ারশিপড" },
+      third: { en: "worships", bn: "ওয়ারশিপস" },
+      ing: { en: "worshipping", bn: "ওয়ারশিপিং" }
+    }
+  },
+  {
+    word: "wring",
+    type: "irregular",
+    pattern: "v2-v3-same",
+    patternLabel: "Past = Past participle",
+    meaningEn: "to squeeze and twist something to force liquid from it",
+    meaningBn: "নিংড়ানো বা মোচড়ানো",
+    forms: {
+      base: { en: "wring", bn: "রিং" },
+      past: { en: "wrung", bn: "রাং" },
+      participle: { en: "wrung", bn: "রাং" },
+      third: { en: "wrings", bn: "রিংস" },
+      ing: { en: "wringing", bn: "রিংয়িং" }
+    }
+  },
+  {
     word: "write",
     type: "irregular",
     pattern: "all-different",
@@ -7836,29 +15637,104 @@ const VERBS_DATA = [
       ing: { en: "writing", bn: "রাইটিং" }
     }
   },
-  // === X ===
+    // === X ===
   {
     word: "x-ray",
     type: "regular",
     pattern: "regular-ed",
     patternLabel: "Regular (-ed)",
-    meaningEn: "to examine or photograph with X-rays",
-    meaningBn: "এক্স-রে করা বা রঞ্জনরশ্মি দিয়ে পরীক্ষা করা",
+    meaningEn: "to photograph, examine, or treat with X-rays",
+    meaningBn: "এক্স-রে করা বা রঞ্জনরশ্মি দ্বারা পরীক্ষা করা",
     forms: {
       base: { en: "x-ray", bn: "এক্স-রে" },
-      past: { en: "x-rayed", bn: "এক্স-রেড" },
-      participle: { en: "x-rayed", bn: "এক্স-রেড" },
+      past: { en: "x-rayed", bn: "এক্স-রেইড" },
+      participle: { en: "x-rayed", bn: "এক্স-রেইড" },
       third: { en: "x-rays", bn: "এক্স-রেজ" },
       ing: { en: "x-raying", bn: "এক্স-রেয়িং" }
     }
   },
+  {
+    word: "xerox",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to copy a document using a photocopier",
+    meaningBn: "জেরক্স করা বা ফটোকপি করা",
+    forms: {
+      base: { en: "xerox", bn: "জেরক্স" },
+      past: { en: "xeroxed", bn: "জেরক্সড" },
+      participle: { en: "xeroxed", bn: "জেরক্সড" },
+      third: { en: "xeroxes", bn: "জেরক্সেস" },
+      ing: { en: "xeroxing", bn: "জেরক্সিং" }
+    }
+  },
+  {
+    word: "x-out",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to cross out or delete text by typing or writing X over it",
+    meaningBn: "কাটাকুটি করে বাদ দেওয়া বা মুছে ফেলা",
+    forms: {
+      base: { en: "x-out", bn: "এক্স-আউট" },
+      past: { en: "x-outed", bn: "এক্স-আউটেড" },
+      participle: { en: "x-outed", bn: "এক্স-আউটেড" },
+      third: { en: "x-outs", bn: "এক্স-আউটস" },
+      ing: { en: "x-outing", bn: "এক্স-আউটিং" }
+    }
+  },
   // === Y ===
+  {
+    word: "yammer",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a loud, repetitive noise; complain or talk endlessly",
+    meaningBn: "ঘ্যানঘ্যান করা বা অনর্গল বকবক করা",
+    forms: {
+      base: { en: "yammer", bn: "ইয়ামার" },
+      past: { en: "yammered", bn: "ইয়ামার্ড" },
+      participle: { en: "yammered", bn: "ইয়ামার্ড" },
+      third: { en: "yammers", bn: "ইয়ামার্স" },
+      ing: { en: "yammering", bn: "ইয়ামারিং" }
+    }
+  },
+  {
+    word: "yank",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to pull with a jerk; tug suddenly and forcefully",
+    meaningBn: "হ্যাঁচকা টান মারা",
+    forms: {
+      base: { en: "yank", bn: "ইয়াঙ্ক" },
+      past: { en: "yanked", bn: "ইয়াঙ্কড" },
+      participle: { en: "yanked", bn: "ইয়াঙ্কড" },
+      third: { en: "yanks", bn: "ইয়াঙ্কস" },
+      ing: { en: "yanking", bn: "ইয়াঙ্কিং" }
+    }
+  },
+  {
+    word: "yap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to give a sharp, shrill bark; talk at length in an irritating way",
+    meaningBn: "ঘেউ ঘেউ করা বা অহেতুক বকবক করা",
+    forms: {
+      base: { en: "yap", bn: "ইয়াপ" },
+      past: { en: "yapped", bn: "ইয়াপড" },
+      participle: { en: "yapped", bn: "ইয়াপড" },
+      third: { en: "yaps", bn: "ইয়াপস" },
+      ing: { en: "yapping", bn: "ইয়াপিং" }
+    }
+  },
   {
     word: "yawn",
     type: "regular",
     pattern: "regular-ed",
     patternLabel: "Regular (-ed)",
-    meaningEn: "to involuntarily open one's mouth wide",
+    meaningEn: "to involuntarily open one's mouth wide and inhale deeply due to tiredness or boredom",
     meaningBn: "হাই তোলা",
     forms: {
       base: { en: "yawn", bn: "ইয়ন" },
@@ -7868,20 +15744,215 @@ const VERBS_DATA = [
       ing: { en: "yawning", bn: "ইয়নিং" }
     }
   },
+  {
+    word: "yearn",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to have an intense feeling of longing for something",
+    meaningBn: "ব্যাকুল হওয়া বা তীব্র আকাঙ্ক্ষা করা",
+    forms: {
+      base: { en: "yearn", bn: "ইয়ার্ন" },
+      past: { en: "yearned", bn: "ইয়ার্নড" },
+      participle: { en: "yearned", bn: "ইয়ার্নড" },
+      third: { en: "yearns", bn: "ইয়ার্নস" },
+      ing: { en: "yearning", bn: "ইয়ার্নিং" }
+    }
+  },
+  {
+    word: "yell",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to shout in a loud, sharp way",
+    meaningBn: "চিৎকার করা বা চেঁচানো",
+    forms: {
+      base: { en: "yell", bn: "ইয়েল" },
+      past: { en: "yelled", bn: "ইয়েলড" },
+      participle: { en: "yelled", bn: "ইয়েলড" },
+      third: { en: "yells", bn: "ইয়েলস" },
+      ing: { en: "yelling", bn: "ইয়েলিং" }
+    }
+  },
+  {
+    word: "yelp",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to utter a short, sharp cry, especially of pain or alarm",
+    meaningBn: "আর্তনাদ করা বা তীক্ষ্ণ চিৎকার করা",
+    forms: {
+      base: { en: "yelp", bn: "ইয়েল্প" },
+      past: { en: "yelped", bn: "ইয়েল্পড" },
+      participle: { en: "yelped", bn: "ইয়েল্পড" },
+      third: { en: "yelps", bn: "ইয়েল্পস" },
+      ing: { en: "yelping", bn: "ইয়েল্পিং" }
+    }
+  },
+  {
+    word: "yield",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to produce or provide a natural, agricultural, or industrial product; give way to demands",
+    meaningBn: "উৎপাদন করা বা নতি স্বীকার করা",
+    forms: {
+      base: { en: "yield", bn: "ইল্ড" },
+      past: { en: "yielded", bn: "ইল্ডেড" },
+      participle: { en: "yielded", bn: "ইল্ডেড" },
+      third: { en: "yields", bn: "ইল্ডস" },
+      ing: { en: "yielding", bn: "ইল্ডিং" }
+    }
+  },
+  {
+    word: "yodel",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to sing with rapid changes between the normal voice and falsetto",
+    meaningBn: "সুরের ওঠানামা করে গান গাওয়া",
+    forms: {
+      base: { en: "yodel", bn: "ইয়োডেল" },
+      past: { en: "yodelled", bn: "ইয়োডেলড" },
+      participle: { en: "yodelled", bn: "ইয়োডেলড" },
+      third: { en: "yodels", bn: "ইয়োডেলস" },
+      ing: { en: "yodelling", bn: "ইয়োডেলিং" }
+    }
+  },
+  {
+    word: "yoke",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to put a yoke on a pair of animals; join together",
+    meaningBn: "জোয়াল পরানো বা একত্রে যুক্ত করা",
+    forms: {
+      base: { en: "yoke", bn: "ইয়োক" },
+      past: { en: "yoked", bn: "ইয়োকড" },
+      participle: { en: "yoked", bn: "ইয়োকড" },
+      third: { en: "yokes", bn: "ইয়োকস" },
+      ing: { en: "yoking", bn: "ইয়োকিং" }
+    }
+  },
+  {
+    word: "yowl",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to make a loud wailing cry of pain or distress",
+    meaningBn: "কান্নাজড়িত চিৎকার করা বা গোঙানো",
+    forms: {
+      base: { en: "yowl", bn: "ইয়াউল" },
+      past: { en: "yowled", bn: "ইয়াউলড" },
+      participle: { en: "yowled", bn: "ইয়াউলড" },
+      third: { en: "yowls", bn: "ইয়াউলস" },
+      ing: { en: "yowling", bn: "ইয়াউলিং" }
+    }
+  },
   // === Z ===
+  {
+    word: "zap",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to destroy, kill, or hit something suddenly and forcefully; move quickly",
+    meaningBn: "দ্রুত আঘাত করা বা ধ্বংস করা",
+    forms: {
+      base: { en: "zap", bn: "জ্যাপ" },
+      past: { en: "zapped", bn: "জ্যাপড" },
+      participle: { en: "zapped", bn: "জ্যাপড" },
+      third: { en: "zaps", bn: "জ্যাপস" },
+      ing: { en: "zapping", bn: "জ্যাপিং" }
+    }
+  },
+  {
+    word: "zero",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to adjust an instrument to zero; focus closely on a target",
+    meaningBn: "শূন্যে আনা বা লক্ষ্য স্থির করা",
+    forms: {
+      base: { en: "zero", bn: "জিরো" },
+      past: { en: "zeroed", bn: "জিরোড" },
+      participle: { en: "zeroed", bn: "জিরোড" },
+      third: { en: "zeroes", bn: "জিরোজ" },
+      ing: { en: "zeroing", bn: "জিরোয়িং" }
+    }
+  },
+  {
+    word: "zigzag",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to move in a course having sharp turns in alternating directions",
+    meaningBn: "আঁকাবাঁকা পথে চলা",
+    forms: {
+      base: { en: "zigzag", bn: "জিগজ্যাগ" },
+      past: { en: "zigzagged", bn: "জিগজ্যাগড" },
+      participle: { en: "zigzagged", bn: "জিগজ্যাগড" },
+      third: { en: "zigzags", bn: "জিগজ্যাগস" },
+      ing: { en: "zigzagging", bn: "জিগজ্যাগিং" }
+    }
+  },
+  {
+    word: "zip",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to fasten with a zipper; move at high speed",
+    meaningBn: "চেইন আটকানো বা দ্রুতবেগে চলা",
+    forms: {
+      base: { en: "zip", bn: "জিপ" },
+      past: { en: "zipped", bn: "জিপড" },
+      participle: { en: "zipped", bn: "জিপড" },
+      third: { en: "zips", bn: "জিপস" },
+      ing: { en: "zipping", bn: "জিপিং" }
+    }
+  },
+  {
+    word: "zone",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to divide into or assign to zones or specific areas",
+    meaningBn: "অঞ্চলে ভাগ করা বা এলাকা নির্ধারণ করা",
+    forms: {
+      base: { en: "zone", bn: "জোন" },
+      past: { en: "zoned", bn: "জোনড" },
+      participle: { en: "zoned", bn: "জোনড" },
+      third: { en: "zones", bn: "জোনস" },
+      ing: { en: "zoning", bn: "জোনিং" }
+    }
+  },
   {
     word: "zoom",
     type: "regular",
     pattern: "regular-ed",
     patternLabel: "Regular (-ed)",
-    meaningEn: "to move very quickly or magnify an image",
-    meaningBn: "দ্রুতগতিতে চলা বা বড় করে দেখা",
+    meaningEn: "to move or travel very quickly; magnify an image",
+    meaningBn: "দ্রুত ছুটে যাওয়া বা বড় করে দেখা",
     forms: {
       base: { en: "zoom", bn: "জুম" },
       past: { en: "zoomed", bn: "জুমড" },
       participle: { en: "zoomed", bn: "জুমড" },
       third: { en: "zooms", bn: "জুমস" },
       ing: { en: "zooming", bn: "জুমিং" }
+    }
+  },
+  {
+    word: "zest",
+    type: "regular",
+    pattern: "regular-ed",
+    patternLabel: "Regular (-ed)",
+    meaningEn: "to scrape off the outer colored part of the peel of citrus fruit for flavoring",
+    meaningBn: "লেবুর খোসা কুচানো বা স্বাদ বাড়ানো",
+    forms: {
+      base: { en: "zest", bn: "জেস্ট" },
+      past: { en: "zested", bn: "জেস্টেড" },
+      participle: { en: "zested", bn: "জেস্টেড" },
+      third: { en: "zests", bn: "জেস্টস" },
+      ing: { en: "zesting", bn: "জেস্টিং" }
     }
   }
 ];

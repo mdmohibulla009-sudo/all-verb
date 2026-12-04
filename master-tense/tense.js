@@ -36,9 +36,14 @@ themeToggle.addEventListener('click', () => {
 function speakText(text) {
   if (!('speechSynthesis' in window)) return;
   window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
+
+  const cleanSpeechText = text
+    .replace(/\s*[—–-]\s*/g, ', ... ')
+    .replace(/\s*\/\s*/g, ', ');
+
+  const utterance = new SpeechSynthesisUtterance(cleanSpeechText);
   utterance.lang = 'en-US';
-  utterance.rate = 0.9;
+  utterance.rate = 0.85;
   window.speechSynthesis.speak(utterance);
 }
 
