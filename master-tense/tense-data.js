@@ -468,8 +468,139 @@ const TENSE_CHAPTERS = [
     title: "The use of tense in different sentences",
     sections: [
       {
-        heading: "অধ্যায় ১৮: The use of tense in different sentences",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "বাক্যের ৪টি ধরন ও মূল গঠন সূত্র",
+        content: "যেকোনো Tense-এ আমরা মূলত ৪ ধরনের বাক্য ব্যবহার করি:\n১. Affirmative (হ্যাঁ-বোধক): He goes. (সে যায়।)\n২. Negative (না-বোধক): He does not go. (সে যায় না।)\n৩. Interrogative (প্রশ্নবোধক): Does he go? (সে কি যায়?)\n৪. Negative-Interrogative (না-প্রশ্নবোধক): Does he not go? (সে কি যায় না?)\n\nবাক্য বদলানোর জাদুকরী নিয়ম (Golden Rules):\n• Negative করতে হলে: Auxiliary Verb (am, is, are, was, were, have, has, had, shall, will, do, does, did)-এর ঠিক পরে 'not' বসাতে হয়। যেমন: He does not go.\n• Interrogative করতে হলে: Auxiliary Verb-টিকে সবার আগে অর্থাৎ Subject-এর পূর্বে নিয়ে আসতে হয় এবং শেষে (?) চিহ্ন দিতে হয়। যেমন: Does he go?\n• Negative-Interrogative-এ 'not' বসানোর বিশেষ নিয়ম (খুবই গুরুত্বপূর্ণ): Subject যদি Pronoun (I, we, you, he, she, they) হয়, তবে 'not' তার পরে বসে (যেমন: Does he not go?)। কিন্তু Subject যদি কোনো Noun বা নাম (Rahim, boy, cows) হয়, তবে 'not' তার পূর্বে বসে (যেমন: Does not the boy go?)।",
+        formula: "Negative: Sub + Aux + not + Verb | Interrogative: Aux + Sub + Verb?"
+      },
+      {
+        heading: "১. Present Indefinite Tense-এর ব্যবহার",
+        content: "এই Tense-এ কোনো সাহায্যকারী ক্রিয়া (Auxiliary Verb) থাকে না, তাই Negative ও Interrogative করতে 'do' বা 'does' আনতে হয়। মনে রাখবে, 'does' বসলে মূল Verb-এর শেষের 's/es' উঠে যায়।",
+        examples: [
+          { en: "He goes to school.", bn: "সে স্কুলে যায়। (Affirmative)" },
+          { en: "He does not go to school.", bn: "সে স্কুলে যায় না। (Negative)" },
+          { en: "Does he go to school?", bn: "সে কি স্কুলে যায়? (Interrogative)" },
+          { en: "Does he not go to school?", bn: "সে কি স্কুলে যায় না? (Pronoun 'he'-এর পরে not)" },
+          { en: "Does not the boy go to school?", bn: "বালকটি কি স্কুলে যায় না? (Noun 'the boy'-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "২. Present Continuous Tense-এর ব্যবহার",
+        content: "এখানে am, is, are-এর পরে 'not' বসিয়ে Negative এবং এদেরকে বাক্যের শুরুতে এনে Interrogative করা হয়।",
+        examples: [
+          { en: "He is writing a letter.", bn: "সে চিঠি লিখছে। (Affirmative)" },
+          { en: "He is not writing a letter.", bn: "সে চিঠি লিখছে না। (Negative)" },
+          { en: "Is he writing a letter?", bn: "সে কি চিঠি লিখছে? (Interrogative)" },
+          { en: "Is he not singing?", bn: "সে কি গান গাইছে না? (Pronoun-এর পরে not)" },
+          { en: "Is not Jadu fishing in the river?", bn: "যদু কি নদীতে মাছ ধরছে না? (Noun-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "৩. Present Perfect Tense-এর ব্যবহার",
+        content: "এখানে have বা has-এর পরে 'not' বসিয়ে Negative এবং এদেরকে Subject-এর আগে এনে Interrogative করা হয়।",
+        examples: [
+          { en: "I have eaten rice.", bn: "আমি ভাত খেয়েছি। (Affirmative)" },
+          { en: "I have not eaten rice.", bn: "আমি ভাত খাইনি। (Negative)" },
+          { en: "Have I eaten rice?", bn: "আমি কি ভাত খেয়েছি? (Interrogative)" },
+          { en: "Has he not written a letter?", bn: "সে কি চিঠি লেখেনি? (Pronoun-এর পরে not)" },
+          { en: "Have not the boys done the sums?", bn: "ছেলেরা কি অঙ্ক কষেনি? (Noun-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "৪. Present Perfect Continuous Tense-এর ব্যবহার",
+        content: "এখানে 'have' বা 'has'-এর ঠিক পরে 'not' বসে (been-এর আগে)।",
+        examples: [
+          { en: "He has been reading for two hours.", bn: "সে দুই ঘণ্টা ধরে পড়ছে। (Affirmative)" },
+          { en: "He has not been reading for two hours.", bn: "সে দুই ঘণ্টা ধরে পড়ছে না। (Negative)" },
+          { en: "Has he been reading for two hours?", bn: "সে কি দুই ঘণ্টা ধরে পড়ছে? (Interrogative)" },
+          { en: "Has he not been reading since morning?", bn: "সে কি সকাল থেকে পড়ছে না? (Negative-Interrogative)" }
+        ]
+      },
+      {
+        heading: "৫. Past Indefinite Tense-এর ব্যবহার",
+        content: "এই Tense-কে Negative করতে Verb-এর আগে 'did not' বসে এবং Interrogative করতে বাক্যের শুরুতে 'Did' বসে। মনে রাখবে, 'did' বসলে মূল Verb-টি আর Past রূপে থাকে না, Present রূপে (V1) ফিরে আসে।",
+        examples: [
+          { en: "Madhu went to Kolkata.", bn: "মধু কলকাতা গিয়েছিল। (Affirmative)" },
+          { en: "Madhu did not go to Kolkata.", bn: "মধু কলকাতা যায়নি। (Negative — went বদলে go হয়েছে)" },
+          { en: "Did Madhu go to Kolkata?", bn: "মধু কি কলকাতা গিয়েছিল? (Interrogative)" },
+          { en: "Did he not come home yesterday?", bn: "সে কি গতকাল বাড়ি আসেনি? (Pronoun-এর পরে not)" },
+          { en: "Did not the boys learn their lessons?", bn: "বালকেরা কি তাদের পড়া শেখেনি? (Noun-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "৬. Past Continuous Tense-এর ব্যবহার",
+        content: "এখানে was বা were-এর পরে 'not' বসিয়ে Negative এবং এদেরকে বাক্যের শুরুতে এনে Interrogative করা হয়।",
+        examples: [
+          { en: "He was reading a book.", bn: "সে একটি বই পড়ছিল। (Affirmative)" },
+          { en: "He was not reading a book.", bn: "সে একটি বই পড়ছিল না। (Negative)" },
+          { en: "Was he reading a book?", bn: "সে কি একটি বই পড়ছিল? (Interrogative)" },
+          { en: "Were they not going to school?", bn: "তারা কি স্কুলে যাচ্ছিল না? (Pronoun-এর পরে not)" },
+          { en: "Were not the cows grazing?", bn: "গরুগুলো কি চরছিল না? (Noun-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "৭. Past Perfect Tense-এর ব্যবহার",
+        content: "এখানে 'had'-এর পরে 'not' বসিয়ে Negative এবং 'Had'-কে বাক্যের শুরুতে এনে Interrogative করা হয়।",
+        examples: [
+          { en: "The patient had died before the doctor came.", bn: "ডাক্তার আসার আগে রোগী মারা গিয়েছিল। (Affirmative)" },
+          { en: "The patient had not died before the doctor came.", bn: "ডাক্তার আসার আগে রোগী মারা যায়নি। (Negative)" },
+          { en: "Had the train started before you reached?", bn: "তুমি পৌঁছানোর আগেই কি ট্রেন ছেড়ে দিয়েছিল? (Interrogative)" },
+          { en: "Had not the train started before you reached?", bn: "তুমি পৌঁছানোর আগে কি ট্রেন ছাড়েনি? (Negative-Interrogative)" }
+        ]
+      },
+      {
+        heading: "৮. Past Perfect Continuous Tense-এর ব্যবহার",
+        content: "এখানে 'had'-এর ঠিক পরে 'not' বসে (been-এর আগে)।",
+        examples: [
+          { en: "They had been playing before he came.", bn: "সে আসার আগে তারা খেলছিল। (Affirmative)" },
+          { en: "They had not been playing before he came.", bn: "সে আসার আগে তারা খেলছিল না। (Negative)" },
+          { en: "Had they been playing before he came?", bn: "সে আসার আগে তারা কি খেলছিল? (Interrogative)" },
+          { en: "Had they not been playing before he came?", bn: "সে আসার আগে তারা কি খেলছিল না? (Negative-Interrogative)" }
+        ]
+      },
+      {
+        heading: "৯. Future Indefinite Tense-এর ব্যবহার",
+        content: "এখানে shall বা will-এর পরে 'not' বসিয়ে Negative এবং এদেরকে বাক্যের শুরুতে এনে Interrogative করা হয়।\n\nবিশেষ টিপস: প্রশ্নবোধক বাক্যে 'I' বা 'We'-এর সাথে সাধারণত 'Shall' এবং 'You, He, She, They'-এর সাথে 'Will' ব্যবহার করাই সবচেয়ে প্রচলিত ও সহজ নিয়ম।",
+        examples: [
+          { en: "I shall go home tomorrow.", bn: "আমি আগামীকাল বাড়ি যাব। (Affirmative)" },
+          { en: "I shall not go home tomorrow.", bn: "আমি আগামীকাল বাড়ি যাব না। (Negative)" },
+          { en: "Shall I go home?", bn: "আমি কি বাড়ি যাব? (Interrogative)" },
+          { en: "Will they come here?", bn: "তারা কি এখানে আসবে? (Interrogative)" },
+          { en: "Will not Kamala come here tomorrow?", bn: "কমলা কি আগামীকাল এখানে আসবে না? (Noun-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "১০. Future Continuous Tense-এর ব্যবহার",
+        content: "এখানে 'shall' বা 'will'-এর ঠিক পরে 'not' বসে (be-এর আগে)।\n\nসময় মনে রাখার টিপস: রাত ১২টা থেকে দুপুর ১২টা পর্যন্ত সময়কে a.m. এবং দুপুর ১২টা থেকে রাত ১২টা পর্যন্ত সময়কে p.m. বলে।",
+        examples: [
+          { en: "Anjali will be sleeping then.", bn: "অঞ্জলি তখন ঘুমাতে থাকবে। (Affirmative)" },
+          { en: "I shall not be reading at night.", bn: "আমি রাতে পড়তে থাকব না। (Negative)" },
+          { en: "Will he be doing sums till 4 p.m.?", bn: "সে কি বিকেল ৪টা পর্যন্ত অঙ্ক কষতে থাকবে? (Interrogative)" },
+          { en: "Will they not be reading at night?", bn: "তারা কি রাতে পড়তে থাকবে না? (Negative-Interrogative)" }
+        ]
+      },
+      {
+        heading: "১১. Future Perfect Tense-এর ব্যবহার",
+        content: "এখানে 'shall' বা 'will'-এর ঠিক পরে 'not' বসে (have-এর আগে)।",
+        examples: [
+          { en: "We shall have reached home before the sun sets.", bn: "সূর্যাস্তের আগে আমরা বাড়ি পৌঁছে যাব। (Affirmative)" },
+          { en: "The rain will not have started before we reach.", bn: "আমরা পৌঁছানোর আগে বৃষ্টি শুরু হবে না। (Negative)" },
+          { en: "Shall we have reached there by that time?", bn: "আমরা কি ততক্ষণে সেখানে পৌঁছে যাব? (Interrogative)" },
+          { en: "Will he not have come before the clock strikes five?", bn: "ঘড়িতে পাঁচটা বাজার আগে কি সে আসবে না? (Negative-Interrogative)" }
+        ]
+      },
+      {
+        heading: "১২. Future Perfect Continuous Tense-এর ব্যবহার",
+        content: "এখানে 'shall' বা 'will'-এর ঠিক পরে 'not' বসে (have been-এর আগে)।",
+        examples: [
+          { en: "We shall have been playing before you come.", bn: "তুমি আসার আগে আমরা খেলতে থাকব। (Affirmative)" },
+          { en: "We shall not have been playing before you come.", bn: "তুমি আসার আগে আমরা খেলতে থাকব না। (Negative)" },
+          { en: "Shall we have been playing before you come?", bn: "তুমি আসার আগে আমরা কি খেলতে থাকব? (Interrogative)" },
+          { en: "Will she not have been reading for two hours?", bn: "সে কি দুই ঘণ্টা ধরে পড়তে থাকবে না? (Negative-Interrogative)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Exercise): নিজে নিজে ইংরেজি করো",
+        content: "এবার নিচের বাংলা বাক্যগুলো দেখে Negative, Interrogative বা Negative-Interrogative নিয়ম মেনে নিজে নিজে ইংরেজিতে অনুবাদ করো:\n\n১. সে (ছেলে) প্রতিদিন চা পান করে না।\n২. তুমি কি এখন বই পড়ছ?\n৩. রহিম কি আজ স্কুলে যায়নি?\n৪. তারা গতকাল ফুটবল খেলেনি।\n৫. মেয়েটি কি গান গাইছিল না?\n৬. আমি আগামীকাল বাজারে যাব না।\n৭. তুমি কি আমাকে সাহায্য করবে?\n৮. পাখিরা কি আকাশে উড়ছে না?\n৯. ডাক্তার আসার আগে কি রোগীটি মারা যায়নি?\n১০. সে (মেয়ে) দুই ঘণ্টা ধরে পড়ছে না।"
       }
     ]
   },
@@ -478,8 +609,53 @@ const TENSE_CHAPTERS = [
     title: "Present tense এ 'Be' verb এর ব্যবহার",
     sections: [
       {
-        heading: "অধ্যায় ১৯: Present tense এ 'Be' verb এর ব্যবহার",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Present Tense-এ 'Be' Verb কী?",
+        content: "বর্তমান কালে কোনো কিছু 'হওয়া' বা কোথাও 'থাকা/আছা' বোঝাতে মূল ক্রিয়া হিসেবে 'Be' verb ব্যবহৃত হয়। Present Tense-এ 'Be' verb-এর তিনটি রূপ রয়েছে: am, is, are।\n\nকোথায় কোনটি বসবে?\n• I-এর সাথে: am বসে (I am = আমি হই বা আছি)\n• He, She, It এবং যেকোনো একটি নাম (Singular)-এর সাথে: is বসে (He is = সে হয় বা আছে)\n• We, You, They এবং একের বেশি নাম (Plural)-এর সাথে: are বসে (They are = তারা হয় বা আছে)\n\nমনে রাখার টিপস: বাংলা বাক্যে অনেক সময় 'হই, হয়, হও' কথাগুলো উহ্য থাকে (যেমন: 'আমি একজন ছাত্র'—এখানে 'হই' উহ্য আছে), কিন্তু ইংরেজি করার সময় অবশ্যই am, is বা are বসাতে হবে।",
+        formula: "Subject + am / is / are + Noun / Adjective"
+      },
+      {
+        heading: "১. Affirmative (হ্যাঁ-বোধক বাক্য)",
+        content: "সাধারণভাবে কোনো পরিচয় বা অবস্থা বোঝাতে Subject-এর পরে am, is বা are বসে।",
+        examples: [
+          { en: "I am a student.", bn: "আমি একজন ছাত্র।" },
+          { en: "You are kind.", bn: "তুমি দয়ালু।" },
+          { en: "He is strong.", bn: "সে বলবান।" },
+          { en: "They are honest.", bn: "তারা সৎ।" },
+          { en: "I am well.", bn: "আমি ভালো আছি।" },
+          { en: "He is in the room.", bn: "সে ঘরে আছে।" }
+        ]
+      },
+      {
+        heading: "২. Negative (না-বোধক বাক্য)",
+        content: "না-বোধক বাক্য করতে হলে am, is বা are-এর ঠিক পরে 'not' বসাতে হয়।",
+        examples: [
+          { en: "I am not a student.", bn: "আমি ছাত্র নই।" },
+          { en: "You are not kind.", bn: "তুমি দয়ালু নও।" },
+          { en: "He is not strong.", bn: "সে বলবান নয়।" },
+          { en: "They are not honest.", bn: "তারা সৎ নয়।" },
+          { en: "These are not fruits.", bn: "এগুলো ফল নয়।" }
+        ]
+      },
+      {
+        heading: "৩. Interrogative (প্রশ্নবোধক বাক্য)",
+        content: "প্রশ্নবোধক বাক্য করতে হলে am, is বা are-কে বাক্যের সবার শুরুতে (Subject-এর আগে) নিয়ে আসতে হয়।",
+        examples: [
+          { en: "Am I a student?", bn: "আমি কি ছাত্র?" },
+          { en: "Are you kind?", bn: "তুমি কি দয়ালু?" },
+          { en: "Is he strong?", bn: "সে কি বলবান?" },
+          { en: "Is Bimal my friend?", bn: "বিমল কি আমার বন্ধু?" },
+          { en: "Are these oranges?", bn: "এগুলো কি কমলালেবু?" }
+        ]
+      },
+      {
+        heading: "৪. Negative-Interrogative (না-প্রশ্নবোধক বাক্য)",
+        content: "এক্ষেত্রে am, is বা are বাক্যের শুরুতে বসে। মনে রাখবে: Subject যদি Pronoun (I, you, he, they) হয় তবে 'not' তার পরে বসে, আর Subject যদি Noun বা নাম (Biren, the man) হয় তবে 'not' তার পূর্বে বসে।",
+        examples: [
+          { en: "Am I not a student?", bn: "আমি কি ছাত্র নই? (Pronoun-এর পরে not)" },
+          { en: "Are you not kind?", bn: "তুমি কি দয়ালু নও?" },
+          { en: "Is he not a poet?", bn: "তিনি কি কবি নন?" },
+          { en: "Is not Biren strong?", bn: "বীরেন কি বলবান নয়? (Noun-এর পূর্বে not)" }
+        ]
       }
     ]
   },
@@ -488,8 +664,50 @@ const TENSE_CHAPTERS = [
     title: "Past tense এ 'Be' verb এর ব্যবহার",
     sections: [
       {
-        heading: "অধ্যায় ২০: Past tense এ 'Be' verb এর ব্যবহার",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Past Tense-এ 'Be' Verb কী?",
+        content: "অতীত কালে কেউ কিছু 'ছিল' বা কোথাও 'উপস্থিত ছিল' বোঝাতে মূল ক্রিয়া হিসেবে Past Tense-এ 'Be' verb ব্যবহৃত হয়। Past Tense-এ 'Be' verb-এর দুটি রূপ রয়েছে: was এবং were।\n\nকোথায় কোনটি বসবে?\n• I, He, She, It এবং যেকোনো একটি নাম (Singular)-এর সাথে: was বসে (I was = আমি ছিলাম, He was = সে ছিল)\n• We, You, They এবং একের বেশি নাম (Plural)-এর সাথে: were বসে (We were = আমরা ছিলাম, You were = তুমি ছিলে বা তোমরা ছিলে)",
+        formula: "Subject + was / were + Noun / Adjective"
+      },
+      {
+        heading: "১. Affirmative (হ্যাঁ-বোধক বাক্য)",
+        content: "অতীতের কোনো পরিচয় বা অবস্থা বোঝাতে Subject-এর পরে was বা were বসে।",
+        examples: [
+          { en: "I was a student.", bn: "আমি একজন ছাত্র ছিলাম।" },
+          { en: "You were kind.", bn: "তুমি দয়ালু ছিলে।" },
+          { en: "He was strong.", bn: "সে বলবান ছিল।" },
+          { en: "They were honest.", bn: "তারা সৎ ছিল।" },
+          { en: "He was in the room.", bn: "সে ঘরে ছিল।" }
+        ]
+      },
+      {
+        heading: "২. Negative (না-বোধক বাক্য)",
+        content: "না-বোধক বাক্য করতে হলে was বা were-এর ঠিক পরে 'not' বসাতে হয়।",
+        examples: [
+          { en: "I was not a student.", bn: "আমি ছাত্র ছিলাম না।" },
+          { en: "You were not kind.", bn: "তুমি দয়ালু ছিলে না।" },
+          { en: "He was not strong.", bn: "সে বলবান ছিল না।" },
+          { en: "They were not honest.", bn: "তারা সৎ ছিল না।" }
+        ]
+      },
+      {
+        heading: "৩. Interrogative (প্রশ্নবোধক বাক্য)",
+        content: "প্রশ্নবোধক বাক্য করতে হলে was বা were-কে বাক্যের সবার শুরুতে (Subject-এর আগে) নিয়ে আসতে হয়।",
+        examples: [
+          { en: "Was I a student?", bn: "আমি কি ছাত্র ছিলাম?" },
+          { en: "Were you kind?", bn: "তুমি কি দয়ালু ছিলে?" },
+          { en: "Was he strong?", bn: "সে কি বলবান ছিল?" },
+          { en: "Was Bimal my friend?", bn: "বিমল কি আমার বন্ধু ছিল?" }
+        ]
+      },
+      {
+        heading: "৪. Negative-Interrogative (না-প্রশ্নবোধক বাক্য)",
+        content: "এক্ষেত্রে was বা were বাক্যের শুরুতে বসে। আগের মতোই Pronoun-এর পরে এবং Noun-এর পূর্বে 'not' বসে।",
+        examples: [
+          { en: "Was I not a student?", bn: "আমি কি ছাত্র ছিলাম না? (Pronoun-এর পরে not)" },
+          { en: "Were you not kind?", bn: "তুমি কি দয়ালু ছিলে না?" },
+          { en: "Was he not a poet?", bn: "তিনি কি কবি ছিলেন না?" },
+          { en: "Was not Biren strong?", bn: "বীরেন কি বলবান ছিল না? (Noun-এর পূর্বে not)" }
+        ]
       }
     ]
   },
@@ -498,18 +716,108 @@ const TENSE_CHAPTERS = [
     title: "Future tense এ 'Be' verb এর ব্যবহার",
     sections: [
       {
-        heading: "অধ্যায় ২১: Future tense এ 'Be' verb এর ব্যবহার",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Future Tense-এ 'Be' Verb কী?",
+        content: "ভবিষ্যৎ কালে কেউ কিছু 'হবে' বা কোথাও 'থাকবে' বোঝাতে Future Tense-এ 'Be' verb ব্যবহৃত হয়। Future Tense-এ 'Be' verb-এর রূপ দুটি: shall be এবং will be।\n\nকোথায় কোনটি বসবে?\n• প্রথাগত নিয়মে First Person (I, We)-এর সাথে 'shall be' এবং বাকি সব ক্ষেত্রে (You, He, She, It, They) 'will be' বসে।\n• তবে আধুনিক ইংরেজিতে সব Subject-এর সাথেই নির্দ্বিধায় 'will be' ব্যবহার করা হয়।",
+        formula: "Subject + shall be / will be + Noun / Adjective"
+      },
+      {
+        heading: "১. Affirmative (হ্যাঁ-বোধক বাক্য)",
+        content: "ভবিষ্যতের কোনো পরিচয় বা অবস্থা বোঝাতে Subject-এর পরে shall be বা will be বসে।",
+        examples: [
+          { en: "I shall be a doctor.", bn: "আমি একজন ডাক্তার হব।" },
+          { en: "You will be happy.", bn: "তুমি সুখী হবে।" },
+          { en: "He will be strong.", bn: "সে বলবান হবে।" },
+          { en: "They will be honest.", bn: "তারা সৎ হবে।" },
+          { en: "He will be in the room.", bn: "সে ঘরে থাকবে।" }
+        ]
+      },
+      {
+        heading: "২. Negative (না-বোধক বাক্য)",
+        content: "না-বোধক বাক্য করতে হলে 'shall' বা 'will'-এর ঠিক পরে 'not' বসাতে হয় (অর্থাৎ shall not be বা will not be)।",
+        examples: [
+          { en: "I shall not be a doctor.", bn: "আমি ডাক্তার হব না।" },
+          { en: "You will not be happy.", bn: "তুমি সুখী হবে না।" },
+          { en: "He will not be strong.", bn: "সে বলবান হবে না।" },
+          { en: "They will not be late.", bn: "তাদের দেরি হবে না।" }
+        ]
+      },
+      {
+        heading: "৩. Interrogative (প্রশ্নবোধক বাক্য)",
+        content: "প্রশ্নবোধক বাক্য করতে হলে শুধু 'Shall' বা 'Will'-কে বাক্যের শুরুতে আনতে হয় এবং 'be' আগের জায়গাতেই (Subject-এর পরে) থাকে।",
+        examples: [
+          { en: "Shall I be a doctor?", bn: "আমি কি ডাক্তার হব?" },
+          { en: "Will you be happy?", bn: "তুমি কি সুখী হবে?" },
+          { en: "Will he be strong?", bn: "সে কি বলবান হবে?" },
+          { en: "Will Bimal be my friend?", bn: "বিমল কি আমার বন্ধু হবে?" }
+        ]
+      },
+      {
+        heading: "৪. Negative-Interrogative (না-প্রশ্নবোধক বাক্য)",
+        content: "এক্ষেত্রে Shall বা Will বাক্যের শুরুতে বসে, তারপর Subject ও 'not' (Noun হলে আগে, Pronoun হলে পরে) এবং সবশেষে 'be' বসে।",
+        examples: [
+          { en: "Shall I not be a doctor?", bn: "আমি কি ডাক্তার হব না? (Pronoun-এর পরে not)" },
+          { en: "Will you not be happy?", bn: "তুমি কি সুখী হবে না?" },
+          { en: "Will he not be present?", bn: "সে কি উপস্থিত থাকবে না?" },
+          { en: "Will not Biren be strong?", bn: "বীরেন কি বলবান হবে না? (Noun-এর পূর্বে not)" }
+        ]
       }
     ]
   },
+
   {
     id: 22,
     title: "Present tense এ 'have' verb এর ব্যবহার",
     sections: [
       {
-        heading: "অধ্যায় ২২: Present tense এ 'have' verb এর ব্যবহার",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Present Tense-এ 'Have' Verb কী?",
+        content: "বর্তমান কালে কারো অধিকারে কোনো কিছু 'আছে' বোঝাতে মূল ক্রিয়া হিসেবে 'have' বা 'has' বসে।\n\nকোথায় have এবং কোথায় has বসবে?\n• I, We, You, They এবং Plural Subject-এর সাথে: have বসে (I have = আমার আছে)।\n• He, She, It এবং যেকোনো একটি নাম (Singular)-এর সাথে: has বসে (He has = তার আছে)।",
+        formula: "Subject + have / has + Noun (যার অধিকারে আছে)"
+      },
+      {
+        heading: "১. Affirmative (হ্যাঁ-বোধক বাক্য)",
+        content: "কারো কোনো কিছু আছে বোঝাতে Subject-এর পরে have বা has বসে।",
+        examples: [
+          { en: "I have a pen.", bn: "আমার একটি কলম আছে।" },
+          { en: "We have a house.", bn: "আমাদের একটি বাড়ি আছে।" },
+          { en: "You have a watch.", bn: "তোমার একটি ঘড়ি আছে।" },
+          { en: "He has a ring.", bn: "তার একটি আংটি আছে।" },
+          { en: "Jadu has a cap.", bn: "যদুর একটি টুপি আছে।" }
+        ]
+      },
+      {
+        heading: "২. Negative (না-বোধক বাক্য — প্রথাগত ও আধুনিক নিয়ম)",
+        content: "না-বোধক বাক্য দুইভাবে করা যায়:\n• প্রথাগত নিয়ম: have বা has-এর পরে 'no' বসে (তখন a/an বসে না)। তবে 'not' বসালে তার পরে a/an বসে। যেমন: I have no pen অথবা I have not a pen।\n• আধুনিক ও সবচেয়ে প্রচলিত নিয়ম: বর্তমানে স্পোকেন ও মডার্ন ইংরেজিতে 'do not have' (don't have) বা 'does not have' (doesn't have) ব্যবহার করা সবচেয়ে বেশি জনপ্রিয়। যেমন: I do not have a pen, He does not have a ring।",
+        examples: [
+          { en: "I have no pen.", bn: "আমার কলম নেই। (প্রথাগত নিয়ম)" },
+          { en: "I do not have a pen.", bn: "আমার একটি কলম নেই। (আধুনিক ও প্রচলিত নিয়ম)" },
+          { en: "He has no ring.", bn: "তার আংটি নেই। (প্রথাগত নিয়ম)" },
+          { en: "He does not have a ring.", bn: "তার একটি আংটি নেই। (আধুনিক নিয়ম)" },
+          { en: "Jadu has not a cap.", bn: "যদুর একটি টুপি নেই।" }
+        ]
+      },
+      {
+        heading: "৩. Interrogative (প্রশ্নবোধক বাক্য)",
+        content: "প্রশ্নবোধক বাক্যও দুইভাবে করা যায়:\n• প্রথাগত নিয়ম: Have বা Has-কে বাক্যের শুরুতে বসিয়ে (যেমন: Have I a pen?)।\n• আধুনিক নিয়ম: বাক্যের শুরুতে Do বা Does বসিয়ে মূল Verb হিসেবে 'have' রাখা (যেমন: Do you have a watch?, Does he have a ring?)।",
+        examples: [
+          { en: "Have I a pen?", bn: "আমার কি একটি কলম আছে? (প্রথাগত নিয়ম)" },
+          { en: "Do you have a watch?", bn: "তোমার কি একটি ঘড়ি আছে? (আধুনিক নিয়ম)" },
+          { en: "Has he a ring?", bn: "তার কি একটি আংটি আছে? (প্রথাগত নিয়ম)" },
+          { en: "Does Jadu have a cap?", bn: "যদুর কি একটি টুপি আছে? (আধুনিক নিয়ম)" }
+        ]
+      },
+      {
+        heading: "৪. Negative-Interrogative (না-প্রশ্নবোধক বাক্য)",
+        content: "প্রথাগত নিয়মে Have/Has শুরুতে বসে এবং Pronoun-এর পরে 'no/not' আর Noun-এর পূর্বে 'not' বসে। আধুনিক ইংরেজিতে Do/Does শুরুতে এনেও এটি করা যায়।",
+        examples: [
+          { en: "Have I no pen?", bn: "আমার কি কলম নেই? (Pronoun-এর পরে no)" },
+          { en: "Has he not a ring?", bn: "তার কি একটি আংটি নেই?" },
+          { en: "Has not Jadu a cap?", bn: "যদুর কি টুপি নেই? (Noun-এর পূর্বে not)" },
+          { en: "Do they not have an umbrella?", bn: "তাদের কি একটি ছাতা নেই? (আধুনিক নিয়ম)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice): নিজে নিজে ইংরেজি করো",
+        content: "নিচের বাংলা বাক্যগুলো প্রথাগত অথবা আধুনিক—যেকোনো নিয়মে ইংরেজিতে অনুবাদ করো:\n\n১. আমাদের একটি সুন্দর বাগান আছে।\n২. গরুর চারটি পা আছে।\n৩. তার কোনো শত্রু নেই।\n৪. রামের কি দুটি কলম আছে?\n৫. হেনার কি পুতুল নেই?"
       }
     ]
   },
@@ -518,8 +826,52 @@ const TENSE_CHAPTERS = [
     title: "Past tense এ 'have' verb এর ব্যবহার",
     sections: [
       {
-        heading: "অধ্যায় ২৩: Past tense এ 'have' verb এর ব্যবহার",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Past Tense-এ 'Have' Verb কী?",
+        content: "অতীত কালে কারো অধিকারে কোনো কিছু 'ছিল' বোঝাতে মূল ক্রিয়া হিসেবে 'had' বসে। সব Person ও Number-এর ক্ষেত্রেই (I, We, You, He, She, They) শুধু 'had' ব্যবহৃত হয়।",
+        formula: "Subject + had + Noun (যার অধিকারে ছিল)"
+      },
+      {
+        heading: "১. Affirmative (হ্যাঁ-বোধক বাক্য)",
+        content: "অতীতে কারো কোনো কিছু ছিল বোঝাতে Subject-এর পরে 'had' বসে।",
+        examples: [
+          { en: "I had a pen.", bn: "আমার একটি কলম ছিল।" },
+          { en: "We had a house.", bn: "আমাদের একটি বাড়ি ছিল।" },
+          { en: "He had a ring.", bn: "তার একটি আংটি ছিল।" },
+          { en: "They had a garden.", bn: "তাদের একটি বাগান ছিল।" }
+        ]
+      },
+      {
+        heading: "২. Negative (না-বোধক বাক্য — প্রথাগত ও আধুনিক নিয়ম)",
+        content: "অতীতের না-বোধক বাক্যও দুইভাবে করা যায়:\n• প্রথাগত নিয়ম: 'had'-এর পরে 'no' বা 'not a' বসিয়ে (যেমন: I had no pen)।\n• আধুনিক ও প্রচলিত নিয়ম: বর্তমানে 'did not have' (didn't have) ব্যবহার করাই সবচেয়ে সহজ ও জনপ্রিয় (যেমন: I did not have a pen)।",
+        examples: [
+          { en: "I had no pen.", bn: "আমার কলম ছিল না। (প্রথাগত নিয়ম)" },
+          { en: "I did not have a pen.", bn: "আমার একটি কলম ছিল না। (আধুনিক নিয়ম)" },
+          { en: "He had no ring.", bn: "তার আংটি ছিল না। (প্রথাগত নিয়ম)" },
+          { en: "He did not have a ring.", bn: "তার একটি আংটি ছিল না। (আধুনিক নিয়ম)" }
+        ]
+      },
+      {
+        heading: "৩. Interrogative (প্রশ্নবোধক বাক্য)",
+        content: "প্রথাগত নিয়মে 'Had' বাক্যের শুরুতে বসে, আর আধুনিক নিয়মে বাক্যের শুরুতে 'Did' বসে এবং মূল Verb হিসেবে 'have' থাকে।",
+        examples: [
+          { en: "Had I a pen?", bn: "আমার কি একটি কলম ছিল? (প্রথাগত নিয়ম)" },
+          { en: "Did you have a watch?", bn: "তোমার কি একটি ঘড়ি ছিল? (আধুনিক নিয়ম)" },
+          { en: "Had Jadu a cap?", bn: "যদুর কি একটি টুপি ছিল? (প্রথাগত নিয়ম)" },
+          { en: "Did Jadu have a cap?", bn: "যদুর কি একটি টুপি ছিল? (আধুনিক নিয়ম)" }
+        ]
+      },
+      {
+        heading: "৪. Negative-Interrogative (না-প্রশ্নবোধক বাক্য)",
+        content: "প্রথাগত নিয়মে Had শুরুতে বসে এবং Pronoun-এর পরে no/not ও Noun-এর পূর্বে not বসে। আধুনিক নিয়মে Did শুরুতে এনেও করা যায়।",
+        examples: [
+          { en: "Had I no pen?", bn: "আমার কি কলম ছিল না? (Pronoun-এর পরে no)" },
+          { en: "Had not Jadu a cap?", bn: "যদুর কি টুপি ছিল না? (Noun-এর পূর্বে not)" },
+          { en: "Did they not have a horse?", bn: "তাদের কি একটি ঘোড়া ছিল না? (আধুনিক নিয়ম)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice): নিজে নিজে ইংরেজি করো",
+        content: "নিচের বাংলা বাক্যগুলো ইংরেজিতে অনুবাদ করো:\n\n১. আমার একটি লাল সাইকেল ছিল।\n২. তাদের কোনো টাকা ছিল না।\n৩. তোমার কি একটি ঘড়ি ছিল?\n৪. রামের কি বই ছিল না?\n৫. আমাদের গ্রামে একটি পুকুর ছিল।"
       }
     ]
   },
@@ -528,38 +880,239 @@ const TENSE_CHAPTERS = [
     title: "Future tense এ 'have' verb এর ব্যবহার",
     sections: [
       {
-        heading: "অধ্যায় ২৪: Future tense এ 'have' verb এর ব্যবহার",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Future Tense-এ 'Have' Verb কী?",
+        content: "ভবিষ্যৎ কালে কারো অধিকারে কোনো কিছু 'থাকবে' বোঝাতে 'shall have' বা 'will have' বসে।\n\n• প্রথাগত নিয়মে First Person (I, We)-এর সাথে 'shall have' এবং বাকি সব ক্ষেত্রে 'will have' বসে।\n• তবে আধুনিক ইংরেজিতে সব Subject-এর সাথেই নির্দ্বিধায় 'will have' ব্যবহার করা হয়।",
+        formula: "Subject + shall have / will have + Noun (যার অধিকারে থাকবে)"
+      },
+      {
+        heading: "১. Affirmative (হ্যাঁ-বোধক বাক্য)",
+        content: "ভবিষ্যতে কারো কোনো কিছু থাকবে বোঝাতে Subject-এর পরে shall have বা will have বসে।",
+        examples: [
+          { en: "I shall have a car.", bn: "আমার একটি গাড়ি থাকবে। (প্রথাগত নিয়ম)" },
+          { en: "I will have a car.", bn: "আমার একটি গাড়ি থাকবে। (আধুনিক নিয়ম)" },
+          { en: "You will have a nice house.", bn: "তোমার একটি সুন্দর বাড়ি থাকবে।" },
+          { en: "He will have a lot of money.", bn: "তার অনেক টাকা থাকবে।" }
+        ]
+      },
+      {
+        heading: "২. Negative (না-বোধক বাক্য)",
+        content: "না-বোধক বাক্য করতে হলে 'shall' বা 'will'-এর ঠিক পরে 'not' বসাতে হয় (অর্থাৎ shall not have বা will not have)।",
+        examples: [
+          { en: "I shall not have time tomorrow.", bn: "আগামীকাল আমার সময় থাকবে না।" },
+          { en: "He will not have any problem.", bn: "তার কোনো সমস্যা থাকবে না।" },
+          { en: "They will not have a house.", bn: "তাদের কোনো বাড়ি থাকবে না।" }
+        ]
+      },
+      {
+        heading: "৩. Interrogative (প্রশ্নবোধক বাক্য)",
+        content: "প্রশ্নবোধক বাক্য করতে হলে শুধু 'Shall' বা 'Will'-কে বাক্যের শুরুতে আনতে হয় এবং 'have' Subject-এর পরেই থাকে।",
+        examples: [
+          { en: "Shall I have a chance?", bn: "আমার কি একটি সুযোগ থাকবে?" },
+          { en: "Will you have time tomorrow?", bn: "আগামীকাল কি তোমার সময় থাকবে?" },
+          { en: "Will he have a laptop?", bn: "তার কি একটি ল্যাপটপ থাকবে?" }
+        ]
+      },
+      {
+        heading: "৪. Negative-Interrogative (না-প্রশ্নবোধক বাক্য)",
+        content: "এক্ষেত্রে Shall বা Will বাক্যের শুরুতে বসে, তারপর Subject ও 'not' (Pronoun হলে পরে, Noun হলে আগে) এবং এরপর 'have' বসে।",
+        examples: [
+          { en: "Will you not have time?", bn: "তোমার কি সময় থাকবে না? (Pronoun-এর পরে not)" },
+          { en: "Will not Rahim have a job?", bn: "রহিমের কি একটি চাকরি থাকবে না? (Noun-এর পূর্বে not)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice): নিজে নিজে ইংরেজি করো",
+        content: "নিচের বাংলা বাক্যগুলো ইংরেজিতে অনুবাদ করো:\n\n১. আমার একটি কম্পিউটার থাকবে।\n২. তার কোনো দুঃখ থাকবে না।\n৩. আগামীকাল কি তোমাদের ছুটি থাকবে?\n৪. করিমের কি একটি বাগান থাকবে না?\n৫. আমাদের একটি নতুন স্কুল থাকবে।"
       }
     ]
   },
+
   {
     id: 25,
     title: "Sequence of tense",
     sections: [
       {
-        heading: "অধ্যায় ২৫: Sequence of tense",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Sequence of Tense কী? (সহজ ভাষায়)",
+        content: "Sequence কথার অর্থ হলো 'পর্যায়ক্রম' বা 'ধারাবাহিকতা'। যখন দুটি ছোট বাক্য একসাথে যুক্ত হয়ে একটি বড় বাক্য তৈরি করে, তখন প্রথম অংশের Tense অনুযায়ী দ্বিতীয় অংশের Tense কীভাবে বসবে—তার নিয়মকেই Sequence of Tense বলে।\n\nশুরুতেই দুটি সহজ শব্দ জেনে নাও:\n১. Principal Clause (প্রধান অংশ): বড় বাক্যের যে অংশটি নিজের অর্থ নিজেই সম্পূর্ণ প্রকাশ করতে পারে। যেমন: 'He said' (সে বলল)।\n২. Subordinate Clause (নির্ভরশীল অংশ): যে অংশটি সম্পূর্ণ অর্থ প্রকাশের জন্য প্রথম অংশের ওপর নির্ভর করে। যেমন: 'that he would go' (যে সে যাবে)।\n\nসহজ কথায়: প্রথম অংশের ক্রিয়ার কালের ওপর ভিত্তি করে দ্বিতীয় অংশের ক্রিয়ার কাল ঠিক করার নিয়মই হলো Sequence of Tense।"
+      },
+      {
+        heading: "নিয়ম ১: প্রথম অংশ Present বা Future Tense হলে",
+        content: "বাক্যের প্রথম অংশ (Principal Clause) যদি Present Tense বা Future Tense-এ থাকে, তবে দ্বিতীয় অংশ (Subordinate Clause) অর্থ অনুযায়ী যেকোনো Tense (Present, Past বা Future) হতে পারে। এতে কোনো বাধা নেই।",
+        formula: "1st Part (Present / Future) + 2nd Part (যেকোনো Tense)",
+        examples: [
+          { en: "He says that he goes home.", bn: "সে বলে যে সে বাড়ি যায়। (Present + Present)" },
+          { en: "He says that he went home.", bn: "সে বলে যে সে বাড়ি গিয়েছিল। (Present + Past)" },
+          { en: "He says that he will go home.", bn: "সে বলে যে সে বাড়ি যাবে। (Present + Future)" },
+          { en: "He will say that Madhu went home.", bn: "সে বলবে যে মধু বাড়ি গিয়েছিল। (Future + Past)" },
+          { en: "He will say that Jadu has done this.", bn: "সে বলবে যে যদু ইহা করেছে। (Future + Present Perfect)" }
+        ]
+      },
+      {
+        heading: "নিয়ম ২: প্রথম অংশ Past Tense হলে (সবচেয়ে গুরুত্বপূর্ণ)",
+        content: "বাক্যের প্রথম অংশ (Principal Clause) যদি Past Tense হয়, তবে বাংলা বাক্যে যা-ই থাকুক না কেন, ইংরেজি করার সময় দ্বিতীয় অংশটিকেও অবশ্যই Past Tense করতে হবে।\n\nকীভাবে পরিবর্তন করবে?\n• দ্বিতীয় অংশে Present Indefinite থাকলে তা Past Indefinite (V2) হবে।\n• Present Continuous থাকলে তা Past Continuous (was/were + ing) হবে।\n• Present Perfect থাকলে তা Past Perfect (had + V3) হবে।\n• Future-এর 'shall/will' থাকলে তা বদলে 'would' হবে।",
+        formula: "1st Part (Past Tense) + 2nd Part (অবশ্যই Past Tense)",
+        examples: [
+          { en: "He said that he did the sum.", bn: "সে বলল যে সে অঙ্কটি করে। (বাংলায় 'করে' থাকলেও ইংরেজিতে Past 'did' হয়েছে)" },
+          { en: "He said that Jadu was eating rice.", bn: "সে বলল যে যদু ভাত খাচ্ছে। (was eating)" },
+          { en: "He said that Bimal had done it.", bn: "সে বলল যে বিমল ইহা করেছে। (had done)" },
+          { en: "He said that Jadu would go there.", bn: "সে বলল যে যদু সেখানে যাবে। (will বদলে would হয়েছে)" }
+        ]
+      },
+      {
+        heading: "ব্যতিক্রম: চিরন্তন সত্য বা অভ্যাস বোঝালে",
+        content: "প্রথম অংশ Past Tense হওয়া সত্ত্বেও দ্বিতীয় অংশটি যদি কোনো চিরন্তন সত্য (Universal Truth) বা প্রতিদিনের অভ্যাস (Habitual Action) বোঝায়, তবে দ্বিতীয় অংশটির কোনো পরিবর্তন হবে না—তা সব সময় Present Indefinite Tense-ই থাকবে। কারণ চিরন্তন সত্য অতীত, বর্তমান ও ভবিষ্যতে সব সময় একই থাকে।",
+        examples: [
+          { en: "He said that the earth is round.", bn: "সে বলল যে পৃথিবী গোল। (চিরন্তন সত্য — তাই 'is' বসেছে, 'was' নয়)" },
+          { en: "He said that his father reads the Geeta everyday.", bn: "সে বলল যে তার বাবা প্রতিদিন গীতা পাঠ করেন। (প্রতিদিনের অভ্যাস — তাই 'reads' বসেছে)" },
+          { en: "Everyone says that honesty is the best policy.", bn: "প্রত্যেকে বলে যে সততাই সর্বোৎকৃষ্ট পন্থা।" }
+        ]
+      },
+      {
+        heading: "নিয়ম ৩: তুলনা (than/as) বা পরিচয় (who/where) বোঝালে",
+        content: "দ্বিতীয় অংশটি যদি তুলনা বোঝাতে 'than' বা 'as' দিয়ে শুরু হয়, অথবা কোনো ব্যক্তি বা জায়গার পরিচয় বোঝাতে 'who' বা 'where' দিয়ে শুরু হয়, তবে প্রথম অংশ Past বা যেকোনো Tense-এ থাকলেও দ্বিতীয় অংশটি অর্থ অনুযায়ী যেকোনো Tense হতে পারে।",
+        examples: [
+          { en: "Grandmother loved me more than mother loves me.", bn: "মা আমাকে যতটুকু ভালোবাসেন, ঠাকুরমা আমাকে তার চেয়ে বেশি ভালোবাসতেন।" },
+          { en: "I know the man who did the work.", bn: "যে লোক কাজটি করেছিল তাকে আমি চিনি।" },
+          { en: "I saw the boy yesterday who will come here.", bn: "যে ছেলেটি এখানে আসবে আমি তাকে গতকাল দেখেছিলাম।" },
+          { en: "I went to the place where Madhu will live.", bn: "মধু যে স্থানে বাস করবে আমি সেখানে গিয়েছিলাম।" }
+        ]
       }
     ]
   },
+
   {
     id: 26,
     title: "Use of tenses in active and passive voice",
     sections: [
       {
-        heading: "অধ্যায় ২৬: Use of tenses in active and passive voice",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Active ও Passive Voice কী এবং পরিবর্তনের সহজ নিয়ম",
+        content: "বাক্যে যখন কর্তা (Subject) নিজে কাজটি করে, তখন তাকে Active Voice বলে (যেমন: আমি ভাত খাই)। আর যখন কাজটিকে গুরুত্ব দিয়ে বলা হয় যে কাজটি করা হয়, তখন তাকে Passive Voice বলে (যেমন: ভাত খাওয়া হয় বা আমার দ্বারা ভাত খাওয়া হয়)।\n\nActive থেকে Passive করার ৫টি সহজ ধাপ:\n১. Active বাক্যের Object-টিকে সবার সামনে Subject বানাতে হবে।\n২. Tense ও নতুন Subject অনুযায়ী সঠিক Auxiliary Verb (am, is, are, was, were, been, being ইত্যাদি) বসাতে হবে।\n৩. মূল Verb-টির সব সময় Past Participle রূপ (V3) বসাতে হবে।\n৪. এরপর একটি 'by' (দ্বারা/কর্তৃক) বসাতে হবে।\n৫. Active বাক্যের Subject-টিকে শেষে Object বানিয়ে বসাতে হবে।\n\nSubject থেকে Object হওয়ার পরিবর্তন:\n• I → me | We → us | You → you\n• He → him | She → her | They → them | It → it (আর কোনো নাম থাকলে নামের পরিবর্তন হয় না)।\n\nখুবই গুরুত্বপূর্ণ টিপস (বাস্তব জীবনে ব্যবহার):\nPassive Voice-এ সব সময় 'by + কর্তা' (কার দ্বারা কাজটি হচ্ছে) উল্লেখ করা জরুরি নয়! কাজটি কে করছে তা যদি অজানা থাকে বা বলার প্রয়োজন না পড়ে, তবে 'by + Object' অংশটি বাদ দিয়েই সুন্দর ও সম্পূর্ণ বাক্য তৈরি করা যায়। যেমন:\n• The moon is seen. (চাঁদ দেখা হয়।)\n• Rice is eaten at 9 PM. (রাত ৯টার দিকে ভাত খাওয়া হয়।)\n• English is spoken all over the world. (সারা বিশ্বে ইংরেজি বলা হয়।)\n\nবিশেষ নোট: মোট ১২টি Tense-এর মধ্যে ৯টি Tense-এর Passive Voice হয়। তিনটি Perfect Continuous Tense (Present, Past ও Future Perfect Continuous)-এর Passive Voice সাধারণত ব্যবহৃত হয় না।",
+        formula: "New Subject (Object) + Auxiliary Verb + Verb (V3) + [by + Agent (ঐচ্ছিক)]"
+      },
+      {
+        heading: "১. Present Indefinite Tense",
+        content: "গঠন: Subject + am / is / are + Verb (V3) + by + Object",
+        examples: [
+          { en: "The child sees the moon.", bn: "শিশুটি চাঁদ দেখে। (Active)" },
+          { en: "The moon is seen by the child.", bn: "শিশুটি কর্তৃক চাঁদ দৃষ্ট হয়। (Passive)" },
+          { en: "Jadu does the sum.", bn: "যদু অঙ্কটি কষে। (Active)" },
+          { en: "The sum is done by Jadu.", bn: "যদু কর্তৃক অঙ্কটি কৃত হয়। (Passive)" }
+        ]
+      },
+      {
+        heading: "২. Present Continuous Tense",
+        content: "গঠন: Subject + am being / is being / are being + Verb (V3) + by + Object",
+        examples: [
+          { en: "He is reading a book.", bn: "সে একটি বই পড়ছে। (Active)" },
+          { en: "A book is being read by him.", bn: "তার দ্বারা একটি বই পঠিত হচ্ছে। (Passive)" },
+          { en: "I am doing the sum.", bn: "আমি অঙ্কটি করছি। (Active)" },
+          { en: "The sum is being done by me.", bn: "আমার দ্বারা অঙ্কটি করা হচ্ছে। (Passive)" }
+        ]
+      },
+      {
+        heading: "৩. Present Perfect Tense",
+        content: "গঠন: Subject + have been / has been + Verb (V3) + by + Object",
+        examples: [
+          { en: "He has bought a pen.", bn: "সে একটি কলম কিনেছে। (Active)" },
+          { en: "A pen has been bought by him.", bn: "তার দ্বারা একটি কলম কেনা হয়েছে। (Passive)" },
+          { en: "He has seen my friend.", bn: "সে আমার বন্ধুকে দেখেছে। (Active)" },
+          { en: "My friend has been seen by him.", bn: "তার দ্বারা আমার বন্ধু দৃষ্ট হয়েছে। (Passive)" }
+        ]
+      },
+      {
+        heading: "৪. Past Indefinite Tense",
+        content: "গঠন: Subject + was / were + Verb (V3) + by + Object",
+        examples: [
+          { en: "He wrote a letter.", bn: "সে একটি চিঠি লিখেছিল। (Active)" },
+          { en: "A letter was written by him.", bn: "তার দ্বারা একটি চিঠি লেখা হয়েছিল। (Passive)" },
+          { en: "Jadu did the work.", bn: "যদু কাজটি করেছিল। (Active)" },
+          { en: "The work was done by Jadu.", bn: "যদু কর্তৃক কাজটি করা হয়েছিল। (Passive)" }
+        ]
+      },
+      {
+        heading: "৫. Past Continuous Tense",
+        content: "গঠন: Subject + was being / were being + Verb (V3) + by + Object",
+        examples: [
+          { en: "Madhu was reading a book.", bn: "মধু বই পড়ছিল। (Active)" },
+          { en: "A book was being read by Madhu.", bn: "মধু কর্তৃক বই পড়া হচ্ছিল। (Passive)" },
+          { en: "Anjali was singing a song.", bn: "অঞ্জলি গান গাইছিল। (Active)" },
+          { en: "A song was being sung by Anjali.", bn: "অঞ্জলি কর্তৃক গান গাওয়া হচ্ছিল। (Passive)" }
+        ]
+      },
+      {
+        heading: "৬. Past Perfect Tense",
+        content: "গঠন: Subject + had been + Verb (V3) + by + Object",
+        examples: [
+          { en: "He had done this work.", bn: "সে এই কাজটি করেছিল। (Active)" },
+          { en: "This work had been done by him.", bn: "তার দ্বারা এই কাজটি করা হয়েছিল। (Passive)" },
+          { en: "Jadu had beaten Madhu.", bn: "যদু মধুকে প্রহার করেছিল। (Active)" },
+          { en: "Madhu had been beaten by Jadu.", bn: "যদু কর্তৃক মধু প্রহৃত হয়েছিল। (Passive)" }
+        ]
+      },
+      {
+        heading: "৭. Future Indefinite Tense",
+        content: "গঠন: Subject + shall be / will be + Verb (V3) + by + Object",
+        examples: [
+          { en: "Munni will do the sum.", bn: "মুন্নি অঙ্কটি করবে। (Active)" },
+          { en: "The sum will be done by Munni.", bn: "মুন্নি কর্তৃক অঙ্কটি করা হবে। (Passive)" },
+          { en: "Titu will catch the ball.", bn: "টিটু বলটি ধরবে। (Active)" },
+          { en: "The ball will be caught by Titu.", bn: "টিটু কর্তৃক বলটি ধরা হবে। (Passive)" }
+        ]
+      },
+      {
+        heading: "৮. Future Continuous Tense",
+        content: "গঠন: Subject + shall be being / will be being + Verb (V3) + by + Object",
+        examples: [
+          { en: "Grandmother will be reading the Geeta in the morning.", bn: "ঠাকুরমা সকালে গীতা পড়তে থাকবেন। (Active)" },
+          { en: "The Geeta will be being read by grandmother in the morning.", bn: "ঠাকুরমা কর্তৃক সকালে গীতা পঠিত হতে থাকবে। (Passive)" }
+        ]
+      },
+      {
+        heading: "৯. Future Perfect Tense",
+        content: "গঠন: Subject + shall have been / will have been + Verb (V3) + by + Object",
+        examples: [
+          { en: "I shall have done the sums before father comes.", bn: "বাবা আসার আগে আমি অঙ্কগুলো করে ফেলব। (Active)" },
+          { en: "The sums will have been done by me before father comes.", bn: "বাবা আসার আগে আমার দ্বারা অঙ্কগুলো করা হয়ে থাকবে। (Passive)" }
+        ]
       }
     ]
   },
+
   {
     id: 27,
-    title: "Conjunction of verb",
+    title: "Conjugation of verb",
     sections: [
       {
-        heading: "অধ্যায় ২৭: Conjunction of verb",
-        content: "বইয়ের লেখা এখানে যুক্ত করা হবে।"
+        heading: "Conjugation of Verb কী?",
+        content: "সময় বা কাল (Tense), Person ও Number ভেদে মূল Verb-এর রূপ পরিবর্তনের নিয়মকেই Conjugation of Verb (বা ক্রিয়ারূপ) বলে।\n\nVerb-এর এই রূপ পরিবর্তনের নিয়ম অনুযায়ী ইংরেজিতে Verb-কে প্রধানত দুই ভাগে ভাগ করা হয়েছে:\n১. Strong Verb (বা Irregular Verb)\n২. Weak Verb (বা Regular ও কিছু বিশেষ Verb)"
+      },
+      {
+        heading: "১. Strong Verb কী ও কীভাবে চিনবে?",
+        content: "যেসব Verb-এর ভেতরের Vowel (a, e, i, o, u) পরিবর্তন করে Past Tense গঠন করা হয় এবং Past Participle করার সময় শেষে 'n', 'en' বা 'ne' যোগ হয় (অথবা ভেতরের Vowel বদলায়), তাদেরকে Strong Verb বলে।\n\n• যেমন: Sing (গান গাওয়া) → Sang → Sung (ভেতরের Vowel বদলেছে)\n• Drive (চালানো) → Drove → Driven (ভেতরের Vowel বদলেছে ও শেষে 'en' যুক্ত হয়েছে)\n• Come (আসা) → Came → Come",
+        formula: "ভেতরের Vowel বদলায় / শেষে n বা en যুক্ত হয় = Strong Verb"
+      },
+      {
+        heading: "২. Weak Verb কী ও কীভাবে চিনবে?",
+        content: "যেসব Verb-এর শেষে সাধারণত 'd', 'ed' বা 't' যোগ করে Past Tense এবং Past Participle গঠন করা হয়, তাদেরকে Weak Verb বলে।\n\nWeak Verb গঠনের ৪টি সহজ নিয়ম নিচে দেখে নাও:\n\nক) শেষে d, ed বা t যোগ করে:\n• Move → Moved → Moved ('d' যোগ হয়েছে)\n• Kill → Killed → Killed ('ed' যোগ হয়েছে)\n• Learn → Learnt → Learnt ('t' যোগ হয়েছে)\n\nখ) ভেতরের Vowel বদলে শেষে d বা t যোগ করে:\n• Teach → Taught → Taught\n• Bring → Brought → Brought\n\nগ) ভেতরের একটি Vowel বাদ দিয়ে (বা সাথে 't' যোগ করে):\n• Feed → Fed → Fed (একটি 'e' বাদ গেছে)\n• Meet → Met → Met (একটি 'e' বাদ গেছে)\n• Sleep → Slept → Slept (একটি 'e' বাদ গিয়ে শেষে 't' যুক্ত হয়েছে)\n\nঘ) তিনটি রূপই এক থাকে (যেসব Verb-এর শেষে 't' বা 'd' থাকে):\n• Cut → Cut → Cut\n• Put → Put → Put\n• Spread → Spread → Spread",
+        formula: "শেষে d / ed / t যোগ হয় বা তিনটি রূপই এক থাকে = Weak Verb"
+      },
+      {
+        heading: "সব রকম মিলিয়ে ১২টি গুরুত্বপূর্ণ উদাহরণ (V1 — V2 — V3)",
+        content: "নিচে Strong ও Weak Verb-এর সব নিয়ম মিলিয়ে ১২টি গুরুত্বপূর্ণ উদাহরণ দেওয়া হলো (Present — Past — Past Participle)। প্রতিটি লাইনে ক্লিক করে উচ্চারণ শুনে নাও।\n\nবিশেষ টিপস: এই অ্যাপের মূল মেনুর 'Verb List' সেকশনে এরকম শত শত Verb-এর ৫টি রূপ ও বাংলা উচ্চারণসহ পূর্ণাঙ্গ তালিকা দেওয়া আছে!",
+        examples: [
+          { en: "Arise — Arose — Arisen", bn: "ওঠা (Strong Verb)" },
+          { en: "Awake — Awoke — Awoke", bn: "জেগে ওঠা (Strong Verb)" },
+          { en: "Come — Came — Come", bn: "আসা (Strong Verb)" },
+          { en: "Drive — Drove — Driven", bn: "চালানো (Strong Verb)" },
+          { en: "Sing — Sang — Sung", bn: "গান গাওয়া (Strong Verb)" },
+          { en: "Move — Moved — Moved", bn: "নড়া বা সরানো (Weak Verb - 'd' যোগ)" },
+          { en: "Bathe — Bathed — Bathed", bn: "স্নান করা (Weak Verb - 'd' যোগ)" },
+          { en: "Kill — Killed — Killed", bn: "হত্যা করা (Weak Verb - 'ed' যোগ)" },
+          { en: "Learn — Learnt — Learnt", bn: "শেখা (Weak Verb - 't' যোগ)" },
+          { en: "Teach — Taught — Taught", bn: "শিক্ষা দেওয়া (Weak Verb - Vowel বদলে 't')" },
+          { en: "Sleep — Slept — Slept", bn: "ঘুমানো (Weak Verb - Vowel কমে 't')" },
+          { en: "Cut — Cut — Cut", bn: "কাটা (Weak Verb - তিনটি রূপই এক)" }
+        ]
       }
     ]
   }
