@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spoken English — Daily Structures</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="spoken.css" />
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-area">
+        <button id="backBtn" class="icon-btn" aria-label="Go Back">🔙</button>
+        <div>
+          <h1 id="headerTitle">Spoken English</h1>
+          <p id="headerSub" class="subtitle">Daily Rules &amp; Sentence Structures</p>
+        </div>
+      </div>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark Mode">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Index View -->
+    <section id="indexView">
+      <div class="progress-banner">
+        <span id="readProgressText">Completed: 0 / 10 Lessons</span>
+        <span class="badge-pill">Spoken Guide</span>
+      </div>
+
+      <div class="spoken-intro-card">
+        <span class="intro-badge">🗣️ ইংরেজিতে কথা বলার সহজ কৌশল</span>
+        <p>দৈনন্দিন জীবনে অনর্গল ইংরেজিতে কথা বলার জন্য প্রয়োজনীয় ছোট ছোট স্ট্রাকচার ও নিয়মগুলো নিচে ধাপে ধাপে সাজানো হয়েছে।</p>
+      </div>
+
+      <div id="lessonList" class="lesson-list"></div>
+    </section>
+
+    <!-- Reader View -->
+    <section id="lessonView" style="display: none;">
+      <article id="lessonContent" class="lesson-box"></article>
+
+      <div class="lesson-nav-bar">
+        <button id="prevLessonBtn" class="nav-pill-btn">← Previous</button>
+        <button id="markReadBtn" class="mark-read-btn">✓ Mark as Read</button>
+        <button id="nextLessonBtn" class="nav-pill-btn">Next →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="spoken-data.js"></script>
+  <script src="spoken.js"></script>
+</body>
+</html>
