@@ -108,6 +108,29 @@ function openLesson(index) {
         `;
       }
 
+      if (sec.practices && sec.practices.length > 0) {
+        extraHtml += `
+          <div class="practice-list">
+            ${sec.practices
+              .map(
+                (pr, i) => `
+              <div class="practice-item" data-practice-en="${pr.en}">
+                <div class="practice-top">
+                  <span class="practice-bn">${i + 1}. ${pr.bn}</span>
+                  <span class="practice-hint">👁️ উত্তর দেখুন</span>
+                </div>
+                <div class="practice-answer">
+                  <span class="practice-en">${pr.en}</span>
+                  <span class="speak-mini">🔊</span>
+                </div>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+        `;
+      }
+
       return `
         <div class="lesson-section">
           <h3>${sec.heading}</h3>
@@ -158,8 +181,23 @@ lessonListEl.addEventListener('click', e => {
   openLesson(Number(card.dataset.index));
 });
 
-// Example Audio Click
+// Example Audio & Practice Reveal Click
 lessonContentEl.addEventListener('click', e => {
+  const practiceItem = e.target.closest('.practice-item');
+  if (practiceItem) {
+    
+    if (!practiceItem.classList.contains('revealed')) {
+      practiceItem.classList.add('revealed');
+      practiceItem.querySelector('.practice-hint').textContent = '✅ উত্তর';
+      return;
+    }
+    
+    if (e.target.closest('.speak-mini') || e.target.closest('.practice-answer')) {
+      speakText(practiceItem.dataset.practiceEn);
+    }
+    return;
+  }
+
   const speakItem = e.target.closest('[data-speak]');
   if (speakItem) {
     speakText(speakItem.dataset.speak);
