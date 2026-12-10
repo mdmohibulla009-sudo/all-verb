@@ -1,0 +1,19 @@
+{
+  "name": "English Master — Verbs, Grammar & Spoken",
+  "short_name": "English Master",
+  "description": "Learn English Verb Forms, Basics Grammar, All Tenses, and Spoken English offline with Bengali pronunciation and audio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8e6df",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

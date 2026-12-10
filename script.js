@@ -58,7 +58,15 @@ document.querySelector('#shareAppBtn').addEventListener('click', () => {
 });
 
 document.querySelector('#aboutAppBtn').addEventListener('click', () => {
-  alert('Verb Forms Master v1.0\nLearn 5 forms of English verbs with Bengali meaning & offline audio.');
+  alert(
+    'English Master v1.0\n\n' +
+    'Your Complete Offline English Learning Companion:\n' +
+    '• 5 Forms of English Verbs with Bengali Pronunciation\n' +
+    '• Basics Grammar (14 Foundation Topics)\n' +
+    '• Master of Tense (27 Easy Chapters)\n' +
+    '• Spoken English (36 Daily Rules, Practices & Stories)\n' +
+    '• 100% Offline Audio & Eye-Comfort Dark Mode'
+  );
   closeDrawer();
 });
 
@@ -107,3 +115,38 @@ function updateDashboardCounts() {
 // Initialize Home Page
 renderVerbOfTheDay();
 updateDashboardCounts();
+
+// =========================================================
+// Register Service Worker & Handle App Install Button
+// =========================================================
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch((err) => {
+      console.log('Service Worker registration failed:', err);
+    });
+  });
+}
+
+let deferredPrompt;
+const installBtn = document.querySelector('#installBtn');
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  if (installBtn) {
+    installBtn.style.display = 'inline-flex';
+    installBtn.style.alignItems = 'center';
+  }
+});
+
+if (installBtn) {
+  installBtn.addEventListener('click', async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    if (outcome === 'accepted') {
+      installBtn.style.display = 'none';
+    }
+    deferredPrompt = null;
+  });
+}

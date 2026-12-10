@@ -1127,4 +1127,255 @@ const SPOKEN_LESSONS = [
     ]
   },
 
+  {
+    id: 30,
+    titleEn: "Imperative Sentences",
+    titleBn: "আদেশ, অনুরোধ, উপদেশ ও নিষেধ বোঝাতে",
+    sections: [
+      {
+        heading: "১. Imperative Sentence কী? (Subject ছাড়াই বাক্য!)",
+        content: "দৈনন্দিন কথা বলায় আমরা প্রতিদিন কাউকে না কাউকে কোনো কাজ করতে বলি, অনুরোধ করি, উপদেশ দিই বা নিষেধ করি। যেমন: 'এখানে এসো', 'দরজাটি বন্ধ করো', 'মিথ্যা বলো না'। এই ধরনের বাক্যগুলোকে Imperative Sentence বলে।\n\nসবচেয়ে মজার গ্রামার নিয়ম:\n• এই বাক্যগুলোতে সামনে কোনো Subject (I, You, He) বসে না—বাক্য শুরুই হয় সরাসরি মূল Verb (V1) দিয়ে!\n• যেমন: Come here. (এখানে এসো — এখানে 'You' উহ্য থাকে।)"
+      },
+      {
+        heading: "২. চারটি সহজ গঠন ও উদাহরণ",
+        content: "১. সাধারণ আদেশ বা কাজ করতে বলা:\n• গঠন: Verb (V1) + Object\nযেমন: Open the door. (দরজাটি খোলো।) / Speak slowly. (ধীরে কথা বলো।)\n\n২. ভদ্রভাবে অনুরোধ করতে (শুরুতে বা শেষে Please / Kindly):\n• গঠন: Please + Verb (V1) + Object\nযেমন: Please give me a glass of water. (দয়া করে আমাকে এক গ্লাস জল দাও।)\n\n৩. নিষেধ করতে (Don't বা Never দিয়ে শুরু):\n• সাধারণ নিষেধ: Don't + Verb (V1)\nযেমন: Don't waste your time. (তোমার সময় নষ্ট কোরো না।)\n• চিরতরে নিষেধ: Never + Verb (V1)\nযেমন: Never tell a lie. (কখনো মিথ্যা বলো না।)\n\n৪. উপদেশ দিতে (Always দিয়ে শুরু):\n• গঠন: Always + Verb (V1)\nযেমন: Always speak the truth. (সর্বদা সত্য কথা বলো।)\n\nউদাহরণগুলো অনুশীলন করুন:",
+        formula: "আদেশ: V1 + Obj | অনুরোধ: Please + V1 | নিষেধ: Don't / Never + V1",
+        examples: [
+          { en: "Sit down and listen to me.", bn: "বসো এবং আমার কথা শোনো। (সরাসরি V1 দিয়ে শুরু)" },
+          { en: "Please help me carry this box.", bn: "দয়া করে এই বাক্সটি বইতে আমাকে সাহায্য করো। (অনুরোধ)" },
+          { en: "Don't touch my phone.", bn: "আমার ফোন স্পর্শ কোরো না। (নিষেধ — Don't)" },
+          { en: "Don't be late tomorrow.", bn: "আগামীকাল দেরি কোরো না। (হওয়া বোঝাতে Don't be)" },
+          { en: "Never give up hope.", bn: "কখনো আশা ছেড়ো না। (Never)" },
+          { en: "Always respect your teachers.", bn: "সর্বদা তোমার শিক্ষকদের সম্মান করো। (Always)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice)",
+        content: "নিজে নিজে ইংরেজিতে বলার চেষ্টা করুন:",
+        practices: [
+          { bn: "জানালাটি বন্ধ করো।", en: "Close the window." },
+          { bn: "দয়া করে এখানে বসুন।", en: "Please sit here." },
+          { bn: "গোলমাল কোরো না।", en: "Don't make a noise." },
+          { bn: "কখনো গরিবদের অবহেলা কোরো না।", en: "Never neglect the poor." },
+          { bn: "সর্বদা বড়দের কথা মান্য করো।", en: "Always obey your elders." },
+          { bn: "চিন্তা কোরো না, সব ঠিক হয়ে যাবে।", en: "Don't worry, everything will be fine." }
+        ]
+      }
+    ]
+  },
+  {
+    id: 31,
+    titleEn: "Daily Polite Phrases",
+    titleBn: "দৈনন্দিন কথা বলার স্মার্ট ও ভদ্র বাক্যাংশ",
+    sections: [
+      {
+        heading: "স্মার্টভাবে ইংরেজি বলার জরুরি বাক্যাংশগুলো",
+        content: "ইংরেজিতে সুন্দরভাবে কথা বলতে হলে শুধু বড় বাক্য নয়, পরিস্থিতির সাথে মানানসই কিছু ছোট্ট ভদ্র বাক্যাংশ (Phrases) জানা খুব জরুরি। নিচে সবচেয়ে প্রয়োজনীয় বাক্যাংশগুলো দেখে নাও:\n\n১. কারো দৃষ্টি আকর্ষণ করতে বা ক্ষমা চাইতে:\n• Excuse me! (শুনুন! / মাফ করবেন — কারো মনোযোগ আকর্ষণ করতে বা ভিড়ের মধ্যে পথ চাইতে এটি বসে।)\n• I'm sorry / I beg your pardon. (আমি দুঃখিত / মাফ করবেন — কোনো ভুল হলে।)\n• Never mind / No problem. (কিছু মনে কোরো না / কোনো সমস্যা নেই — কেউ সরি বললে উত্তরে এটি বলতে হয়।)\n\n২. কারো সাথে দেখা হলে বা বিদায় নিলে:\n• Nice to meet you. (আপনার সাথে দেখা হয়ে খুব ভালো লাগল।)\n• How's everything going? (সবকিছু কেমন চলছে?)\n• Take care! / See you soon! (নিজের যত্ন নিও! / শীঘ্রই আবার দেখা হবে!)\n\n৩. প্রশংসা করতে বা উৎসাহ দিতে:\n• Well done! / Keep it up! (সাবাস! দারুণ করেছ! / চালিয়ে যাও!)\n• That sounds great! (দারুণ তো! / শুনে খুব ভালো লাগল!)\n• By the way... (যাইহোক... — কথার প্রসঙ্গ বদলাতে এটি বসে।)\n\nউদাহরণগুলো অনুশীলন করুন:",
+        examples: [
+          { en: "Excuse me, could you tell me the way to the station?", bn: "শুনুন, স্টেশনে যাওয়ার রাস্তাটা একটু বলতে পারবেন?" },
+          { en: "I'm really sorry for being late.", bn: "দেরি হওয়ার জন্য আমি সত্যিই খুব দুঃখিত।" },
+          { en: "Never mind, it happens sometimes.", bn: "কিছু মনে কোরো না, মাঝে মাঝে এমন হয়।" },
+          { en: "Nice to meet you! How have you been?", bn: "আপনার সাথে দেখা হয়ে ভালো লাগল! কেমন আছেন?" },
+          { en: "You passed the exam? That sounds great!", bn: "তুমি পরীক্ষায় পাস করেছ? দারুণ তো!" },
+          { en: "It's getting late. Take care and see you soon!", bn: "দেরি হয়ে যাচ্ছে। ভালো থেকো এবং শীঘ্রই দেখা হবে!" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice)",
+        content: "পরিস্থিতি অনুযায়ী নিজে নিজে ইংরেজিতে বলার চেষ্টা করুন:",
+        practices: [
+          { bn: "শুনুন, এখন কয়টা বাজে?", en: "Excuse me, what time is it now?" },
+          { bn: "আপনার সাথে দেখা হয়ে খুব ভালো লাগল।", en: "Nice to meet you." },
+          { bn: "কিছু মনে কোরো না, আমি সামলে নেব।", en: "Never mind, I'll manage." },
+          { bn: "সাবাস! তুমি দারুণ কাজ করেছ।", en: "Well done! You did a great job." },
+          { bn: "নিজের যত্ন নিও, আগামীকাল দেখা হবে।", en: "Take care, see you tomorrow." },
+          { bn: "যাইহোক, তুমি এখন কোথায় যাচ্ছ?", en: "By the way, where are you going now?" }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: 32,
+    titleEn: "Smart Prepositional Phrases",
+    titleBn: "কাছে, কারণে, সামনে, পেছনে ইত্যাদি বলার কৌশল",
+    sections: [
+      {
+        heading: "১. সহজ নিয়ম ও ১৬টি প্রয়োজনীয় শব্দ",
+        content: "দৈনন্দিন কথা বলায় আমরা প্রায়ই বলি—'কাছে', 'পাশে', 'সামনে', 'পেছনে', 'কারণে' বা 'ছাড়া'। নিচের ১৬টি শব্দ বা বাক্যাংশ যেকোনো ব্যক্তি, বস্তু, জায়গার নাম (Noun) অথবা যেকোনো Pronoun (me, you, him, her, us, them)-এর ঠিক আগে বসিয়ে তুমি হাজার হাজার বাক্য তৈরি করতে পারবে:\n\n১. Near = কাছে / নিকটে\n২. By = পাশে (অথবা দ্বারা)\n৩. With = সাথে / সঙ্গে\n৪. Without = ছাড়া / ব্যতীত\n৫. For = জন্য\n৬. To = দিকে / কাছে / প্রতি\n৭. About = সম্পর্কে / বিষয়ে\n৮. In = মধ্যে / ভেতরে\n৯. Above = ওপরে (স্পর্শ না করে উঁচুতে)\n১০. Below = নিচে\n১১. In front of = সামনে\n১২. Behind = পেছনে (নোট: 'in front of'-এর বিপরীতে 'behind' ব্যবহার করাই সঠিক ও স্মার্ট নিয়ম)\n১৩. Before = আগে / পূর্বে\n১৪. After = পরে\n১৫. Because of = কারণে / জন্য\n১৬. Instead of = পরিবর্তে / বদলে\n\nউদাহরণগুলো অনুশীলন করুন (বিভিন্ন ব্যক্তি ও বস্তুর সাথে ব্যবহার দেখুন):",
+        formula: "Preposition + যেকোনো Noun (ব্যক্তি/বস্তু/স্থান) অথবা Pronoun (me/you/him/them)",
+        examples: [
+          { en: "Come and sit near me.", bn: "এসো এবং আমার কাছে বসো। (Near = কাছে)" },
+          { en: "There is a market near my house.", bn: "আমার বাড়ির কাছে একটি বাজার আছে। (Near = কাছে)" },
+          { en: "We can't live without water.", bn: "আমরা জল ছাড়া বাঁচতে পারি না। (Without = ছাড়া)" },
+          { en: "He is standing in front of the gate.", bn: "সে গেটটির সামনে দাঁড়িয়ে আছে। (In front of = সামনে)" },
+          { en: "Someone is hiding behind the tree.", bn: "কেউ গাছটির পেছনে লুকিয়ে আছে। (Behind = পেছনে)" },
+          { en: "The match was cancelled because of rain.", bn: "বৃষ্টির কারণে খেলাটি বাতিল হয়েছিল। (Because of = কারণে)" },
+          { en: "She is always by her friends in hard times.", bn: "কঠিন সময়ে সে সব সময় তার বন্ধুদের পাশে থাকে। (By = পাশে)" },
+          { en: "Give me coffee instead of tea.", bn: "আমাকে চায়ের পরিবর্তে কফি দাও। (Instead of = পরিবর্তে)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice)",
+        content: "নিজে নিজে ইংরেজিতে বলার চেষ্টা করুন:",
+        practices: [
+          { bn: "নদীর পাশে বসো। (By)", en: "Sit by the river." },
+          { bn: "তুমি কি আমার সাথে যাবে? (With)", en: "Will you go with me?" },
+          { bn: "মোবাইল ছাড়া আমি থাকতে পারি না। (Without)", en: "I can't live without a mobile." },
+          { bn: "আমাদের স্কুলের সামনে একটি মাঠ আছে। (In front of)", en: "There is a field in front of our school." },
+          { bn: "দরজার পেছনে কে দাঁড়িয়ে আছে? (Behind)", en: "Who is standing behind the door?" },
+          { bn: "তোমার কারণে আমাদের দেরি হয়েছে। (Because of)", en: "We are late because of you." },
+          { bn: "এই বইটি তোমার ভাইয়ের জন্য। (For)", en: "This book is for your brother." },
+          { bn: "দুপুরের খাবারের পরে বিশ্রাম নাও। (After)", en: "Take rest after lunch." }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: 33,
+    titleEn: "Daily Phrasal Verbs",
+    titleBn: "up, down, on, off, in, out যুক্ত স্মার্ট ক্রিয়াবাচক শব্দ",
+    sections: [
+      {
+        heading: "১. এই শব্দগুলো কীভাবে কাজ করে ও জরুরি গ্রামার নিয়ম",
+        content: "ইংরেজিতে সাধারণ কোনো Verb-এর সাথে যখন up, down, on, off, in, out ইত্যাদি ছোট শব্দ যুক্ত হয়, তখন তার অর্থ পুরোপুরি বদলে যায়—এদেরকে Phrasal Verb বলে। যেমন: 'Take' অর্থ নেওয়া, কিন্তু 'Take off' অর্থ জামা-জুতো খোলা বা বিমান উড্ডয়ন করা!\n\nসবচেয়ে গুরুত্বপূর্ণ গ্রামার নিয়ম (ভুল করবেন না):\n• কোনো বস্তুর নাম (Noun) থাকলে সেটি শেষে বা মাঝখানে দু'জায়গাতেই বসতে পারে। যেমন: Pick up the pen. অথবা Pick the pen up. (কলমটি তোলো।)\n• কিন্তু বস্তুর বদলে Pronoun (it, them, him) বসালে সেটি অবশ্যই মাঝখানে বসাতে হবে! যেমন: Pick it up. (এটি তোলো — ভুল: Pick up it।)"
+      },
+      {
+        heading: "২. দৈনন্দিন কথা বলার ১৪টি জরুরি Phrasal Verb (অর্থসহ)",
+        content: "নিচের ১৪টি শব্দগুচ্ছ সারাদিন কথা বলায় সবচেয়ে বেশি ব্যবহৃত হয়:\n\n১. Pick up = নিচ থেকে তোলা / কুড়িয়ে নেওয়া (অথবা কাউকে গাড়িতে তুলে নেওয়া / ফোন রিসিভ করা)\n২. Put down = নিচে রাখা / নামিয়ে রাখা (অথবা খাতায় লিখে রাখা)\n৩. Put on = জামা, জুতো বা চশমা পরা\n৪. Take off = জামা, জুতো বা চশমা খোলা (অথবা বিমান আকাশে উড্ডয়ন করা)\n৫. Turn on / Switch on = লাইট, ফ্যান, টিভি বা মোবাইল চালু করা\n৬. Turn off / Switch off = লাইট, ফ্যান, টিভি বা মোবাইল বন্ধ করা\n৭. Take out = ব্যাগ বা পকেট থেকে কিছু বের করা\n৮. Put in = ভেতরে ঢোকানো বা রাখা\n৯. Lay out = সুন্দর করে বিছানো বা সাজিয়ে রাখা\n১০. Wake up = ঘুম থেকে জেগে ওঠা\n১১. Give up = হাল ছেড়ে দেওয়া বা কোনো বদভ্যাস ত্যাগ করা\n১২. Find out = খুঁজে বের করা বা সত্য জানা\n১৩. Look after = দেখাশোনা বা যত্ন নেওয়া\n১৪. Come in / Go out = ভেতরে আসা / বাইরে যাওয়া\n\nউদাহরণগুলো অনুশীলন করুন:",
+        formula: "Verb + [up / down / on / off / in / out] | Pronoun হলে মাঝখানে বসে (Pick it up)",
+        examples: [
+          { en: "Please pick up the phone.", bn: "দয়া করে ফোনটি ধরো / তোলো। (Pick up = তোলা/রিসিভ করা)" },
+          { en: "Your pen is on the floor, pick it up.", bn: "তোমার কলমটি মেঝেতে পড়ে আছে, ওটা তোলো। (Pronoun 'it' মাঝখানে বসেছে)" },
+          { en: "Put down the heavy bag here.", bn: "ভারী ব্যাগটি এখানে নিচে নামিয়ে রাখো। (Put down = নামিয়ে রাখা)" },
+          { en: "Put on your shoes, we are getting late.", bn: "তোমার জুতো পরে নাও, আমাদের দেরি হয়ে যাচ্ছে। (Put on = পরা)" },
+          { en: "Take off your wet clothes.", bn: "তোমার ভেজা জামাকাপড় খুলে ফেলো। (Take off = খোলা)" },
+          { en: "Please turn on the fan and turn off the light.", bn: "দয়া করে ফ্যানটি চালু করো এবং লাইটটি বন্ধ করো। (Turn on / off)" },
+          { en: "Take out your books from the bag.", bn: "ব্যাগ থেকে তোমার বইগুলো বের করো। (Take out = বের করা)" },
+          { en: "She laid out the clothes on the bed.", bn: "সে বিছানার ওপর জামাকাপড়গুলো সাজিয়ে রাখল। (Lay out = সাজিয়ে রাখা)" },
+          { en: "Never give up your dreams.", bn: "কখনো তোমার স্বপ্ন ছেড়ো না। (Give up = হাল ছেড়ে দেওয়া)" },
+          { en: "I'll find out the truth soon.", bn: "আমি শীঘ্রই সত্যিটা খুঁজে বের করব। (Find out = খুঁজে বের করা)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice)",
+        content: "নিজে নিজে ইংরেজিতে বলার চেষ্টা করুন:",
+        practices: [
+          { bn: "বইটি টেবিলের ওপর নামিয়ে রাখো। (Put down)", en: "Put down the book on the table." },
+          { bn: "তোমার জ্যাকেটটি পরে নাও। (Put on)", en: "Put on your jacket." },
+          { bn: "ঘরে ঢোকার আগে জুতো খোলো। (Take off)", en: "Take off your shoes before entering the room." },
+          { bn: "দয়া করে টিভিটা বন্ধ করো। (Turn off)", en: "Please turn off the TV." },
+          { bn: "পকেট থেকে তোমার হাত বের করো। (Take out)", en: "Take out your hand from the pocket." },
+          { bn: "আমি প্রতিদিন সকাল ৬টায় ঘুম থেকে উঠি। (Wake up)", en: "I wake up at 6 AM everyday." },
+          { bn: "ওটা কুড়িয়ে নাও। (Pick + it + up)", en: "Pick it up." },
+          { bn: "বাবা-মা আমাদের দেখাশোনা করেন। (Look after)", en: "Parents look after us." },
+          { bn: "ধূমপান ত্যাগ করো। (Give up)", en: "Give up smoking." },
+          { bn: "তিনি খাবারগুলো টেবিলে সাজিয়ে রাখলেন। (Lay out)", en: "She laid out the food on the table." }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: 34,
+    titleEn: "Magic of 'Get'",
+    titleBn: "Get-এর জাদুকরী ও বহুমুখী ব্যবহার",
+    sections: [
+      {
+        heading: "১. সবচেয়ে বড় কনফিউশন দূর করুন (নিজের সাথে ঘটা বনাম অন্যকে দিয়ে করানো)",
+        content: "অনেকেই দ্বিধায় পড়ে যান—কখন 'Get' বা 'Have' দিয়ে নিজের সাথে কিছু ঘটা বোঝায়, আর কখন অন্য কাউকে দিয়ে কাজ করানো বোঝায়? পার্থক্যটা মাত্র এক লাইনের:\n\n• নিজের সাথে ঘটলে (Get + Adjective): 'Get'-এর ঠিক পরে যখন কোনো অবস্থা বা গুণ (Adjective — যেমন: tired, late, angry, ready, wet) বসে, তখন তা নিজের সাথে ঘটছে বা নিজে ওই অবস্থায় পরিণত হচ্ছ বোঝায়।\nযেমন: I'm getting tired. (আমি ক্লান্ত হয়ে পড়ছি — 'tired' একটি অবস্থা)। / We are getting late. (আমাদের দেরি হয়ে যাচ্ছে)।\n\n• অন্যকে দিয়ে করালে (Get / Have + বস্তু + Verb V3): যখন 'Get' বা 'Have'-এর পরে কোনো বস্তু (Noun) এবং তার ঠিক পরেই কোনো কাজের Past Participle রূপ (Verb V3 — যেমন: repaired, cut, washed) বসে, তখনই তা অন্য কাউকে দিয়ে করানো বোঝায়!\nযেমন: I got my phone repaired. (আমি আমার ফোনটি সারিয়ে নিয়েছি — এখানে 'repaired' একটি কাজ V3)। বিস্তারিত 25 no Lesson দেখুন।\n\n• আর শুধু 'Have + বস্তু/খাবার' বসলে নিজের খাওয়া বা থাকা বোঝায়: যেমন: I'm having tea. (আমি চা পান করছি) / I have a fever. (আমার জ্বর হয়েছে)।"
+      },
+      {
+        heading: "২. 'Get'-এর তিনটি প্রধান রূপ ও দৈনন্দিন অর্থ",
+        content: "ইংরেজি কথা বলায় 'Get' অত্যন্ত দরকারি একটি শব্দ। এর তিনটি রূপ হলো: Get (Present) — Got (Past) — Got / Gotten (Past Participle)। জায়গা ভেদে এটি মূলত তিন ধরনের অর্থ দেয়:\n\n১. পাওয়া, কেনা বা বোঝা (Get + Noun):\n• I got your message. (আমি তোমার মেসেজ পেয়েছি।)\n• I need to get a new phone. (আমার একটি নতুন ফোন কেনা দরকার।)\n• Did you get my point? (তুমি কি আমার কথাটা বুঝতে পেরেছ?)\n\n২. কোনো অবস্থায় পরিণত হওয়া বা হয়ে যাওয়া (Get + Adjective):\n• Get ready = তৈরি হওয়া (Get ready fast — তাড়াতাড়ি তৈরি হও।)\n• Get angry = রেগে যাওয়া (Don't get angry — রেগে যেও না।)\n• Get tired = ক্লান্ত হওয়া (I'm getting tired — আমি ক্লান্ত হয়ে পড়ছি।)\n• Get late = দেরি হওয়া (We are getting late — আমাদের দেরি হয়ে যাচ্ছে।)\n• Get wet = ভিজে যাওয়া (You'll get wet in the rain — তুমি বৃষ্টিতে ভিজে যাবে।)\n• Get well = সুস্থ হওয়া (Get well soon — শীঘ্রই সুস্থ হয়ে ওঠো।)"
+      },
+      {
+        heading: "৩. 'Get'-এর সাথে up, down, in, out, on, off যুক্ত হলে",
+        content: "'Get'-এর সাথে ছোট শব্দ যুক্ত হলে দারুণ সব দৈনন্দিন অর্থ তৈরি হয়:\n\n১. Get up = ঘুম থেকে ওঠা বা বসা অবস্থা থেকে উঠে দাঁড়ানো\n২. Get down = নিচে নামা (গাড়ি বা উঁচু জায়গা থেকে)\n৩. Get in / Get into = ভেতরে ঢোকা বা ছোট গাড়িতে (Car/Taxi) ওঠা\n৪. Get out = বাইরে বের হওয়া বা বেরিয়ে যাওয়া\n৫. Get on = বাস, ট্রেন বা বিমানে ওঠা (অথবা কারো সাথে ভালো সম্পর্ক থাকা)\n৬. Get off = বাস, ট্রেন বা বিমান থেকে নামা\n৭. Get back = ফিরে আসা বা হারানো জিনিস ফিরে পাওয়া\n৮. Get lost = হারিয়ে যাওয়া (অথবা রাগের মাথায় 'ভাগো এখান থেকে' বোঝাতে)\n\nউদাহরণগুলো অনুশীলন করুন:",
+        formula: "Get + Adjective (নিজের অবস্থা বদলানো) | Get + বস্তু + V3 (অন্যকে দিয়ে করানো)",
+        examples: [
+          { en: "I got a good job last month.", bn: "আমি গত মাসে একটি ভালো চাকরি পেয়েছি। (Get + Noun = পাওয়া)" },
+          { en: "Sorry, I didn't get you.", bn: "দুঃখিত, আমি তোমার কথা বুঝতে পারিনি। (Get = বোঝা)" },
+          { en: "Get ready quickly, the bus is coming.", bn: "তাড়াতাড়ি তৈরি হও, বাস আসছে। (Get + Adjective)" },
+          { en: "I'm getting tired after working all day.", bn: "সারাদিন কাজ করার পর আমি ক্লান্ত হয়ে পড়ছি। (নিজের সাথে ঘটছে)" },
+          { en: "I usually get up at 6 in the morning.", bn: "আমি সাধারণত সকাল ৬টায় ঘুম থেকে উঠি। (Get up)" },
+          { en: "Please get in the car.", bn: "দয়া করে গাড়িতে ওঠো। (Get in)" },
+          { en: "Get out of the room right now!", bn: "এক্ষুনি ঘর থেকে বেরিয়ে যাও! (Get out)" },
+          { en: "We got on the train at Howrah station.", bn: "আমরা হাওড়া স্টেশনে ট্রেনে উঠেছিলাম। (Get on)" },
+          { en: "I'll get off at the next stop.", bn: "আমি পরের স্টপেজে নেমে যাব। (Get off)" },
+          { en: "When will you get back home?", bn: "তুমি কখন বাড়ি ফিরে আসবে? (Get back)" }
+        ]
+      },
+      {
+        heading: "অনুশীলনী (Practice)",
+        content: "নিজে নিজে ইংরেজিতে বলার চেষ্টা করুন:",
+        practices: [
+          { bn: "তুমি কি আমার চিঠি পেয়েছ? (Get = পাওয়া)", en: "Did you get my letter?" },
+          { bn: "তাড়াতাড়ি তৈরি হয়ে নাও। (Get ready)", en: "Get ready quickly." },
+          { bn: "অন্ধকার হয়ে যাচ্ছে। (Get dark)", en: "It is getting dark." },
+          { bn: "শীঘ্রই সুস্থ হয়ে ওঠো। (Get well)", en: "Get well soon." },
+          { bn: "আমি প্রতিদিন ভোরে ঘুম থেকে উঠি। (Get up)", en: "I get up early in the morning everyday." },
+          { bn: "গাড়ি থেকে নিচে নামো। (Get down)", en: "Get down from the car." },
+          { bn: "আমরা পরের স্টেশনে ট্রেন থেকে নামব। (Get off)", en: "We'll get off the train at the next station." },
+          { bn: "সে (ছেলে) গতকাল বাড়ি ফিরে এসেছে। (Get back)", en: "He got back home yesterday." },
+          { bn: "তুমি কি আমার কথা বুঝতে পেরেছ? (Get = বোঝা)", en: "Did you get my point?" },
+          { bn: "বৃষ্টিতে ভিজো না। (Get wet)", en: "Don't get wet in the rain." }
+        ]
+      }
+    ]
+  },
+
+  {
+    id: 35,
+    titleEn: "Story 01: The Honest Woodcutter",
+    titleBn: "গল্প ০১: সৎ কাঠুরিয়া (প্র্যাকটিক্যাল রিডিং ও অডিও)",
+    sections: [
+      {
+        heading: "গল্পটি পড়ুন, শুনুন এবং শেখা নিয়মগুলো খুঁজে বের করুন",
+        content: "নিচের গল্পটির প্রতিটি লাইনে ক্লিক করে ইংরেজি উচ্চারণ শুনুন এবং নিচের বাংলা অর্থের সাথে মিলিয়ে দেখুন কীভাবে Tense, Used to, Need to, Would এবং Phrasal Verb-গুলো বাস্তব জীবনে ব্যবহৃত হয়:",
+        examples: [
+          { en: "Once upon a time, there lived a poor woodcutter near a deep forest.", bn: "একদা এক গভীর বনের কাছে এক দরিদ্র কাঠুরিয়া বাস করত। (There-এর ব্যবহার)" },
+          { en: "He used to cut wood everyday and sell it in the market.", bn: "সে প্রতিদিন কাঠ কাটত এবং বাজারে তা বিক্রি করত। (Used to — অতীতের অভ্যাস)" },
+          { en: "Although he was poor, he was very honest and hardworking.", bn: "যদিও সে দরিদ্র ছিল, তবুও সে খুব সৎ ও পরিশ্রমী ছিল। (Conjunction)" },
+          { en: "One day, he was cutting a tree beside a deep river.", bn: "একদিন সে একটি গভীর নদীর পাশে গাছ কাটছিল। (Past Continuous + Beside)" },
+          { en: "Suddenly, his axe slipped out of his hand and fell into the river.", bn: "হঠাৎ তার কুড়ালটি হাত থেকে ফসকে নদীর ভেতরে পড়ে গেল। (Out of / Into)" },
+          { en: "The river was very deep, so he couldn't get his axe back.", bn: "নদীটি খুব গভীর ছিল, তাই সে তার কুড়ালটি ফিরে পেতে পারল না। (Couldn't + Get back)" },
+          { en: "He sat down under a tree and started crying sadly.", bn: "সে একটি গাছের নিচে বসে পড়ল এবং দুঃখে কাঁদতে শুরু করল। (Sat down + Started + ing)" },
+          { en: "Seeing his sorrow, a kind stranger appeared in front of him.", bn: "তার দুঃখ দেখে একজন দয়ালু আগন্তুক তার সামনে উপস্থিত হলেন। (In front of)" },
+          { en: "He asked, 'Why are you crying? Let me help you.'", bn: "তিনি জিজ্ঞাসা করলেন, 'তুমি কাঁদছ কেন? আমাকে তোমাকে সাহায্য করতে দাও।' (Let me)" },
+          { en: "The stranger dived into the river and brought up a golden axe.", bn: "আগন্তুক নদীতে ডুব দিলেন এবং একটি সোনার কুড়াল তুলে আনলেন। (Into + Brought up)" },
+          { en: "The woodcutter said, 'This is not mine. I don't want to take it.'", bn: "কাঠুরিয়া বলল, 'এটি আমার নয়। আমি এটি নিতে চাই না।' (This is + Want to)" },
+          { en: "Then he brought a silver axe, but the woodcutter refused again.", bn: "তারপর তিনি একটি রুপোর কুড়াল আনলেন, কিন্তু কাঠুরিয়া আবারও তা ফিরিয়ে দিল। (But)" },
+          { en: "Finally, he brought the iron axe, and the woodcutter smiled happily.", bn: "অবশেষে তিনি লোহার কুড়ালটি আনলেন, এবং কাঠুরিয়া আনন্দে হেসে উঠল।" },
+          { en: "The stranger was pleased with his honesty and gave him all three axes.", bn: "আগন্তুক তার সততায় খুশি হলেন এবং তাকে তিনটি কুড়ালই দিয়ে দিলেন। (Moral: সততাই সর্বোৎকৃষ্ট পন্থা)" }
+        ]
+      }
+    ]
+  },
+  {
+    id: 36,
+    titleEn: "Story 02: A Smart Conversation",
+    titleBn: "গল্প ০২: দুই বন্ধুর বাস্তব কথোপকথন (Spoken Practice)",
+    sections: [
+      {
+        heading: "দৈনন্দিন জীবনে দুই বন্ধুর ইংরেজি কথোপকথন",
+        content: "নিচে দুই বন্ধু রাহুল এবং সুমনের বাস্তব কথোপকথন দেওয়া হলো। প্রতিটি বাক্যে ক্লিক করে উচ্চারণ শুনুন এবং দেখুন কীভাবে Need to, Going to, Had better, Feel like, If এবং Short Forms দিয়ে অনর্গল কথা বলা হয়:",
+        examples: [
+          { en: "Rahul: Hi Suman! How's everything going?", bn: "রাহুল: হাই সুমন! সবকিছু কেমন চলছে? (Greeting)" },
+          { en: "Suman: Hello Rahul! I'm doing well, but I'm getting a bit tired today.", bn: "সুমন: হ্যালো রাহুল! আমি ভালো আছি, তবে আজ একটু ক্লান্ত হয়ে পড়ছি। (Getting tired)" },
+          { en: "Rahul: Why? What happened? You look very busy.", bn: "রাহুল: কেন? কী হয়েছে? তোমাকে খুব ব্যস্ত দেখাচ্ছে। (WH-Question)" },
+          { en: "Suman: Actually, I'm going to attend an interview tomorrow morning.", bn: "সুমন: আসলে, আমি আগামীকাল সকালে একটি ইন্টারভিউ দিতে যাচ্ছি। (Going to)" },
+          { en: "Rahul: That sounds great! Have you prepared everything?", bn: "রাহুল: দারুণ তো! তুমি কি সবকিছু গুছিয়ে নিয়েছো? (Polite Phrase)" },
+          { en: "Suman: Yes, I've already got my documents ready, but I feel like practicing more.", bn: "সুমন: হ্যাঁ, আমি ইতিমধ্যে কাগজপত্র তৈরি করে ফেলেছি, তবে আরও অনুশীলন করতে ইচ্ছে করছে। (Feel like + ing)" },
+          { en: "Rahul: Don't worry! If you speak confidently, you'll definitely succeed.", bn: "রাহুল: চিন্তা কোরো না! তুমি যদি আত্মবিশ্বাসের সাথে কথা বলো, তবে অবশ্যই সফল হবে। (First Conditional If)" },
+          { en: "Suman: Thank you for encouraging me. By the way, how far is the office from the station?", bn: "সুমন: আমাকে উৎসাহ দেওয়ার জন্য ধন্যবাদ। যাইহোক, স্টেশন থেকে অফিসটি কতদূর? (For + ing / How far)" },
+          { en: "Rahul: It's just ten minutes away on foot. You'd better start early to avoid traffic.", bn: "রাহুল: পায়ে হেঁটে মাত্র দশ মিনিটের পথ। জ্যাম এড়াতে তোমার বরং তাড়াতাড়ি রওনা হওয়াই ভালো। (Had better)" },
+          { en: "Suman: You're right. I need to go home now and take some rest.", bn: "সুমন: তুমি ঠিক বলেছ। আমার এখন বাড়ি যাওয়া এবং একটু বিশ্রাম নেওয়া দরকার। (Need to)" },
+          { en: "Rahul: Sure! Let me know once you get back home tomorrow. Best of luck!", bn: "রাহুল: নিশ্চয়ই! আগামীকাল বাড়ি ফিরে আমাকে জানিও। শুভকামনা রইল! (Let + Get back)" },
+          { en: "Suman: Thanks a lot, my friend! Take care and see you soon.", bn: "সুমন: অনেক ধন্যবাদ বন্ধু! ভালো থেকো এবং শীঘ্রই দেখা হবে। (Take care)" }
+        ]
+      }
+    ]
+  }
 ];
