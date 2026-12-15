@@ -1,6 +1,4 @@
-// =========================================================
 // 1. DOM Elements Selection
-// =========================================================
 const backBtn = document.querySelector('#backBtn');
 const themeToggle = document.querySelector('#themeToggle');
 const themeIcon = document.querySelector('#themeIcon');
@@ -8,9 +6,7 @@ const contactForm = document.querySelector('#contactForm');
 const submitBtn = document.querySelector('#submitBtn');
 const statusBox = document.querySelector('#statusBox');
 
-// =========================================================
 // 2. Dark & Light Theme Sync
-// =========================================================
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
   localStorage.setItem('verbAppTheme', theme);
@@ -24,16 +20,14 @@ themeToggle.addEventListener('click', () => {
   applyTheme(current === 'dark' ? 'light' : 'dark');
 });
 
-// =========================================================
 // 3. Back Button Navigation
-// =========================================================
+
 backBtn.addEventListener('click', () => {
   window.location.href = '../index.html';
 });
 
-// =========================================================
 // 4. Direct Form Submission (Without Opening External Apps)
-// =========================================================
+
 contactForm.addEventListener('submit', async (e) => {
   e.preventDefault();
 
